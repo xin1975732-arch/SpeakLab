@@ -1,0 +1,60 @@
+date	no	category	subcategory	phrase	meaning
+2026-11-25	01	FIN	Variance Analysis	Track actuals against budget	跟踪实际发生额与预算差异
+2026-11-25	02	FIN	Budgeting & Forecasting	Run over budget	超出预算
+2026-11-25	03	FIN	Budgeting & Forecasting	Revise the forecast	修订预测
+2026-11-25	04	FIN	Cost Management	Identify cost-saving opportunities	识别降本机会
+2026-11-25	05	FIN	Variance Analysis	Break down the variance	拆解差异
+2026-11-25	06	TECH	Internet Business	Roll out a new feature	推出一项新功能
+2026-11-25	07	TECH	Internet Business	Tap into a new market	开拓新市场
+2026-11-25	08	TECH	User Growth	Improve user retention	提高用户留存率
+2026-11-25	09	TECH	Consumer Electronics	Scale up production	扩大生产规模
+2026-11-25	10	TECH	Internet Business	Monetize the user base	实现用户群体商业变现
+2026-11-25	11	WORK	Cross-functional Collaboration	Keep someone in the loop	让某人及时了解进展
+2026-11-25	12	WORK	Daily Communication	Touch base with someone	与某人简单沟通
+2026-11-25	13	WORK	Business Meetings	Raise a concern	提出担忧或顾虑
+2026-11-25	14	WORK	Daily Communication	Get back to someone	稍后回复某人
+2026-11-25	15	WORK	Business Meetings	Move forward with something	继续推进某事
+2026-11-26	01	FIN	Financial Reporting	Meet financial targets	达成财务目标
+2026-11-26	02	FIN	Variance Analysis	Account for the increase	解释增长原因；构成增长的主要部分
+2026-11-26	03	FIN	Cost Management	Keep costs in check	将成本控制在合理范围内
+2026-11-26	04	FIN	Budgeting & Forecasting	Factor something into the forecast	将某个因素纳入预测
+2026-11-26	05	FIN	Cash Flow	Free up cash	释放现金
+2026-11-26	06	TECH	Internet Business	Find product-market fit	找到产品与市场需求的契合点
+2026-11-26	07	TECH	Product Economics	Lower the barrier to entry	降低进入门槛
+2026-11-26	08	TECH	Subscription Model	Convert free users into paying customers	将免费用户转化为付费客户
+2026-11-26	09	TECH	Consumer Electronics	Shorten the time to market	缩短产品上市周期
+2026-11-26	10	TECH	Consumer Electronics	Differentiate ourselves from competitors	形成差异化竞争优势
+2026-11-26	11	WORK	Problem Solving	Flag an issue	指出需要关注的问题
+2026-11-26	12	WORK	Problem Solving	Get a better handle on something	更好地了解或掌握某件事
+2026-11-26	13	WORK	Negotiation	Push back on something	对某项要求提出异议
+2026-11-26	14	WORK	Negotiation	Work out the details	商定细节
+2026-12-03	01	FIN	Profitability Analysis	Build a pricing model	建立定价模型
+2026-12-03	02	FIN	Profitability Analysis	Set a margin target	设定利润率目标
+2026-12-03	03	FIN	Profitability Analysis	Eat into profits	侵蚀利润
+2026-12-03	04	FIN	Cost Management	Pass costs on to customers	将成本转嫁给客户
+2026-12-03	05	FIN	Business Partnering	Assess downside risks	评估下行风险
+2026-12-03	06	TECH	AI Hardware	Bundle hardware with software	将硬件与软件捆绑销售
+2026-12-03	07	TECH	User Growth	Drive product adoption	推动产品普及
+2026-12-03	08	TECH	User Growth	Target early adopters	面向早期尝鲜用户
+2026-12-03	09	TECH	Consumer Electronics	Sell directly to consumers	直接面向消费者销售
+2026-12-03	10	TECH	Consumer Electronics	Build brand awareness	建立品牌知名度
+2026-12-03	11	WORK	Negotiation	Let's talk numbers.	我们谈谈具体数字
+2026-12-03	12	WORK	Negotiation	Have a ballpark figure	有一个大致估算
+2026-12-03	13	WORK	Negotiation	Be open to alternatives	愿意考虑其他方案
+2026-12-03	14	WORK	Problem Solving	Take a step-by-step approach	采取循序渐进的方式
+2026-12-03	15	WORK	Negotiation	Make the numbers work	使方案在财务上可行
+2026-12-04	01	FIN	Budgeting & Forecasting	Track budget performance	跟踪预算执行情况
+2026-12-04	02	FIN	Variance Analysis	Explain budget variances	解释预算差异
+2026-12-04	03	FIN	Budgeting & Forecasting	Revise the revenue forecast	修订收入预测
+2026-12-04	04	FIN	Cost Management	Stay within budget	控制在预算范围内
+2026-12-04	05	FIN	Cash Flow	Improve cash flow visibility	提高现金流可见性
+2026-12-04	06	TECH	Consumer Electronics	Scale up production	扩大生产规模
+2026-12-04	07	TECH	Consumer Electronics	Launch a new product line	推出新的产品线
+2026-12-04	08	TECH	User Growth	Monitor user engagement	监测用户参与度
+2026-12-04	09	TECH	Subscription Model	Convert users into paying subscribers	将用户转化为付费订阅用户
+2026-12-04	10	TECH	Product Economics	Reduce customer acquisition costs	降低客户获取成本
+2026-12-04	11	WORK	Cross-functional Collaboration	Align on the priorities	统一优先事项
+2026-12-04	12	WORK	Business Meetings	Run behind schedule	进度落后于计划
+2026-12-04	13	WORK	Cross-functional Collaboration	Keep everyone in the loop	让所有相关人员及时了解进展
+2026-12-04	14	WORK	Cross-functional Collaboration	Be on the same page	达成一致、理解一致
+2026-12-04	15	WORK	Problem Solving	Get back on track	让工作回到正轨
