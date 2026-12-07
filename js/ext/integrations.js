@@ -13,6 +13,7 @@
 
   const registry = [
     { key: 'dailyImport', name: '每日 15 个新搭配自动导入', desc: 'SpeakLab.importDailyBatch(date, items)，与手动导入共用同一套校验', status: 'ready' },
+    { key: 'dailyPush', name: '每日 15 个搭配自动推送', desc: '工作日早上发布到 GitHub 仓库 pushes/，打开时自动入库；推送只入库，不算学习', status: 'ready' },
     { key: 'chatgptSync', name: 'ChatGPT 定时推送内容同步', desc: '把推送内容转成 items 后调用 importDailyBatch；推送只入库，不算学习', status: 'reserved' },
     { key: 'aiDialogue', name: 'AI 生成商业场景对话', desc: 'SpeakLab.registerProvider("aiDialogue", fn)', status: 'reserved' },
     { key: 'aiSpeakingCorrection', name: 'AI 纠正英语口语', desc: '结果写入口语记录 note 字段', status: 'reserved' },

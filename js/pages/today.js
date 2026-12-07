@@ -24,14 +24,16 @@
 
       // ---------- 学习区 ----------
       const L = el.querySelector('#learn');
+      const ss = SL.sync ? SL.sync.status : null;
+      const syncLine = ss ? `<div class="msgbox ${ss.state === 'offline' ? 'warn' : 'info'}" style="display:flex;align-items:center;gap:10px;margin:0 0 14px">📬 每日推送：${U.esc(ss.message || '尚未检查')}${ss.checkedAt ? `<span class="faint" style="font-size:12px">（${U.esc(ss.checkedAt.slice(11, 16))} 检查）</span>` : ''}<button class="btn sm" id="sync" style="margin-left:auto">立即检查</button></div>` : '';
       if (!weekend) {
         const learnedToday = todayWords.filter((d) => d.learnedDate).length;
-        L.innerHTML = `
+        L.innerHTML = syncLine + `
           <div class="card">
             <div class="card-head"><div><h3>今日新词 · ${t} 周${U.cnWeekday(t)}</h3>
               <div class="sub">先看卡片理解，再做 D0 主动回忆测试。只有完成 D0 测试才算“已学习”，复习从那天开始计算。</div></div>
               <div class="actions">${!batch || batch.status === 'pending' ? '<button class="btn violet" id="imp">导入今日批次</button>' : '<button class="btn sm" id="add1">补充单词</button>'}</div></div>
-            ${!todayWords.length ? `<div class="empty"><div class="big">📥</div>今日批次还没有导入。<br>把今天推送的 ${C.DAILY_NEW} 个搭配粘贴进来（Excel 复制即可）。<br><span class="faint">推送 ≠ 学习：导入后不会自动算作已学。</span></div>`
+            ${!todayWords.length ? `<div class="empty"><div class="big">📥</div>今日批次还没有入库。<br>每个工作日早上的推送会在打开本页时自动入库；也可以手动粘贴 ${C.DAILY_NEW} 个搭配（Excel 复制即可）。<br><span class="faint">推送 ≠ 学习：导入后不会自动算作已学。</span></div>`
               : `<div class="form-row" style="margin-bottom:14px">
                   <span class="pill info">共 ${todayWords.length} 个</span><span class="pill ${learnedToday === todayWords.length ? 'ok' : ''}">D0 已完成 ${learnedToday}</span>
                   <span style="margin-left:auto"></span>
@@ -50,7 +52,7 @@
       } else {
         const ws = U.weekStart(t);
         const weekWords = idx.official.filter((d) => d.learnedDate && d.learnedDate >= ws && d.learnedDate <= t);
-        L.innerHTML = `
+        L.innerHTML = syncLine + `
           <div class="card">
             <div class="card-head"><div><h3>周末训练 · ${t} 周${U.cnWeekday(t)}</h3><div class="sub">周六、周日不新增词汇。只做复习、错项强化、累计复盘和模拟口语。到期复习不会被推迟。</div></div></div>
             <div class="grid g2">
@@ -113,6 +115,12 @@
       // ---------- 事件 ----------
       const on = (sel, fn) => { const x = el.querySelector(sel); if (x) x.onclick = fn; };
       on('#imp', () => SL.importer.open({ date: t, title: '导入今日批次' }));
+      on('#sync', async () => {
+        const r = await SL.sync.check();
+        if (r.imported.length) ui.toast(`已接收 ${r.imported.map((x) => x.date + '：' + x.count + ' 个').join('，')}`, 'ok', 6000);
+        else ui.toast(SL.sync.status.message, '', 5000);
+        SL.app.refresh();
+      });
       on('#add1', () => SL.importer.addWord());
       on('#cards', () => showCards(todayWords));
       on('#d0', () => startSession(el, '今日新词 · D0 主动回忆', todayWords.filter((d) => !d.learnedDate).map((d) => ({ id: d.id, mode: 'D0' }))));

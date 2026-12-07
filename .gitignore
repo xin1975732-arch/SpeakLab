@@ -3,3 +3,4 @@ tests/screenshots/
 *.log
 .DS_Store
 Thumbs.db
+pushes/drafts/

@@ -1,0 +1,143 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T08:34:01.122Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Close the books",
+   "meaning": "（月末/年末）结账",
+   "example": "We need to close the books by the third working day of January.",
+   "exampleZh": "我们需要在一月的第三个工作日前完成结账。",
+   "chinglish": "不要说 finish the account；“结账”就是 close the books"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Reconcile the accounts",
+   "meaning": "对账；把账目核对一致",
+   "example": "Please reconcile the intercompany accounts before Friday.",
+   "exampleZh": "请在周五前把关联方往来账对平。",
+   "chinglish": "不要说 check the accounts to be same"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Accrue for expenses",
+   "meaning": "预提费用",
+   "example": "We should accrue for December freight costs even if the invoice hasn't arrived.",
+   "exampleZh": "即使发票还没到，我们也应该预提十二月的运费。",
+   "chinglish": "不要说 pre-withdraw expenses"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Hedge FX exposure",
+   "meaning": "对冲外汇敞口 / 汇率风险",
+   "example": "Treasury plans to hedge our euro exposure for the first quarter.",
+   "exampleZh": "资金部计划对冲我们一季度的欧元敞口。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Tie up cash in inventory",
+   "meaning": "资金被库存占用",
+   "example": "We have too much cash tied up in slow-moving inventory.",
+   "exampleZh": "我们有太多资金被周转慢的库存占用了。",
+   "chinglish": "不要说 inventory occupies our money"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Ramp up mass production",
+   "meaning": "量产爬坡；逐步提高量产产能",
+   "example": "We expect to ramp up mass production of the smart glasses in March.",
+   "exampleZh": "我们预计三月份智能眼镜进入量产爬坡。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Bring down the BOM cost",
+   "meaning": "降低物料清单（BOM）成本",
+   "example": "Engineering is working to bring down the BOM cost by 8% next year.",
+   "exampleZh": "研发团队正在努力明年把 BOM 成本降低 8%。",
+   "chinglish": "BOM 读作 /bɒm/ 或逐个字母 B-O-M 均可"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run AI on-device",
+   "meaning": "在终端设备本地运行 AI（端侧 AI）",
+   "example": "Running AI on-device improves privacy but drains the battery faster.",
+   "exampleZh": "在设备本地运行 AI 能提升隐私保护，但耗电更快。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Generate recurring revenue",
+   "meaning": "产生经常性（持续性）收入",
+   "example": "A subscription plan helps us generate recurring revenue after the hardware sale.",
+   "exampleZh": "订阅计划让我们在硬件售出后还能持续获得收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Reduce churn",
+   "meaning": "降低用户流失率",
+   "example": "We need to reduce churn in the first 30 days after activation.",
+   "exampleZh": "我们需要降低激活后前 30 天的用户流失。",
+   "chinglish": "不要说 reduce user loss"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Set clear expectations",
+   "meaning": "明确预期 / 要求",
+   "example": "Let's set clear expectations on what Finance needs from each team.",
+   "exampleZh": "我们先把财务需要各团队提供什么讲清楚。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Follow up on something",
+   "meaning": "跟进某事",
+   "example": "I'll follow up on the missing invoices with Procurement today.",
+   "exampleZh": "我今天会和采购跟进缺失的发票。",
+   "chinglish": "不要说 follow the invoices；跟进要用 follow up on"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Give someone a heads-up",
+   "meaning": "提前给某人打个招呼 / 提个醒",
+   "example": "Just to give you a heads-up, the budget template has changed this year.",
+   "exampleZh": "提前跟你说一声，今年的预算模板改了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Escalate an issue",
+   "meaning": "把问题上报（给更高层级处理）",
+   "example": "If the supplier doesn't respond by Wednesday, we'll escalate the issue.",
+   "exampleZh": "如果供应商周三前不回复，我们就把问题上报。",
+   "chinglish": "不要说 report the problem to the leader"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Find common ground",
+   "meaning": "找到共同点 / 达成共识的基础",
+   "example": "We need to find common ground between the sales targets and the margin goals.",
+   "exampleZh": "我们需要在销售目标和利润率目标之间找到平衡点。",
+   "chinglish": ""
+  }
+ ]
+}

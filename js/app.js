@@ -120,6 +120,16 @@
     window.addEventListener('hashchange', () => { app.inSession = false; app.render(); });
     app.render();
     app.renderBadges();
+    // 每日推送：打开时检查一次，之后每 30 分钟再查（早上推送发布前打开页面也能收到）
+    const runSync = async () => {
+      try {
+        const r = await SL.sync.check();
+        r.imported.forEach((x) => ui.toast(`📬 收到 ${x.date} 推送：${x.count} 个新搭配已入库（未学习），去“今日学习”做 D0`, 'ok', 9000));
+        if (!r.imported.length && app.current === 'today') app.refresh();
+      } catch (e) { console.warn('push sync', e); }
+    };
+    runSync();
+    setInterval(runSync, 30 * 60 * 1000);
     // 跨过午夜时自动刷新日期相关的计算
     let lastDay = U.today();
     setInterval(() => { if (U.today() !== lastDay) { lastDay = U.today(); SL.store._idx = null; app.refresh(); } }, 60000);
