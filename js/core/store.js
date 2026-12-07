@@ -7,7 +7,7 @@
 
   const listeners = new Set();
   const store = {
-    state: { vocab: [], batches: [], reviews: [], checkins: [], speaking: [], expressions: [] },
+    state: { vocab: [], batches: [], reviews: [], checkins: [], speaking: [], expressions: [], ratingFixes: [] },
     meta: {},
     dbName: null,
     persisted: null,
@@ -36,10 +36,12 @@
     },
 
     async reload() {
-      const [vocab, batches, reviews, checkins, speaking, meta, expressions] = await Promise.all(
-        ['vocab', 'batches', 'reviews', 'checkins', 'speaking', 'meta', 'expressions'].map((s) => SL.db.getAll(s)));
+      const [vocab, batches, rawReviews, checkins, speaking, meta, expressions, ratingFixes] = await Promise.all(
+        ['vocab', 'batches', 'reviews', 'checkins', 'speaking', 'meta', 'expressions', 'ratingFixes'].map((s) => SL.db.getAll(s)));
+      ratingFixes.sort((a, b) => (a.ts < b.ts ? -1 : 1));
+      const reviews = SL.engine.applyRatingFixes(rawReviews, ratingFixes);
       reviews.sort((a, b) => (a.ts < b.ts ? -1 : 1));
-      store.state = { vocab, batches, reviews, checkins, speaking, expressions };
+      store.state = { vocab, batches, reviews, checkins, speaking, expressions, ratingFixes };
       store.meta = {};
       meta.forEach((m) => { store.meta[m.key] = m.value; });
       store.emit();
@@ -195,6 +197,23 @@
       return rec;
     },
 
+    // ---------- 修正自评（点错时用）：只改这条记录的掌握程度，原始自评和每次修正都保留 ----------
+    async correctRating(reviewId, rating) {
+      if (!C.RATINGS.includes(rating)) throw new Error('掌握程度无效');
+      const r = store.state.reviews.find((x) => x.id === reviewId);
+      if (!r) throw new Error('成绩记录不存在：' + reviewId);
+      if (r.rating === rating) return null;
+      const fix = { id: U.uid('F'), ts: U.nowIso(), date: U.today(), reviewId: r.id, vocabId: r.vocabId, from: r.rating, to: rating };
+      await store.commit([
+        { store: 'ratingFixes', op: 'add', value: fix },
+        store.auditOp('correct-rating', { review: r.id, vocabId: r.vocabId, date: r.date, from: fix.from, to: fix.to }),
+      ], () => {
+        store.state.ratingFixes.push(fix);
+        store.state.reviews = store.state.reviews.map((x) => (x.id === reviewId ? SL.engine.applyRatingFixes([x], [fix])[0] : x));
+      });
+      return store.state.reviews.find((x) => x.id === reviewId);
+    },
+
     // ---------- 打卡 ----------
     getCheckin(date) {
       return store.state.checkins.find((c) => c.date === date) || null;
@@ -281,8 +300,8 @@
     exportObject() {
       return {
         app: C.APP, schema: C.SCHEMA, version: C.VERSION, exportedAt: U.nowIso(),
-        counts: { vocab: store.state.vocab.length, reviews: store.state.reviews.length, batches: store.state.batches.length, checkins: store.state.checkins.length, speaking: store.state.speaking.length, expressions: store.state.expressions.length },
-        data: JSON.parse(JSON.stringify(store.state)),
+        counts: { vocab: store.state.vocab.length, reviews: store.state.reviews.length, batches: store.state.batches.length, checkins: store.state.checkins.length, speaking: store.state.speaking.length, expressions: store.state.expressions.length, ratingFixes: store.state.ratingFixes.length },
+        data: JSON.parse(JSON.stringify(Object.assign({}, store.state, { reviews: SL.engine.stripRatingFixes(store.state.reviews) }))),
       };
     },
     async markExported() { await store.setMeta({ lastExportAt: U.nowIso() }); store.emit(); },
@@ -290,7 +309,8 @@
     async mergeBackup(plan, reason) {
       const a = plan.add;
       a.expressions = a.expressions || [];
-      const total = a.vocab.length + a.reviews.length + a.batches.length + a.batchUpdates.length + a.checkins.length + a.speaking.length + a.expressions.length;
+      a.ratingFixes = a.ratingFixes || [];
+      const total = a.vocab.length + a.reviews.length + a.batches.length + a.batchUpdates.length + a.checkins.length + a.speaking.length + a.expressions.length + a.ratingFixes.length;
       if (!total) return 0;
       await store.snapshot(reason || '合并导入备份');
       const ops = [];
@@ -301,6 +321,7 @@
       a.checkins.forEach((c) => ops.push({ store: 'checkins', op: 'add', value: c }));
       a.speaking.forEach((s) => ops.push({ store: 'speaking', op: 'add', value: s }));
       a.expressions.forEach((x) => ops.push({ store: 'expressions', op: 'add', value: x }));
+      a.ratingFixes.forEach((x) => ops.push({ store: 'ratingFixes', op: 'add', value: x }));
       const written = (store.meta.reviewsWritten || 0) + a.reviews.length;
       ops.push({ store: 'meta', op: 'put', value: { key: 'reviewsWritten', value: written } });
       ops.push(store.auditOp(reason ? 'recovery-pack' : 'merge-backup', { reason: reason || '', vocab: a.vocab.length, reviews: a.reviews.length, batches: a.batches.length + a.batchUpdates.length }));

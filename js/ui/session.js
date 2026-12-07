@@ -37,6 +37,7 @@
             <div class="bar"><i style="width:${(100 * i / items.length).toFixed(1)}%"></i></div>
             <span class="muted nowrap">${i + 1} / ${items.length}</span>
           </div>
+          ${results.length ? `<div class="lastfix faint">上一个：<b>${esc((SL.store.state.vocab.find((x) => x.id === results[results.length - 1].vocabId) || {}).phrase || '')}</b> ${ui.status(results[results.length - 1].rating)} <button class="btn sm ghost" data-lastfix>点错了？改一下</button></div>` : ''}
           <div class="flash">
             <div class="meta">
               ${ui.cat(v.category)}
@@ -59,6 +60,11 @@
       const ans = container.querySelector('#ans');
       ans.focus();
       container.querySelector('[data-exit]').onclick = () => finish(true);
+      const lf = container.querySelector('[data-lastfix]');
+      if (lf) lf.onclick = () => fixResult(results.length - 1, () => {
+        const r = results[results.length - 1], st = lf.parentElement.querySelector('.st');
+        if (st) st.outerHTML = ui.status(r.rating) + ui.fixedFlag(r);
+      });
       const doReveal = (recalled) => {
         if (revealed) return;
         revealed = true;
@@ -104,6 +110,7 @@
       }
       keyHandler = (e) => {
         if (!revealed) return;
+        if (document.querySelector('.modal-back')) return;
         if (e.target && e.target.id === 'spoken') return;
         if (e.key === '1') rate('fluent', !!ans.value.trim(), ans.value.trim());
         if (e.key === '2') rate('hesitant', !!ans.value.trim(), ans.value.trim());
@@ -111,6 +118,12 @@
         if (e.key === 's' || e.key === 'S') { const c = container.querySelector('#spoken'); if (c) c.checked = !c.checked; }
       };
       document.addEventListener('keydown', keyHandler);
+    }
+
+    // 修改本轮某条自评；成功后用最新记录替换 results 里的那条，再重绘
+    function fixResult(k, redraw) {
+      const cur = SL.store.state.reviews.find((x) => x.id === results[k].id) || results[k];
+      ui.editRating(cur, (nr) => { results[k] = nr; redraw(); });
     }
 
     function finish(early) {
@@ -129,9 +142,13 @@
             <div><span class="st st-unknown">不会 ${cnt.unknown}</span></div>
           </div>
           ${cnt.hesitant + cnt.unknown ? '<p class="faint">犹豫和不会的词已进入薄弱词库，明天会优先强化。</p>' : ''}
+          ${n ? `<div class="table-wrap" style="max-width:560px;margin:14px auto;text-align:left"><table class="t"><thead><tr><th>英文搭配</th><th>自评</th><th></th></tr></thead><tbody>
+            ${results.map((r, k) => `<tr><td class="phrase">${esc((SL.store.state.vocab.find((x) => x.id === r.vocabId) || {}).phrase || r.vocabId)}</td><td>${ui.status(r.rating)}${ui.fixedFlag(r)}</td><td><button class="btn sm ghost" data-fixk="${k}">改自评</button></td></tr>`).join('')}
+          </tbody></table><div class="faint" style="font-size:12px;margin-top:4px">点错了可以直接改，原始自评会保留。</div></div>` : ''}
           <button class="btn primary lg" data-back>返回</button>
         </div></div>`;
       container.querySelector('[data-back]').onclick = () => onExit && onExit(results);
+      container.querySelectorAll('[data-fixk]').forEach((b) => { b.onclick = () => fixResult(+b.dataset.fixk, () => finish(early)); });
     }
 
     render();

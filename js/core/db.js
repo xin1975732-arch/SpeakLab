@@ -1,5 +1,5 @@
 /* SpeakLab — IndexedDB 持久化层
- * 成绩（reviews）与审计日志只允许 add（主键已存在会失败），从数据库层面保证历史记录不被覆盖。 */
+ * 成绩（reviews）、自评修正（ratingFixes）与审计日志只允许 add（主键已存在会失败），从数据库层面保证历史记录不被覆盖。 */
 (function (global) {
   'use strict';
   const SL = (global.SL = global.SL || {});
@@ -11,11 +11,12 @@
     checkins: { keyPath: 'date' },
     speaking: { keyPath: 'id' },
     expressions: { keyPath: 'id' },
+    ratingFixes: { keyPath: 'id' }, // 自评修正记录（只增），原始成绩不动
     meta: { keyPath: 'key' },
     audit: { keyPath: 'seq', autoIncrement: true },
     snapshots: { keyPath: 'seq', autoIncrement: true },
   };
-  const VERSION = 2; // v2：新增 expressions（实战表达）
+  const VERSION = 3; // v2：新增 expressions（实战表达）；v3：新增 ratingFixes（自评修正）
 
   function req(r) {
     return new Promise((res, rej) => { r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
@@ -71,7 +72,7 @@
             const s = t.objectStore(o.store);
             if (o.op === 'add') s.add(o.value);
             else if (o.op === 'put') {
-              if (o.store === 'reviews' || o.store === 'audit') throw new Error('成绩与审计日志禁止覆盖写入');
+              if (o.store === 'reviews' || o.store === 'audit' || o.store === 'ratingFixes') throw new Error('成绩与审计日志禁止覆盖写入');
               s.put(o.value);
             } else if (o.op === 'delete') {
               if (o.store !== 'snapshots') throw new Error('除旧快照外，禁止删除任何记录');

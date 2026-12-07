@@ -33,6 +33,20 @@ t('日期工具：加减天数跨月、星期判断', () => {
   ok(!U.isValidDate('2026-02-30') && U.isValidDate('2026-02-28'));
 });
 
+// ---------- 自评修正 ----------
+t('自评修正：叠加修正得到当前自评，保留最初自评；导出时还原原始成绩', () => {
+  const r1 = R('a', '2026-12-04', 'hesitant', 'D0');
+  const fixes = [{ id: 'F2', ts: '2026-12-04T12:00:00', reviewId: r1.id, from: 'fluent', to: 'unknown' }, { id: 'F1', ts: '2026-12-04T11:00:00', reviewId: r1.id, from: 'hesitant', to: 'fluent' }];
+  const [x] = E.applyRatingFixes([r1], fixes);
+  eq([x.rating, x.originalRating, x.corrections.length], ['unknown', 'hesitant', 2]);
+  eq(r1.rating, 'hesitant', '原记录对象不能被改');
+  const [y] = E.stripRatingFixes([x]);
+  eq([y.rating, y.originalRating, y.corrections], ['hesitant', undefined, undefined]);
+  const st = S([W('a', '2026-12-04')], [x]);
+  const d = E.buildIndex(st, '2026-12-04').map.get('a');
+  eq(d.status, 'unknown');
+});
+
 // ---------- 艾宾浩斯 ----------
 t('复习节点按实际学习日期计算：D0/1/3/7/15/30', () => {
   const st = S([W('a', '2026-11-25')], [R('a', '2026-11-25', 'fluent', 'D0')]);

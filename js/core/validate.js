@@ -289,6 +289,12 @@
     add.expressions = [];
     const eids = new Set((state.expressions || []).map((x) => x.id));
     (data.expressions || []).forEach((x) => { if (x && x.id && !eids.has(x.id)) { add.expressions.push(x); eids.add(x.id); } });
+    add.ratingFixes = [];
+    const fids = new Set((state.ratingFixes || []).map((x) => x.id));
+    (data.ratingFixes || []).forEach((x) => {
+      if (!x || !x.id || fids.has(x.id) || !rids.has(x.reviewId) || !C.RATINGS.includes(x.to)) return;
+      add.ratingFixes.push(x); fids.add(x.id);
+    });
     const sids = new Set(state.speaking.map((s) => s.id));
     (data.speaking || []).forEach((s) => { if (sids.has(s.id)) skip.speaking++; else { add.speaking.push(s); sids.add(s.id); } });
 
