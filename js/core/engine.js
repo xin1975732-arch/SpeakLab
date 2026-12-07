@@ -33,6 +33,28 @@
     }
   }
 
+  // ---------- 自评修正 ----------
+  // 原始成绩只增不改；修正单独记录，读取时按时间顺序叠加，得到“当前自评”，并保留最初自评与每次修正。
+  function applyRatingFixes(reviews, fixes) {
+    const by = new Map();
+    (fixes || []).forEach((f) => { if (!by.has(f.reviewId)) by.set(f.reviewId, []); by.get(f.reviewId).push(f); });
+    if (!by.size) return reviews.slice();
+    return reviews.map((r) => {
+      const fs = by.get(r.id);
+      if (!fs) return r;
+      const all = (r.corrections || []).concat(fs.map((f) => ({ id: f.id, ts: f.ts, from: f.from, to: f.to }))).sort((a, b) => (a.ts < b.ts ? -1 : 1));
+      return Object.assign({}, r, { rating: all[all.length - 1].to, originalRating: r.originalRating || r.rating, corrections: all });
+    });
+  }
+  function stripRatingFixes(reviews) {
+    return reviews.map((r) => {
+      if (!r.corrections) return r;
+      const o = Object.assign({}, r, { rating: r.originalRating || r.rating });
+      delete o.originalRating; delete o.corrections;
+      return o;
+    });
+  }
+
   // ---------- 单词推导 ----------
   function deriveWord(word, revs, today) {
     revs = (revs || []).slice().sort(byTs);
@@ -357,6 +379,6 @@
     };
   }
 
-  SL.engine = { deriveWord, buildIndex, reviewQueue, nodesToCover, weakWalk, validCheckins, streak, longestStreak, reviewCountByDate, overview, categoryBreakdown, dailySeries, weeklySeries, monthlySummary, firstDataDate };
+  SL.engine = { applyRatingFixes, stripRatingFixes, deriveWord, buildIndex, reviewQueue, nodesToCover, weakWalk, validCheckins, streak, longestStreak, reviewCountByDate, overview, categoryBreakdown, dailySeries, weeklySeries, monthlySummary, firstDataDate };
   if (typeof module !== 'undefined') module.exports = SL;
 })(typeof window !== 'undefined' ? window : globalThis);

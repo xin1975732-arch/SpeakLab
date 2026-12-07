@@ -165,12 +165,15 @@
       <div class="table-wrap"><table class="t"><thead><tr><th>节点</th><th>到期日</th><th>完成日</th><th>状态</th></tr></thead><tbody>
         ${d.nodes.map((n) => `<tr><td>${C.nodeLabel(n.key)}</td><td>${n.due}</td><td>${n.doneDate || '—'}</td><td>${{ onTime: '按时完成', late: '逾期补做', declared: '用户声明已学', overdue: '<b style="color:var(--red)">逾期未做</b>', dueToday: '<b style="color:var(--blue)">今天到期</b>', upcoming: '未到期' }[n.state] || n.state}</td></tr>`).join('')}
       </tbody></table></div>` : ''}
-      <div class="section-title">历史测试记录（只增不改）</div>
-      ${d.reviews.length ? `<div class="table-wrap"><table class="t"><thead><tr><th>日期</th><th>时间</th><th>节点</th><th>自评</th><th>主动回忆</th><th>口语输出</th><th>作答</th></tr></thead><tbody>
-        ${d.reviews.slice().reverse().map((r) => `<tr><td>${r.date}</td><td class="faint">${esc((r.ts || '').slice(11, 19))}</td><td>${(r.coveredNodes && r.coveredNodes.length ? r.coveredNodes : [r.node]).map(C.nodeLabel).join(' + ')}${r.late ? ' <span class="flag">逾期</span>' : ''}</td><td>${ui.status(r.rating)}</td><td>${r.activeRecall ? '✓' : '—'}</td><td>${r.spokenOutput ? '✓' : '—'}</td><td class="faint">${esc(r.answer || '')}</td></tr>`).join('')}
+      <div class="section-title">历史测试记录（点错可改自评，原始自评会保留）</div>
+      ${d.reviews.length ? `<div class="table-wrap"><table class="t"><thead><tr><th>日期</th><th>时间</th><th>节点</th><th>自评</th><th>主动回忆</th><th>口语输出</th><th>作答</th><th></th></tr></thead><tbody>
+        ${d.reviews.slice().reverse().map((r) => `<tr><td>${r.date}</td><td class="faint">${esc((r.ts || '').slice(11, 19))}</td><td>${(r.coveredNodes && r.coveredNodes.length ? r.coveredNodes : [r.node]).map(C.nodeLabel).join(' + ')}${r.late ? ' <span class="flag">逾期</span>' : ''}</td><td>${ui.status(r.rating)}${ui.fixedFlag(r)}</td><td>${r.activeRecall ? '✓' : '—'}</td><td>${r.spokenOutput ? '✓' : '—'}</td><td class="faint">${esc(r.answer || '')}</td><td><button class="btn sm ghost" data-fix="${esc(r.id)}">改自评</button></td></tr>`).join('')}
       </tbody></table></div>` : '<div class="faint">还没有测试记录（状态为“未测”，不是“不会”）。</div>'}
     </div>`);
-    ui.modal({ title: '词汇详情', body, wide: true, actions: [{ label: '修改内容', onClick: () => { setTimeout(() => editWord(id), 0); } }, { label: '关闭', cls: 'primary' }] });
+    const dm = ui.modal({ title: '词汇详情', body, wide: true, actions: [{ label: '修改内容', onClick: () => { setTimeout(() => editWord(id), 0); } }, { label: '关闭', cls: 'primary' }] });
+    body.querySelectorAll('[data-fix]').forEach((b) => {
+      b.onclick = () => { const rec = SL.store.state.reviews.find((x) => x.id === b.dataset.fix); if (rec) ui.editRating(rec, () => { dm.close(); SL.pages.wordDetail(id); }); };
+    });
   };
 
   function editWord(id) {
@@ -204,7 +207,7 @@
       list.forEach((r) => cnt[r.rating]++);
       el.innerHTML = `
         <div class="grid g4" style="margin-bottom:16px">
-          <div class="card metric accent-violet"><div class="label">成绩记录（筛选后）</div><div class="value">${list.length}<small> 条</small></div><div class="foot">总计 ${st.reviews.length} 条 · 只增不改</div></div>
+          <div class="card metric accent-violet"><div class="label">成绩记录（筛选后）</div><div class="value">${list.length}<small> 条</small></div><div class="foot">总计 ${st.reviews.length} 条 · 点错可改自评</div></div>
           <div class="card metric accent-lime"><div class="label">熟练</div><div class="value">${cnt.fluent}</div><div class="foot">${U.pct(cnt.fluent, list.length)}</div></div>
           <div class="card metric accent-amber"><div class="label">犹豫</div><div class="value">${cnt.hesitant}</div><div class="foot">${U.pct(cnt.hesitant, list.length)}</div></div>
           <div class="card metric accent-red"><div class="label">不会</div><div class="value">${cnt.unknown}</div><div class="foot">${U.pct(cnt.unknown, list.length)}</div></div>
@@ -217,9 +220,9 @@
             <select class="input" id="s-node"><option value="">全部节点</option>${C.NODES.map((n) => `<option value="${n.key}" ${node === n.key ? 'selected' : ''}>${n.label}</option>`).join('')}<option value="EXTRA" ${node === 'EXTRA' ? 'selected' : ''}>强化/复盘</option></select>
             <span style="margin-left:auto"></span><button class="btn sm" id="csv">导出成绩 CSV</button>
           </div>
-          ${list.length ? `<div class="table-wrap"><table class="t"><thead><tr><th>日期</th><th>时间</th><th>词汇编号</th><th>英文搭配</th><th>所属批次</th><th>复习节点</th><th>掌握程度</th><th>主动回忆</th><th>口语输出</th></tr></thead><tbody>
+          ${list.length ? `<div class="table-wrap"><table class="t"><thead><tr><th>日期</th><th>时间</th><th>词汇编号</th><th>英文搭配</th><th>所属批次</th><th>复习节点</th><th>掌握程度</th><th>主动回忆</th><th>口语输出</th><th></th></tr></thead><tbody>
           ${list.slice(0, 1000).map((r) => { const v = vmap.get(r.vocabId) || {}; return `<tr class="click" data-id="${esc(r.vocabId)}"><td class="nowrap">${r.date}</td><td class="faint">${esc((r.ts || '').slice(11, 19))}</td><td class="mono">${esc(r.vocabId)}</td><td class="phrase">${esc(v.phrase || '')}</td><td>${r.batchDate || '<span class="faint">练习</span>'}</td>
-            <td>${(r.coveredNodes && r.coveredNodes.length ? r.coveredNodes : [r.node]).map(C.nodeLabel).join(' + ')}${r.late ? ' <span class="flag">逾期</span>' : ''}</td><td>${ui.status(r.rating)}</td><td>${r.activeRecall ? '✓' : '—'}</td><td>${r.spokenOutput ? '✓' : '—'}</td></tr>`; }).join('')}
+            <td>${(r.coveredNodes && r.coveredNodes.length ? r.coveredNodes : [r.node]).map(C.nodeLabel).join(' + ')}${r.late ? ' <span class="flag">逾期</span>' : ''}</td><td>${ui.status(r.rating)}${ui.fixedFlag(r)}</td><td>${r.activeRecall ? '✓' : '—'}</td><td>${r.spokenOutput ? '✓' : '—'}</td><td><button class="btn sm ghost" data-fix="${esc(r.id)}">改自评</button></td></tr>`; }).join('')}
           </tbody></table></div>${list.length > 1000 ? '<div class="faint">仅显示最近 1000 条，导出 CSV 可获得全部。</div>' : ''}` : '<div class="empty"><div class="big">📝</div>还没有成绩记录。</div>'}
         </div>`;
       const apply = () => {
@@ -229,6 +232,9 @@
       };
       el.querySelectorAll('.toolbar input, .toolbar select').forEach((x) => { x.onchange = apply; });
       el.querySelectorAll('tr[data-id]').forEach((tr) => { tr.onclick = () => SL.pages.wordDetail(tr.dataset.id); });
+      el.querySelectorAll('[data-fix]').forEach((b) => {
+        b.onclick = (e) => { e.stopPropagation(); const rec = st.reviews.find((x) => x.id === b.dataset.fix); if (rec) ui.editRating(rec, () => SL.app.go('scores', params)); };
+      });
       el.querySelector('#csv').onclick = () => U.download(`SpeakLab_学习成绩_${U.today()}.csv`, scoresCSV(list, vmap), 'text/csv;charset=utf-8');
     },
   };
@@ -241,6 +247,7 @@
       { label: '逾期补做', get: (r) => (r.late ? '是' : '') }, { label: '掌握程度', get: (r) => C.STATUS[r.rating].label },
       { label: '完成主动回忆', get: (r) => (r.activeRecall ? '是' : '否') }, { label: '完成口语输出', get: (r) => (r.spokenOutput ? '是' : '否') },
       { label: '作答', key: 'answer' },
+      { label: '最初自评（修改前）', get: (r) => (r.corrections && r.corrections.length ? C.STATUS[r.originalRating].label : '') },
     ]);
   }
   SL.pages.scoresCSV = scoresCSV;

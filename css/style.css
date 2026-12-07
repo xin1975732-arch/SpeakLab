@@ -255,3 +255,8 @@ table.t tr.click { cursor: pointer; }
 .kv dt { color: var(--ink3); }
 .kv dd { margin: 0; }
 details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
+
+/* 修改自评 */
+.rate button.on { outline: 3px solid var(--violet); outline-offset: 2px; }
+.lastfix { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 13px; }
+.lastfix .btn { margin-left: auto; }

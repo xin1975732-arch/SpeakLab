@@ -55,6 +55,31 @@
       });
     },
 
+    // 修改某条成绩的自评（熟练/犹豫/不会），onDone(newRec) 在保存后调用
+    editRating(rec, onDone) {
+      const body = ui.h(`<div>
+        <div class="msgbox info">点错了可以在这里改。原来的自评和修改时间会保留在记录里，复习节点、薄弱词和熟练率会按新的自评重新计算。</div>
+        <div class="faint" style="margin:8px 0">${esc(rec.date)} · 当前：${ui.status(rec.rating)}${rec.originalRating && rec.originalRating !== rec.rating ? ` · 最初：${ui.status(rec.originalRating)}` : ''}</div>
+        <div class="rate">${C.RATINGS.map((r) => `<button class="r-${r}${r === rec.rating ? ' on' : ''}" data-r="${r}">${C.STATUS[r].label}${r === rec.rating ? '<small>当前</small>' : ''}</button>`).join('')}</div>
+      </div>`);
+      const m = ui.modal({ title: '修改熟练程度', body, actions: [{ label: '取消' }] });
+      body.querySelectorAll('[data-r]').forEach((b) => {
+        b.onclick = async () => {
+          if (b.dataset.r === rec.rating) return m.close();
+          try {
+            const nr = await SL.store.correctRating(rec.id, b.dataset.r);
+            m.close();
+            ui.toast('已改为「' + C.STATUS[b.dataset.r].label + '」', 'ok');
+            if (onDone) onDone(nr);
+          } catch (e) { ui.toast(e.message || String(e), 'bad', 6000); }
+        };
+      });
+      return m;
+    },
+    fixedFlag(r) {
+      return r.corrections && r.corrections.length ? ` <span class="flag info" title="最初自评：${esc((C.STATUS[r.originalRating] || {}).label || '')}，修改 ${r.corrections.length} 次">已修改</span>` : '';
+    },
+
     status(s) { const x = C.STATUS[s] || C.STATUS.untested; return `<span class="st ${x.cls}">${x.label}</span>`; },
     batchStatus(s) { return { pending: '<span class="st st-pending">待补录</span>', complete: '<span class="st st-complete">已入库</span>', partial: '<span class="st st-partial">部分录入</span>' }[s] || s; },
     cat(key, sub) {

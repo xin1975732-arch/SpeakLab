@@ -121,7 +121,19 @@ function batchTSV(prefix) {
     await page.waitForSelector('[data-r]');
     await shot('04_session_reveal');
     await page.click('[data-r="fluent"]');
+    await page.waitForSelector('[data-lastfix]');
     await doSession(rs.slice(1));
+    // 结束页：把第 1 个改成“不会”，检查统计变化，再改回“熟练”
+    await page.click('[data-fixk="0"]');
+    await page.click('.modal [data-r="unknown"]');
+    await page.waitForFunction(() => !document.querySelector('.modal-back') && SL.store.state.ratingFixes.length === 1);
+    await page.waitForSelector('[data-fixk="0"]');
+    const mid = await stats();
+    ok(mid.fluent === 11 && mid.unknown === 2, '结束页修改后应为 11 熟练 / 2 不会：' + JSON.stringify(mid));
+    await page.click('[data-fixk="0"]');
+    await page.click('.modal [data-r="fluent"]');
+    await page.waitForFunction(() => !document.querySelector('.modal-back') && SL.store.state.ratingFixes.length === 2);
+    await page.waitForSelector('[data-back]');
     const s = await stats();
     ok(s.tested === 15 && s.fluent === 12 && s.hesitant === 2 && s.unknown === 1, JSON.stringify(s));
     ok(s.weak === 3, '薄弱词应为 3');
@@ -160,6 +172,34 @@ function batchTSV(prefix) {
       try { await SL.db.tx([{ store: 'reviews', op: 'add', value: r }]); return 'add-ok'; } catch (e) { return 'blocked'; }
     });
     ok(res === 'blocked', res);
+  });
+
+  await step('点错自评可以修改：犹豫→熟练，再改回犹豫；原始成绩不动，修正单独记录且刷新后保留', async () => {
+    await open('2026-12-04', 'scores?rating=hesitant');
+    const before = await stats();
+    const rid = await page.getAttribute('[data-fix]', 'data-fix');
+    await page.click(`[data-fix="${rid}"]`);
+    await page.click('.modal [data-r="fluent"]');
+    await page.waitForTimeout(200);
+    let s = await stats();
+    ok(s.fluent === before.fluent + 1 && s.hesitant === before.hesitant - 1, JSON.stringify([before, s]));
+    await page.reload(); await page.waitForFunction(() => window.SpeakLab);
+    const info = await page.evaluate(async (id) => {
+      const r = SL.store.state.reviews.find((x) => x.id === id);
+      const raw = await SL.db.get('reviews', id);
+      return { now: r.rating, orig: r.originalRating, n: r.corrections.length, raw: raw.rating, fixes: SL.store.state.ratingFixes.length, total: SL.store.state.reviews.length };
+    }, rid);
+    ok(info.now === 'fluent' && info.orig === 'hesitant' && info.raw === 'hesitant' && info.n === 1 && info.fixes === 3 && info.total === 15, JSON.stringify(info));
+    await open('2026-12-04', 'scores');
+    ok(await page.$('.flag:has-text("已修改")'), '应显示“已修改”标记');
+    await shot('05b_scores_fixed');
+    await page.click(`[data-fix="${rid}"]`);
+    await page.click('.modal [data-r="hesitant"]');
+    await page.waitForTimeout(200);
+    s = await stats();
+    ok(s.fluent === before.fluent && s.hesitant === before.hesitant, JSON.stringify(s));
+    const res = await page.evaluate(() => SpeakLab.validate());
+    ok(!res.filter((r) => !r.ok).length, JSON.stringify(res.filter((r) => !r.ok)));
   });
 
   // ---------- 第 2 天：周六 2026-12-05 ----------
