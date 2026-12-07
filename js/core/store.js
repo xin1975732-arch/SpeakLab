@@ -94,7 +94,7 @@
     async importBatch(plan) {
       if (plan.errors.length) throw new Error(plan.errors.join('\n'));
       if (!plan.toAdd.length) throw new Error('没有可导入的词汇');
-      await store.snapshot('导入批次 ' + (plan.batch ? plan.batch.date : '额外练习'));
+      await store.snapshot('导入' + (plan.batch ? '批次 ' + plan.batch.date : String(plan.batchId).startsWith('PT-') ? '句式 ' + plan.batchId.slice(3) : '额外练习'));
       const ops = plan.toAdd.map((v) => ({ store: 'vocab', op: 'add', value: v }));
       if (plan.batch) ops.push({ store: 'batches', op: 'put', value: plan.batch });
       ops.push(store.auditOp('import-batch', { batch: plan.batchId, count: plan.toAdd.length, ids: plan.toAdd.map((v) => v.id) }));

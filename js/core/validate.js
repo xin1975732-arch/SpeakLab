@@ -91,9 +91,10 @@
       else if (U.isValidDate(date) && decl < date) errors.push('实际学习日期不能早于批次日期。');
     }
 
-    const batchId = practice ? 'PRACTICE' : 'B-' + String(date).replace(/-/g, '');
+    const isPattern = opts.kind === 'pattern';
+    const batchId = practice ? 'PRACTICE' : (isPattern ? 'PT-' : 'B-') + String(date).replace(/-/g, '');
     const existingBatch = state.batches.find((b) => b.id === batchId);
-    if (!practice && existingBatch && existingBatch.status !== 'pending') {
+    if (!practice && !isPattern && existingBatch && existingBatch.status !== 'pending') {
       errors.push('批次 ' + date + ' 已经导入过（' + existingBatch.count + ' 个词），同一批次不得重复导入。需要补充个别词请到“我的词库 → 添加词汇”。');
     }
 
@@ -138,7 +139,8 @@
       if (id && usedIds.has(id)) r.errors.push('编号 ' + id + ' 已存在');
 
       if (!r.errors.length) {
-        if (!id) id = practice ? nextPracticeId(usedIds) : nextIdFor(date, usedIds);
+        if (!id) id = practice ? nextPracticeId(usedIds) : isPattern ? nextIdFor(date, usedIds).replace(/^SL-/, 'PT-') : nextIdFor(date, usedIds);
+        while (usedIds.has(id)) id = id.replace(/(\d+)$/, (n) => String(+n + 1).padStart(2, '0'));
         usedIds.add(id);
         if (!usedPhrases.has(np)) usedPhrases.set(np, { id, phrase, batchDate: date, _inImport: true, _line: i + 1 });
         allForSimilar.push({ id, np, batchDate: date });
@@ -150,6 +152,7 @@
           repeatOf: repeatOf || null,
           similarTo: similar.map((x) => x.id),
           kind: opts.kind || 'daily',
+          patternType: isPattern ? String(it.type || it.patternType || '').trim() : undefined,
           declaredLearnedDate: decl || null,
           source: opts.source || 'import',
           createdAt: U.nowIso(),
@@ -161,11 +164,11 @@
     });
 
     if (!opts.items || !opts.items.length) errors.push('没有可导入的词汇');
-    if (!practice && toAdd.length && toAdd.length !== C.DAILY_NEW) warnings.push('本批次有效词汇 ' + toAdd.length + ' 个（标准为每个工作日 ' + C.DAILY_NEW + ' 个）。');
+    if (!practice && !isPattern && toAdd.length && toAdd.length !== C.DAILY_NEW) warnings.push('本批次有效词汇 ' + toAdd.length + ' 个（标准为每个工作日 ' + C.DAILY_NEW + ' 个）。');
     const skipped = rows.filter((r) => r.errors.length).length;
     if (skipped) warnings.push(skipped + ' 行有问题，将被跳过。');
 
-    const batch = practice ? null : {
+    const batch = practice || isPattern ? null : {
       id: batchId, date, status: 'complete', count: toAdd.length + (existingBatch && existingBatch.status !== 'pending' ? existingBatch.count : 0),
       importedAt: U.nowIso(), fingerprint: U.hash(toAdd.map((v) => U.normPhrase(v.phrase)).sort().join('|')),
       note: existingBatch ? existingBatch.note || '' : '', filledFromPending: !!(existingBatch && existingBatch.status === 'pending'),

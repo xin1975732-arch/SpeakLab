@@ -35,13 +35,13 @@
               <div class="actions">${!batch || batch.status === 'pending' ? '<button class="btn violet" id="imp">导入今日批次</button>' : '<button class="btn sm" id="add1">补充单词</button>'}</div></div>
             ${!todayWords.length ? `<div class="empty"><div class="big">📥</div>今日批次还没有入库。<br>每个工作日早上的推送会在打开本页时自动入库；也可以手动粘贴 ${C.DAILY_NEW} 个搭配（Excel 复制即可）。<br><span class="faint">推送 ≠ 学习：导入后不会自动算作已学。</span></div>`
               : `<div class="form-row" style="margin-bottom:14px">
-                  <span class="pill info">共 ${todayWords.length} 个</span><span class="pill ${learnedToday === todayWords.length ? 'ok' : ''}">D0 已完成 ${learnedToday}</span>
+                  <span class="pill info">${todayWords.filter((d) => d.word.kind !== 'pattern').length} 个搭配${todayWords.some((d) => d.word.kind === 'pattern') ? ' + ' + todayWords.filter((d) => d.word.kind === 'pattern').length + ' 个对话句式' : ''}</span><span class="pill ${learnedToday === todayWords.length ? 'ok' : ''}">D0 已完成 ${learnedToday}</span>
                   <span style="margin-left:auto"></span>
                   <button class="btn" id="cards">① 浏览学习卡片</button>
                   <button class="btn primary" id="d0" ${learnedToday === todayWords.length ? 'disabled' : ''}>② 开始 D0 主动回忆（${todayWords.length - learnedToday}）</button>
                 </div>
                 <div class="table-wrap" style="max-height:420px"><table class="t"><thead><tr><th>编号</th><th>分类</th><th>英文搭配</th><th>中文</th><th>状态</th></tr></thead><tbody>
-                ${todayWords.map((d) => `<tr><td class="mono">${esc(d.id)}</td><td>${ui.cat(d.word.category, d.word.subcategory)}</td><td class="phrase">${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${d.learnedDate ? ui.status(d.status) : '<span class="faint">待学习</span>'}</td></tr>`).join('')}
+                ${todayWords.map((d) => `<tr><td class="mono">${esc(d.id)}</td><td>${ui.cat(d.word.category, d.word.subcategory)}</td><td class="phrase">${d.word.kind === 'pattern' ? `<span class="flag info">句式${d.word.patternType ? '·' + esc(d.word.patternType) : ''}</span> ` : ''}${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${d.learnedDate ? ui.status(d.status) : '<span class="faint">待学习</span>'}</td></tr>`).join('')}
                 </tbody></table></div>`}
           </div>
           ${unlearnedOld.length ? `<div class="card" style="margin-top:16px">

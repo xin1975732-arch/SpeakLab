@@ -38,24 +38,44 @@
       const done = new Set(SL.store.meta.pushesImported || []);
       const list = (index.pushes || []).filter((p) => U.isValidDate(p.date) && p.date <= today && p.date >= C.OFFICIAL_START).sort((a, b) => (a.date < b.date ? -1 : 1));
       for (const p of list) {
-        if (done.has(p.date)) continue;
-        const batch = st.batches.find((b) => b.date === p.date && b.id !== 'PRACTICE');
-        if (batch && batch.status !== 'pending') { out.skipped.push({ date: p.date, reason: '当天批次已在词库中（' + batch.count + ' 个），未重复导入' }); await mark(p.date); continue; }
+        const ptDone = (date) => SL.store.state.vocab.some((v) => v.batchId === 'PT-' + date.replace(/-/g, ''));
+        const needWords = !done.has(p.date);
+        const needPatterns = (p.patterns || 0) > 0 && !ptDone(p.date);
+        if (!needWords && !needPatterns) continue;
         let file;
         try { file = await getJSON(p.file || ('pushes/' + p.date + '.json')); }
         catch (e) { out.skipped.push({ date: p.date, reason: '推送文件读取失败' }); continue; }
-        const plan = SL.validate.planBatchImport(SL.store.state, { date: p.date, items: file.items || [], today, source: 'push' });
-        if (plan.errors.length || !plan.toAdd.length) { out.skipped.push({ date: p.date, reason: plan.errors.join('；') || '没有可导入的词' }); await mark(p.date); continue; }
-        plan.batch.note = '每日推送' + (file.generator ? ' · ' + file.generator : '');
-        plan.batch.pushedAt = file.generatedAt || null;
-        await SL.store.importBatch(plan);
-        await mark(p.date);
-        out.imported.push({ date: p.date, count: plan.toAdd.length, warnings: plan.warnings });
+
+        // ① 15 个搭配
+        if (needWords) {
+          const batch = SL.store.state.batches.find((b) => b.date === p.date && b.id !== 'PRACTICE');
+          if (batch && batch.status !== 'pending') out.skipped.push({ date: p.date, reason: '当天批次已在词库中（' + batch.count + ' 个），未重复导入' });
+          else {
+            const plan = SL.validate.planBatchImport(SL.store.state, { date: p.date, items: file.items || [], today, source: 'push' });
+            if (plan.errors.length || !plan.toAdd.length) out.skipped.push({ date: p.date, reason: plan.errors.join('；') || '没有可导入的词' });
+            else {
+              plan.batch.note = '每日推送' + (file.generator ? ' · ' + file.generator : '');
+              plan.batch.pushedAt = file.generatedAt || null;
+              await SL.store.importBatch(plan);
+              out.imported.push({ date: p.date, count: plan.toAdd.length, kind: 'words' });
+            }
+          }
+          await mark(p.date);
+        }
+        // ② 3–5 个对话句式（单独计入“句式”，不占 15 个名额）
+        if ((file.patterns || []).length && !ptDone(p.date)) {
+          const items = file.patterns.map((x) => ({ category: 'WORK', subcategory: x.subcategory || 'Daily Communication', phrase: x.pattern || x.phrase, meaning: x.meaning, example: x.example, exampleZh: x.exampleZh, chinglish: x.usage || x.chinglish || '', type: x.type }));
+          const plan = SL.validate.planBatchImport(SL.store.state, { date: p.date, items, today, source: 'push', kind: 'pattern' });
+          if (plan.toAdd.length && !plan.errors.length) {
+            await SL.store.importBatch(plan);
+            out.imported.push({ date: p.date, count: plan.toAdd.length, kind: 'patterns' });
+          } else if (plan.errors.length) out.skipped.push({ date: p.date, reason: '句式：' + plan.errors.join('；') });
+        }
       }
       const last = list.length ? list[list.length - 1].date : null;
       sync.status = {
         state: 'ok', checkedAt: U.nowIso(), latest: last,
-        message: out.imported.length ? '已接收 ' + out.imported.map((x) => U.shortDate(x.date) + ' 的 ' + x.count + ' 个词').join('、')
+        message: out.imported.length ? '已接收 ' + out.imported.map((x) => U.shortDate(x.date) + ' 的 ' + x.count + (x.kind === 'patterns' ? ' 个句式' : ' 个搭配')).join('、')
           : (last === today ? '今天的推送已在词库中' : U.isWeekend(today) ? '周末没有推送' : '今天的推送还没发布，稍后会自动再查'),
       };
       return out;

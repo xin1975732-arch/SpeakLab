@@ -27,32 +27,35 @@ const server = http.createServer((req, res) => {
   page.on('pageerror', (e) => errors.push(e.message));
   const waitSync = () => page.waitForFunction(() => SL.sync && ['ok', 'offline'].includes(SL.sync.status.state), null, { timeout: 15000 });
 
-  await step('周一打开：自动接收 12/07 推送 15 个词，入库但未学习', async () => {
+  await step('周一打开：自动接收 12/07 推送 15 个搭配 + 4 个对话句式，入库但未学习', async () => {
     await page.goto(url('2026-12-07')); await waitSync(); await page.waitForTimeout(300);
     const r = await page.evaluate(() => { const o = SpeakLab.stats(); const b = SL.store.state.batches.find((x) => x.date === '2026-12-07'); return { v: SL.store.state.vocab.length, untested: o.untested, notLearned: o.notLearned, reviews: SL.store.state.reviews.length, b: b && b.status + ':' + b.count + ':' + b.note, msg: SL.sync.status.message }; });
-    ok(r.v === 15 && r.untested === 15 && r.notLearned === 15 && r.reviews === 0, JSON.stringify(r));
+    ok(r.v === 19 && r.untested === 19 && r.notLearned === 19 && r.reviews === 0, JSON.stringify(r));
+    const pt = await page.evaluate(() => SL.store.state.vocab.filter((v) => v.kind === 'pattern').map((v) => v.id + ':' + v.patternType));
+    ok(pt.length === 4 && pt[0].startsWith('PT-20261207-'), JSON.stringify(pt));
     ok(/complete:15:每日推送/.test(r.b), r.b);
     ok(await page.isVisible('#d0'), '今日学习应出现 D0 按钮');
   });
 
   await step('再次打开不会重复导入', async () => {
     await page.reload(); await waitSync(); await page.waitForTimeout(300);
-    ok((await page.evaluate(() => SL.store.state.vocab.length)) === 15);
+    ok((await page.evaluate(() => SL.store.state.vocab.length)) === 19);
   });
 
   await step('“立即检查”按钮可用，提示今天的推送已在词库中', async () => {
     await page.click('#sync'); await page.waitForTimeout(500);
     const m = await page.evaluate(() => SL.sync.status.message);
     ok(/已在词库/.test(m), m);
+    ok(await page.evaluate(() => SpeakLab.validate().every((x) => x.ok)), '数据校验应全部通过');
   });
 
-  await step('如果当天已手动导入，推送自动跳过，不重复入库', async () => {
+  await step('如果当天已手动导入 15 个，推送的搭配自动跳过，只补收句式', async () => {
     const ctx2 = await browser.newContext(); const p2 = await ctx2.newPage();
     await p2.goto(url('2026-12-07', 'http://localhost:1/')); await p2.waitForFunction(() => SL.sync && SL.sync.status.state === 'offline', null, { timeout: 15000 });
     await p2.evaluate(async () => { const plan = SL.validate.planBatchImport(SL.store.state, { date: '2026-12-07', items: Array.from({ length: 15 }, (_, i) => ({ category: 'FIN', phrase: 'manual phrase ' + i, meaning: 'm' })), today: '2026-12-07' }); await SL.store.importBatch(plan); });
     await p2.goto(url('2026-12-07')); await p2.waitForFunction(() => SL.sync && SL.sync.status.state === 'ok', null, { timeout: 15000 });
     const n = await p2.evaluate(() => SL.store.state.vocab.length);
-    ok(n === 15, '应保持手动导入的 15 个，实际 ' + n);
+    ok(n === 19, '应为手动 15 + 句式 4，实际 ' + n);
     await ctx2.close();
   });
 

@@ -487,7 +487,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
     ],
 
     WEEKDAY_TASKS: [
-      { key: 'new', label: '新词学习（15 个搭配，完成 D0 主动回忆）' },
+      { key: 'new', label: '新词学习（15 个搭配 + 3–5 个对话句式，完成 D0 主动回忆）' },
       { key: 'due', label: '到期复习' },
       { key: 'recall', label: '主动回忆（先看中文，说出/写出英文）' },
       { key: 'shadow', label: '商业对话跟读' },
@@ -745,6 +745,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
       repeated: G.filter((g) => g.pushes > 1).map((g) => ({ phrase: g.first.word.phrase, pushes: g.pushes, ids: g.records.map((d) => d.id) })),
       daily: o.filter((d) => (d.word.kind || 'daily') === 'daily').length,
       conversation: o.filter((d) => d.word.kind === 'conversation').length,
+      patterns: o.filter((d) => d.word.kind === 'pattern').length,
       tested,
       fluent,
       hesitant: count('hesitant'),
@@ -1012,9 +1013,10 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
       else if (U.isValidDate(date) && decl < date) errors.push('实际学习日期不能早于批次日期。');
     }
 
-    const batchId = practice ? 'PRACTICE' : 'B-' + String(date).replace(/-/g, '');
+    const isPattern = opts.kind === 'pattern';
+    const batchId = practice ? 'PRACTICE' : (isPattern ? 'PT-' : 'B-') + String(date).replace(/-/g, '');
     const existingBatch = state.batches.find((b) => b.id === batchId);
-    if (!practice && existingBatch && existingBatch.status !== 'pending') {
+    if (!practice && !isPattern && existingBatch && existingBatch.status !== 'pending') {
       errors.push('批次 ' + date + ' 已经导入过（' + existingBatch.count + ' 个词），同一批次不得重复导入。需要补充个别词请到“我的词库 → 添加词汇”。');
     }
 
@@ -1059,7 +1061,8 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
       if (id && usedIds.has(id)) r.errors.push('编号 ' + id + ' 已存在');
 
       if (!r.errors.length) {
-        if (!id) id = practice ? nextPracticeId(usedIds) : nextIdFor(date, usedIds);
+        if (!id) id = practice ? nextPracticeId(usedIds) : isPattern ? nextIdFor(date, usedIds).replace(/^SL-/, 'PT-') : nextIdFor(date, usedIds);
+        while (usedIds.has(id)) id = id.replace(/(\d+)$/, (n) => String(+n + 1).padStart(2, '0'));
         usedIds.add(id);
         if (!usedPhrases.has(np)) usedPhrases.set(np, { id, phrase, batchDate: date, _inImport: true, _line: i + 1 });
         allForSimilar.push({ id, np, batchDate: date });
@@ -1071,6 +1074,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
           repeatOf: repeatOf || null,
           similarTo: similar.map((x) => x.id),
           kind: opts.kind || 'daily',
+          patternType: isPattern ? String(it.type || it.patternType || '').trim() : undefined,
           declaredLearnedDate: decl || null,
           source: opts.source || 'import',
           createdAt: U.nowIso(),
@@ -1082,11 +1086,11 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
     });
 
     if (!opts.items || !opts.items.length) errors.push('没有可导入的词汇');
-    if (!practice && toAdd.length && toAdd.length !== C.DAILY_NEW) warnings.push('本批次有效词汇 ' + toAdd.length + ' 个（标准为每个工作日 ' + C.DAILY_NEW + ' 个）。');
+    if (!practice && !isPattern && toAdd.length && toAdd.length !== C.DAILY_NEW) warnings.push('本批次有效词汇 ' + toAdd.length + ' 个（标准为每个工作日 ' + C.DAILY_NEW + ' 个）。');
     const skipped = rows.filter((r) => r.errors.length).length;
     if (skipped) warnings.push(skipped + ' 行有问题，将被跳过。');
 
-    const batch = practice ? null : {
+    const batch = practice || isPattern ? null : {
       id: batchId, date, status: 'complete', count: toAdd.length + (existingBatch && existingBatch.status !== 'pending' ? existingBatch.count : 0),
       importedAt: U.nowIso(), fingerprint: U.hash(toAdd.map((v) => U.normPhrase(v.phrase)).sort().join('|')),
       note: existingBatch ? existingBatch.note || '' : '', filledFromPending: !!(existingBatch && existingBatch.status === 'pending'),
@@ -1489,7 +1493,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
     async importBatch(plan) {
       if (plan.errors.length) throw new Error(plan.errors.join('\n'));
       if (!plan.toAdd.length) throw new Error('没有可导入的词汇');
-      await store.snapshot('导入批次 ' + (plan.batch ? plan.batch.date : '额外练习'));
+      await store.snapshot('导入' + (plan.batch ? '批次 ' + plan.batch.date : String(plan.batchId).startsWith('PT-') ? '句式 ' + plan.batchId.slice(3) : '额外练习'));
       const ops = plan.toAdd.map((v) => ({ store: 'vocab', op: 'add', value: v }));
       if (plan.batch) ops.push({ store: 'batches', op: 'put', value: plan.batch });
       ops.push(store.auditOp('import-batch', { batch: plan.batchId, count: plan.toAdd.length, ids: plan.toAdd.map((v) => v.id) }));
@@ -1778,24 +1782,44 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
       const done = new Set(SL.store.meta.pushesImported || []);
       const list = (index.pushes || []).filter((p) => U.isValidDate(p.date) && p.date <= today && p.date >= C.OFFICIAL_START).sort((a, b) => (a.date < b.date ? -1 : 1));
       for (const p of list) {
-        if (done.has(p.date)) continue;
-        const batch = st.batches.find((b) => b.date === p.date && b.id !== 'PRACTICE');
-        if (batch && batch.status !== 'pending') { out.skipped.push({ date: p.date, reason: '当天批次已在词库中（' + batch.count + ' 个），未重复导入' }); await mark(p.date); continue; }
+        const ptDone = (date) => SL.store.state.vocab.some((v) => v.batchId === 'PT-' + date.replace(/-/g, ''));
+        const needWords = !done.has(p.date);
+        const needPatterns = (p.patterns || 0) > 0 && !ptDone(p.date);
+        if (!needWords && !needPatterns) continue;
         let file;
         try { file = await getJSON(p.file || ('pushes/' + p.date + '.json')); }
         catch (e) { out.skipped.push({ date: p.date, reason: '推送文件读取失败' }); continue; }
-        const plan = SL.validate.planBatchImport(SL.store.state, { date: p.date, items: file.items || [], today, source: 'push' });
-        if (plan.errors.length || !plan.toAdd.length) { out.skipped.push({ date: p.date, reason: plan.errors.join('；') || '没有可导入的词' }); await mark(p.date); continue; }
-        plan.batch.note = '每日推送' + (file.generator ? ' · ' + file.generator : '');
-        plan.batch.pushedAt = file.generatedAt || null;
-        await SL.store.importBatch(plan);
-        await mark(p.date);
-        out.imported.push({ date: p.date, count: plan.toAdd.length, warnings: plan.warnings });
+
+        // ① 15 个搭配
+        if (needWords) {
+          const batch = SL.store.state.batches.find((b) => b.date === p.date && b.id !== 'PRACTICE');
+          if (batch && batch.status !== 'pending') out.skipped.push({ date: p.date, reason: '当天批次已在词库中（' + batch.count + ' 个），未重复导入' });
+          else {
+            const plan = SL.validate.planBatchImport(SL.store.state, { date: p.date, items: file.items || [], today, source: 'push' });
+            if (plan.errors.length || !plan.toAdd.length) out.skipped.push({ date: p.date, reason: plan.errors.join('；') || '没有可导入的词' });
+            else {
+              plan.batch.note = '每日推送' + (file.generator ? ' · ' + file.generator : '');
+              plan.batch.pushedAt = file.generatedAt || null;
+              await SL.store.importBatch(plan);
+              out.imported.push({ date: p.date, count: plan.toAdd.length, kind: 'words' });
+            }
+          }
+          await mark(p.date);
+        }
+        // ② 3–5 个对话句式（单独计入“句式”，不占 15 个名额）
+        if ((file.patterns || []).length && !ptDone(p.date)) {
+          const items = file.patterns.map((x) => ({ category: 'WORK', subcategory: x.subcategory || 'Daily Communication', phrase: x.pattern || x.phrase, meaning: x.meaning, example: x.example, exampleZh: x.exampleZh, chinglish: x.usage || x.chinglish || '', type: x.type }));
+          const plan = SL.validate.planBatchImport(SL.store.state, { date: p.date, items, today, source: 'push', kind: 'pattern' });
+          if (plan.toAdd.length && !plan.errors.length) {
+            await SL.store.importBatch(plan);
+            out.imported.push({ date: p.date, count: plan.toAdd.length, kind: 'patterns' });
+          } else if (plan.errors.length) out.skipped.push({ date: p.date, reason: '句式：' + plan.errors.join('；') });
+        }
       }
       const last = list.length ? list[list.length - 1].date : null;
       sync.status = {
         state: 'ok', checkedAt: U.nowIso(), latest: last,
-        message: out.imported.length ? '已接收 ' + out.imported.map((x) => U.shortDate(x.date) + ' 的 ' + x.count + ' 个词').join('、')
+        message: out.imported.length ? '已接收 ' + out.imported.map((x) => U.shortDate(x.date) + ' 的 ' + x.count + (x.kind === 'patterns' ? ' 个句式' : ' 个搭配')).join('、')
           : (last === today ? '今天的推送已在词库中' : U.isWeekend(today) ? '周末没有推送' : '今天的推送还没发布，稍后会自动再查'),
       };
       return out;
@@ -2360,7 +2384,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
 
         <div class="section-title">词库与掌握</div>
         <div class="grid g6">
-          ${metric('累计入库（去重）', o.total, '个独立搭配', 'violet', 'library', '', `推送记录 ${o.records} 条${o.repeats ? ` · 重复推送 ${o.repeats} 次` : ''}${o.conversation ? ` · 含实战 ${o.conversation}` : ''}${o.practice ? ` · 额外练习 ${o.practice} 不计入` : ''}`)}
+          ${metric('累计入库（去重）', o.total, '个独立搭配', 'violet', 'library', '', `推送记录 ${o.records} 条${o.repeats ? ` · 重复推送 ${o.repeats} 次` : ''}${o.patterns ? ` · 含句式 ${o.patterns}` : ''}${o.conversation ? ` · 含实战 ${o.conversation}` : ''}${o.practice ? ` · 额外练习 ${o.practice} 不计入` : ''}`)}
           ${metric('实际测试', o.tested, '个', 'blue', 'library', 'tested=1', '至少有 1 条测试记录')}
           ${metric('熟练', o.fluent, '个', 'lime', 'library', 'status=fluent', '最近一次自评为熟练')}
           ${metric('犹豫', o.hesitant, '个', 'amber', 'library', 'status=hesitant', '最近一次自评为犹豫')}
@@ -2489,13 +2513,13 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
               <div class="actions">${!batch || batch.status === 'pending' ? '<button class="btn violet" id="imp">导入今日批次</button>' : '<button class="btn sm" id="add1">补充单词</button>'}</div></div>
             ${!todayWords.length ? `<div class="empty"><div class="big">📥</div>今日批次还没有入库。<br>每个工作日早上的推送会在打开本页时自动入库；也可以手动粘贴 ${C.DAILY_NEW} 个搭配（Excel 复制即可）。<br><span class="faint">推送 ≠ 学习：导入后不会自动算作已学。</span></div>`
               : `<div class="form-row" style="margin-bottom:14px">
-                  <span class="pill info">共 ${todayWords.length} 个</span><span class="pill ${learnedToday === todayWords.length ? 'ok' : ''}">D0 已完成 ${learnedToday}</span>
+                  <span class="pill info">${todayWords.filter((d) => d.word.kind !== 'pattern').length} 个搭配${todayWords.some((d) => d.word.kind === 'pattern') ? ' + ' + todayWords.filter((d) => d.word.kind === 'pattern').length + ' 个对话句式' : ''}</span><span class="pill ${learnedToday === todayWords.length ? 'ok' : ''}">D0 已完成 ${learnedToday}</span>
                   <span style="margin-left:auto"></span>
                   <button class="btn" id="cards">① 浏览学习卡片</button>
                   <button class="btn primary" id="d0" ${learnedToday === todayWords.length ? 'disabled' : ''}>② 开始 D0 主动回忆（${todayWords.length - learnedToday}）</button>
                 </div>
                 <div class="table-wrap" style="max-height:420px"><table class="t"><thead><tr><th>编号</th><th>分类</th><th>英文搭配</th><th>中文</th><th>状态</th></tr></thead><tbody>
-                ${todayWords.map((d) => `<tr><td class="mono">${esc(d.id)}</td><td>${ui.cat(d.word.category, d.word.subcategory)}</td><td class="phrase">${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${d.learnedDate ? ui.status(d.status) : '<span class="faint">待学习</span>'}</td></tr>`).join('')}
+                ${todayWords.map((d) => `<tr><td class="mono">${esc(d.id)}</td><td>${ui.cat(d.word.category, d.word.subcategory)}</td><td class="phrase">${d.word.kind === 'pattern' ? `<span class="flag info">句式${d.word.patternType ? '·' + esc(d.word.patternType) : ''}</span> ` : ''}${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${d.learnedDate ? ui.status(d.status) : '<span class="faint">待学习</span>'}</td></tr>`).join('')}
                 </tbody></table></div>`}
           </div>
           ${unlearnedOld.length ? `<div class="card" style="margin-top:16px">
@@ -2858,7 +2882,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
       L.innerHTML = `<div class="faint" style="margin-bottom:8px">共 ${list.length} 个${list.length > 500 ? '（显示前 500 个，请用筛选缩小范围）' : ''}。点击行查看完整记录。</div>
         <div class="table-wrap"><table class="t"><thead><tr><th>编号</th><th>批次</th><th>分类</th><th>英文搭配</th><th>中文含义</th><th>状态</th><th>复习节点</th><th>下次复习</th><th>测试</th></tr></thead><tbody>
         ${shown.map((d) => `<tr class="click" data-id="${esc(d.id)}"><td class="mono">${esc(d.id)}</td><td class="nowrap">${d.word.batchDate || '<span class="faint">练习</span>'}</td><td>${ui.cat(d.word.category, d.word.subcategory)}</td>
-          <td class="phrase">${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${ui.status(d.status)}${d.weak.inWeak ? ' <span class="flag">薄弱</span>' : ''}${d.word.repeatOf ? ` <span class="flag info" title="与 ${esc(d.word.repeatOf)} 相同，独立词数只算一次">重复推送</span>` : ''}${d.word.similarTo && d.word.similarTo.length ? ` <span class="flag" style="background:#eef6ff;color:#145f8f;border-color:#cde6fb" title="相近：${esc(d.word.similarTo.join('、'))}">相近表达</span>` : ''}${d.word.kind === 'conversation' ? ' <span class="flag info">实战</span>' : ''}</td>
+          <td class="phrase">${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${ui.status(d.status)}${d.weak.inWeak ? ' <span class="flag">薄弱</span>' : ''}${d.word.repeatOf ? ` <span class="flag info" title="与 ${esc(d.word.repeatOf)} 相同，独立词数只算一次">重复推送</span>` : ''}${d.word.similarTo && d.word.similarTo.length ? ` <span class="flag" style="background:#eef6ff;color:#145f8f;border-color:#cde6fb" title="相近：${esc(d.word.similarTo.join('、'))}">相近表达</span>` : ''}${d.word.kind === 'conversation' ? ' <span class="flag info">实战</span>' : ''}${d.word.kind === 'pattern' ? ` <span class="flag info">句式${d.word.patternType ? '·' + esc(d.word.patternType) : ''}</span>` : ''}</td>
           <td>${d.learnedDate ? ui.nodes(d) : '<span class="faint">未学习</span>'}${d.learnedSource === 'declared' ? ' <span class="flag info" title="学习日期由用户补录时声明">声明</span>' : ''}</td>
           <td class="nowrap">${d.learnedDate ? (d.nextReviewDate || '全部完成') : '—'}</td><td>${d.reviews.length}</td></tr>`).join('')}
         </tbody></table></div>`;
@@ -2876,7 +2900,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
       { label: '唯一编号', get: (d) => d.id }, { label: '学习批次日期', get: (d) => d.word.batchDate || '' },
       { label: '额外练习', get: (d) => (d.word.practice ? '是' : '') },
       { label: '所属分类', get: (d) => (C.cat(d.word.category) || {}).name }, { label: '子类', get: (d) => d.word.subcategory },
-      { label: '类型', get: (d) => (d.word.kind === 'conversation' ? '实战表达' : '每日批次') }, { label: '重复推送自', get: (d) => d.word.repeatOf || '' }, { label: '相近表达', get: (d) => (d.word.similarTo || []).join('|') },
+      { label: '类型', get: (d) => ({ conversation: '实战表达', pattern: '对话句式' + (d.word.patternType ? '·' + d.word.patternType : '') }[d.word.kind] || '每日批次') }, { label: '重复推送自', get: (d) => d.word.repeatOf || '' }, { label: '相近表达', get: (d) => (d.word.similarTo || []).join('|') },
       { label: '英文搭配', get: (d) => d.word.phrase }, { label: '中文含义', get: (d) => d.word.meaning },
       { label: '英文例句', get: (d) => d.word.example }, { label: '中文翻译', get: (d) => d.word.exampleZh },
       { label: '常见中式英语错误', get: (d) => d.word.chinglish },
@@ -3521,7 +3545,7 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
     const runSync = async () => {
       try {
         const r = await SL.sync.check();
-        r.imported.forEach((x) => ui.toast(`📬 收到 ${x.date} 推送：${x.count} 个新搭配已入库（未学习），去“今日学习”做 D0`, 'ok', 9000));
+        if (r.imported.length) ui.toast(`📬 收到推送：${r.imported.map((x) => x.date.slice(5) + ' ' + x.count + (x.kind === 'patterns' ? ' 个对话句式' : ' 个搭配')).join('，')}。已入库（未学习），去“今日学习”做 D0`, 'ok', 9000);
         if (!r.imported.length && app.current === 'today') app.refresh();
       } catch (e) { console.warn('push sync', e); }
     };

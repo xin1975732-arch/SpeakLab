@@ -49,7 +49,7 @@
     ],
 
     WEEKDAY_TASKS: [
-      { key: 'new', label: '新词学习（15 个搭配，完成 D0 主动回忆）' },
+      { key: 'new', label: '新词学习（15 个搭配 + 3–5 个对话句式，完成 D0 主动回忆）' },
       { key: 'due', label: '到期复习' },
       { key: 'recall', label: '主动回忆（先看中文，说出/写出英文）' },
       { key: 'shadow', label: '商业对话跟读' },

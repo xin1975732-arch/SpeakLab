@@ -139,5 +139,44 @@
    "exampleZh": "我们需要在销售目标和利润率目标之间找到平衡点。",
    "chinglish": ""
   }
- ]
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's your take on ...?",
+   "meaning": "你怎么看……？（征求对方看法）",
+   "example": "What's your take on the new pricing proposal?",
+   "exampleZh": "你怎么看新的定价方案？",
+   "usage": "比 What do you think about...? 更自然、更显专业；不要说 How do you think...?"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "The short answer is ..., but ...",
+   "meaning": "简单来说是……，不过……（先给结论再补充）",
+   "example": "The short answer is yes, but it depends on the order volume.",
+   "exampleZh": "简单来说可以，不过要看订单量。",
+   "usage": "先给结论，再讲条件，财务汇报时特别好用"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Daily Communication",
+   "pattern": "Let me think about that for a second.",
+   "meaning": "让我想一下。（争取思考时间）",
+   "example": "Let me think about that for a second... I'd say the risk is manageable.",
+   "exampleZh": "让我想一下……我觉得风险是可控的。",
+   "usage": "比沉默或 Emm... 更得体；不要说 Wait me think"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "So what you're saying is ...?",
+   "meaning": "所以你的意思是……？（复述确认）",
+   "example": "So what you're saying is we should delay the launch by a month?",
+   "exampleZh": "所以你的意思是我们应该把上市推迟一个月？",
+   "usage": "听不太确定时用它复述，既确认理解又不显得没听懂"
+  }
+ ],
+ "patternsAddedAt": "2026-12-07T08:54:34.596Z"
 }

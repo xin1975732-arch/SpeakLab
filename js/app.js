@@ -124,7 +124,7 @@
     const runSync = async () => {
       try {
         const r = await SL.sync.check();
-        r.imported.forEach((x) => ui.toast(`📬 收到 ${x.date} 推送：${x.count} 个新搭配已入库（未学习），去“今日学习”做 D0`, 'ok', 9000));
+        if (r.imported.length) ui.toast(`📬 收到推送：${r.imported.map((x) => x.date.slice(5) + ' ' + x.count + (x.kind === 'patterns' ? ' 个对话句式' : ' 个搭配')).join('，')}。已入库（未学习），去“今日学习”做 D0`, 'ok', 9000);
         if (!r.imported.length && app.current === 'today') app.refresh();
       } catch (e) { console.warn('push sync', e); }
     };

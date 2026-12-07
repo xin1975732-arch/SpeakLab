@@ -1,5 +1,8 @@
 /* 发布一天的推送：node tools/publish-push.js pushes/drafts/YYYY-MM-DD.json
- * 草稿格式：{ "date": "YYYY-MM-DD", "items": [ {category, subcategory, phrase, meaning, example, exampleZh, chinglish}, ... ] }
+ * 草稿格式：{ "date": "YYYY-MM-DD",
+ *   "items": [ 15 个 {category, subcategory, phrase, meaning, example, exampleZh, chinglish} ],
+ *   "patterns": [ 3–5 个 {type: 提问|回答|思考|回应|澄清|过渡|总结, pattern, meaning, example, exampleZh, usage} ] }
+ * 只补充句式：草稿只写 date + patterns，且当天已发布过搭配，则把句式追加到当天的推送文件。
  * 与历史恢复包和以往推送比对：同一搭配不得再次推送（相近表达只提示）。校验通过才写入 pushes/ 并更新 index.json。 */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -25,6 +28,41 @@ index.pushes.filter((p) => p.date !== date).forEach((p) => {
   JSON.parse(fs.readFileSync(path.join(root, p.file), 'utf8')).items.forEach((it, i) => vocab.push({ id: 'P-' + p.date + '-' + i, batchId: 'B-' + p.date.replace(/-/g, ''), batchDate: p.date, phrase: it.phrase }));
 });
 
+const PATTERN_TYPES = ['提问', '回答', '思考', '回应', '澄清', '过渡', '总结'];
+const existing = index.pushes.find((p) => p.date === date);
+const patternsOnly = !draft.items && Array.isArray(draft.patterns) && existing;
+// 以往句式也纳入查重
+index.pushes.forEach((p) => {
+  const f = JSON.parse(fs.readFileSync(path.join(root, p.file), 'utf8'));
+  (f.patterns || []).forEach((x, i) => vocab.push({ id: 'PP-' + p.date + '-' + i, batchId: 'PT-' + p.date.replace(/-/g, ''), batchDate: p.date, phrase: x.pattern }));
+});
+function checkPatterns(errors) {
+  const ps = draft.patterns || [];
+  if (ps.length < 3 || ps.length > 5) errors.push('对话句式需要 3–5 个，实际 ' + ps.length);
+  const items = ps.map((x) => ({ category: 'WORK', subcategory: x.subcategory || 'Daily Communication', phrase: x.pattern, meaning: x.meaning, example: x.example, exampleZh: x.exampleZh, type: x.type }));
+  const plan = V.planBatchImport({ vocab, batches: [], reviews: [], checkins: [], speaking: [] }, { date, items, today, source: 'push', kind: 'pattern' });
+  errors.push(...plan.errors.filter((e) => !/本批次有效/.test(e)));
+  plan.rows.forEach((r, i) => {
+    r.errors.forEach((e) => errors.push('句式 ' + r.line + ' ' + (r.raw.phrase || '') + '：' + e));
+    r.warnings.filter((w) => /完全相同/.test(w)).forEach((w) => errors.push('句式 ' + r.line + ' ' + r.raw.phrase + '：' + w));
+    if (!PATTERN_TYPES.includes(ps[i].type)) errors.push('句式 ' + r.line + ' 类型必须是 ' + PATTERN_TYPES.join('/'));
+    ['example', 'exampleZh'].forEach((k) => { if (!ps[i][k]) errors.push('句式 ' + r.line + ' 缺少 ' + k); });
+  });
+}
+if (patternsOnly) {
+  const errors = [];
+  const f = JSON.parse(fs.readFileSync(path.join(root, existing.file), 'utf8'));
+  if ((f.patterns || []).length) errors.push(date + ' 已有句式，不重复追加');
+  checkPatterns(errors);
+  if (errors.length) { console.error('未发布：\n- ' + errors.join('\n- ')); process.exit(1); }
+  f.patterns = draft.patterns; f.patternsAddedAt = new Date().toISOString();
+  fs.writeFileSync(path.join(root, existing.file), JSON.stringify(f, null, 1) + '\n');
+  existing.patterns = draft.patterns.length; index.updatedAt = f.patternsAddedAt;
+  fs.writeFileSync(idxPath, JSON.stringify(index, null, 1) + '\n');
+  console.log('已发布 ' + existing.file + ' 的 ' + draft.patterns.length + ' 个对话句式');
+  process.exit(0);
+}
+
 const errors = [];
 if (!U.isValidDate(date)) errors.push('日期无效');
 if (U.isWeekend(date)) errors.push('周末不推送');
@@ -38,15 +76,16 @@ plan.rows.forEach((r) => {
   ['example', 'exampleZh'].forEach((k) => { if (!r.raw[k]) errors.push('第 ' + r.line + ' 行缺少 ' + k); });
   r.warnings.filter((w) => /相近/.test(w)).forEach((w) => console.log('提示 第 ' + r.line + ' 行 ' + r.raw.phrase + '：' + w));
 });
+if (draft.patterns) checkPatterns(errors);
 const cats = {};
 draft.items.forEach((it) => { const c = C.resolveCategory(it.category); cats[c] = (cats[c] || 0) + 1; });
 if (errors.length) { console.error('未发布：\n- ' + errors.join('\n- ')); process.exit(1); }
 
 const file = 'pushes/' + date + '.json';
-const out = { app: 'SpeakLab', date, generatedAt: new Date().toISOString(), generator: draft.generator || 'Claude', items: draft.items };
+const out = { app: 'SpeakLab', date, generatedAt: new Date().toISOString(), generator: draft.generator || 'Claude', items: draft.items, patterns: draft.patterns || [] };
 fs.writeFileSync(path.join(root, file), JSON.stringify(out, null, 1) + '\n');
-index.pushes.push({ date, file, count: draft.items.length });
+index.pushes.push({ date, file, count: draft.items.length, patterns: (draft.patterns || []).length });
 index.pushes.sort((a, b) => (a.date < b.date ? -1 : 1));
 index.updatedAt = out.generatedAt;
 fs.writeFileSync(idxPath, JSON.stringify(index, null, 1) + '\n');
-console.log('已发布 ' + file + '：' + draft.items.length + ' 个，分类 ' + JSON.stringify(cats));
+console.log('已发布 ' + file + '：' + draft.items.length + ' 个搭配 + ' + (draft.patterns || []).length + ' 个对话句式，分类 ' + JSON.stringify(cats));

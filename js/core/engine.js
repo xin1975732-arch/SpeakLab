@@ -189,6 +189,7 @@
       repeated: G.filter((g) => g.pushes > 1).map((g) => ({ phrase: g.first.word.phrase, pushes: g.pushes, ids: g.records.map((d) => d.id) })),
       daily: o.filter((d) => (d.word.kind || 'daily') === 'daily').length,
       conversation: o.filter((d) => d.word.kind === 'conversation').length,
+      patterns: o.filter((d) => d.word.kind === 'pattern').length,
       tested,
       fluent,
       hesitant: count('hesitant'),

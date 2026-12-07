@@ -73,7 +73,7 @@
       L.innerHTML = `<div class="faint" style="margin-bottom:8px">共 ${list.length} 个${list.length > 500 ? '（显示前 500 个，请用筛选缩小范围）' : ''}。点击行查看完整记录。</div>
         <div class="table-wrap"><table class="t"><thead><tr><th>编号</th><th>批次</th><th>分类</th><th>英文搭配</th><th>中文含义</th><th>状态</th><th>复习节点</th><th>下次复习</th><th>测试</th></tr></thead><tbody>
         ${shown.map((d) => `<tr class="click" data-id="${esc(d.id)}"><td class="mono">${esc(d.id)}</td><td class="nowrap">${d.word.batchDate || '<span class="faint">练习</span>'}</td><td>${ui.cat(d.word.category, d.word.subcategory)}</td>
-          <td class="phrase">${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${ui.status(d.status)}${d.weak.inWeak ? ' <span class="flag">薄弱</span>' : ''}${d.word.repeatOf ? ` <span class="flag info" title="与 ${esc(d.word.repeatOf)} 相同，独立词数只算一次">重复推送</span>` : ''}${d.word.similarTo && d.word.similarTo.length ? ` <span class="flag" style="background:#eef6ff;color:#145f8f;border-color:#cde6fb" title="相近：${esc(d.word.similarTo.join('、'))}">相近表达</span>` : ''}${d.word.kind === 'conversation' ? ' <span class="flag info">实战</span>' : ''}</td>
+          <td class="phrase">${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${ui.status(d.status)}${d.weak.inWeak ? ' <span class="flag">薄弱</span>' : ''}${d.word.repeatOf ? ` <span class="flag info" title="与 ${esc(d.word.repeatOf)} 相同，独立词数只算一次">重复推送</span>` : ''}${d.word.similarTo && d.word.similarTo.length ? ` <span class="flag" style="background:#eef6ff;color:#145f8f;border-color:#cde6fb" title="相近：${esc(d.word.similarTo.join('、'))}">相近表达</span>` : ''}${d.word.kind === 'conversation' ? ' <span class="flag info">实战</span>' : ''}${d.word.kind === 'pattern' ? ` <span class="flag info">句式${d.word.patternType ? '·' + esc(d.word.patternType) : ''}</span>` : ''}</td>
           <td>${d.learnedDate ? ui.nodes(d) : '<span class="faint">未学习</span>'}${d.learnedSource === 'declared' ? ' <span class="flag info" title="学习日期由用户补录时声明">声明</span>' : ''}</td>
           <td class="nowrap">${d.learnedDate ? (d.nextReviewDate || '全部完成') : '—'}</td><td>${d.reviews.length}</td></tr>`).join('')}
         </tbody></table></div>`;
@@ -91,7 +91,7 @@
       { label: '唯一编号', get: (d) => d.id }, { label: '学习批次日期', get: (d) => d.word.batchDate || '' },
       { label: '额外练习', get: (d) => (d.word.practice ? '是' : '') },
       { label: '所属分类', get: (d) => (C.cat(d.word.category) || {}).name }, { label: '子类', get: (d) => d.word.subcategory },
-      { label: '类型', get: (d) => (d.word.kind === 'conversation' ? '实战表达' : '每日批次') }, { label: '重复推送自', get: (d) => d.word.repeatOf || '' }, { label: '相近表达', get: (d) => (d.word.similarTo || []).join('|') },
+      { label: '类型', get: (d) => ({ conversation: '实战表达', pattern: '对话句式' + (d.word.patternType ? '·' + d.word.patternType : '') }[d.word.kind] || '每日批次') }, { label: '重复推送自', get: (d) => d.word.repeatOf || '' }, { label: '相近表达', get: (d) => (d.word.similarTo || []).join('|') },
       { label: '英文搭配', get: (d) => d.word.phrase }, { label: '中文含义', get: (d) => d.word.meaning },
       { label: '英文例句', get: (d) => d.word.example }, { label: '中文翻译', get: (d) => d.word.exampleZh },
       { label: '常见中式英语错误', get: (d) => d.word.chinglish },

@@ -39,7 +39,7 @@
 
         <div class="section-title">词库与掌握</div>
         <div class="grid g6">
-          ${metric('累计入库（去重）', o.total, '个独立搭配', 'violet', 'library', '', `推送记录 ${o.records} 条${o.repeats ? ` · 重复推送 ${o.repeats} 次` : ''}${o.conversation ? ` · 含实战 ${o.conversation}` : ''}${o.practice ? ` · 额外练习 ${o.practice} 不计入` : ''}`)}
+          ${metric('累计入库（去重）', o.total, '个独立搭配', 'violet', 'library', '', `推送记录 ${o.records} 条${o.repeats ? ` · 重复推送 ${o.repeats} 次` : ''}${o.patterns ? ` · 含句式 ${o.patterns}` : ''}${o.conversation ? ` · 含实战 ${o.conversation}` : ''}${o.practice ? ` · 额外练习 ${o.practice} 不计入` : ''}`)}
           ${metric('实际测试', o.tested, '个', 'blue', 'library', 'tested=1', '至少有 1 条测试记录')}
           ${metric('熟练', o.fluent, '个', 'lime', 'library', 'status=fluent', '最近一次自评为熟练')}
           ${metric('犹豫', o.hesitant, '个', 'amber', 'library', 'status=hesitant', '最近一次自评为犹豫')}
