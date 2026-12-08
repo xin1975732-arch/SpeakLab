@@ -1,0 +1,190 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T05:48:44.103Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Challenge the assumptions",
+   "meaning": "质疑 / 推敲（计划、预测背后的）假设",
+   "example": "As a finance BP, part of my job is to challenge the assumptions behind the sales plan.",
+   "exampleZh": "作为财务 BP，我的职责之一就是推敲销售计划背后的假设。",
+   "chinglish": "不要说 question the hypothesis；商业里的“假设”用 assumptions"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Protect our margins",
+   "meaning": "守住利润率",
+   "example": "We can offer a holiday discount, but we still need to protect our margins on the flagship model.",
+   "exampleZh": "我们可以做节日折扣，但旗舰机型的利润率还是要守住。",
+   "chinglish": "不要说 keep our profit rate；利润率是 margin"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Lock down the budget",
+   "meaning": "敲定预算（不再改动）",
+   "example": "We need to lock down next year's budget before the board meeting in January.",
+   "exampleZh": "我们需要在一月董事会前把明年的预算敲定。",
+   "chinglish": "不要说 fix the budget dead"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Cut discretionary spending",
+   "meaning": "削减可自由支配的开支（如差旅、招待、营销）",
+   "example": "If Q1 sales come in below plan, we'll cut discretionary spending first.",
+   "exampleZh": "如果一季度销售低于计划，我们会先削减可自由支配的开支。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Be offset by something",
+   "meaning": "被……抵消",
+   "example": "The higher freight costs were partly offset by lower component prices.",
+   "exampleZh": "运费上涨被零部件降价部分抵消了。",
+   "chinglish": "不要说 be balanced off by"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Extend battery life",
+   "meaning": "延长续航时间",
+   "example": "The new chip should extend battery life on the smart glasses to a full working day.",
+   "exampleZh": "新芯片应该能把智能眼镜的续航延长到一整个工作日。",
+   "chinglish": "不要说 make the battery longer"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Measure customer lifetime value",
+   "meaning": "衡量客户生命周期价值（LTV）",
+   "example": "We measure customer lifetime value to decide how much we can spend on acquisition.",
+   "exampleZh": "我们通过衡量客户生命周期价值来决定能在获客上花多少钱。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Drive traffic to the online store",
+   "meaning": "为线上商城引流",
+   "example": "The campaign is designed to drive traffic to the online store during Black Friday week.",
+   "exampleZh": "这次活动是为了在黑五那一周给线上商城引流。",
+   "chinglish": "不要说 attract flow；“引流”用 drive traffic"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Secure chip supply",
+   "meaning": "确保 / 锁定芯片供应",
+   "example": "We signed a long-term agreement to secure chip supply for next year's launch.",
+   "exampleZh": "我们签了长期协议，为明年的新品发布锁定芯片供应。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Manage channel inventory",
+   "meaning": "管理渠道库存",
+   "example": "We need to manage channel inventory carefully before the new model is announced.",
+   "exampleZh": "在新机型发布前，我们需要谨慎管理渠道库存。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Go over the agenda",
+   "meaning": "过一遍议程",
+   "example": "Before we start, let's quickly go over the agenda for today.",
+   "exampleZh": "开始之前，我们先快速过一遍今天的议程。",
+   "chinglish": "不要说 read the agenda once"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Bring something to the table",
+   "meaning": "能带来（某种价值 / 能力）",
+   "example": "I can bring strong FP&A experience and a good understanding of hardware cost structures to the table.",
+   "exampleZh": "我能带来扎实的 FP&A 经验，以及对硬件成本结构的深入理解。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Get buy-in from stakeholders",
+   "meaning": "获得相关方的认可和支持",
+   "example": "We need to get buy-in from stakeholders in Sales and Supply Chain before changing the forecast process.",
+   "exampleZh": "改预测流程之前，我们需要先获得销售和供应链相关方的支持。",
+   "chinglish": "不要说 let them agree"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Meet someone halfway",
+   "meaning": "各让一步；折中",
+   "example": "If you can extend the payment terms to 60 days, we can meet you halfway on price.",
+   "exampleZh": "如果你们能把付款账期延长到 60 天，价格上我们可以各让一步。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Get to the bottom of something",
+   "meaning": "查清（问题的）根本原因",
+   "example": "We need to get to the bottom of why the warranty costs doubled last month.",
+   "exampleZh": "我们需要查清楚上个月保修成本为什么翻倍了。",
+   "chinglish": "不要说 find the root of it out"
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "That's a fair point.",
+   "meaning": "有道理 / 你说得在理。（认可对方观点）",
+   "example": "That's a fair point. We haven't factored in the currency risk yet.",
+   "exampleZh": "有道理，我们还没把汇率风险算进去。",
+   "usage": "认可对方但不一定完全同意，后面常接 but…；比 You are right 更得体，不要说 Your point is very reasonable"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Building on what ... said, ...",
+   "meaning": "接着……刚才说的，……",
+   "example": "Building on what Anna said, I think we should also look at the impact on cash flow.",
+   "exampleZh": "接着 Anna 刚才说的，我觉得我们还应该看看对现金流的影响。",
+   "usage": "会上接别人的话补充自己观点，既尊重对方又自然插话；比 I want to add something 更流畅"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "So, to recap, ...",
+   "meaning": "那我们总结一下，……",
+   "example": "So, to recap, Sales will update the volumes and Finance will rerun the P&L by Thursday.",
+   "exampleZh": "那我们总结一下：销售更新销量，财务在周四前重跑损益表。",
+   "usage": "会议结尾或长讨论后用来收束；不要说 Let me make a conclusion"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Do you have a sense of ...?",
+   "meaning": "你大概知道……吗？（问大致情况，不要求精确）",
+   "example": "Do you have a sense of how many units we'll ship in January?",
+   "exampleZh": "你大概知道一月份我们会出货多少台吗？",
+   "usage": "想要一个大概判断而不是精确数字时用，对方压力小；比 Do you know exactly...? 更客气"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Off the top of my head, ...",
+   "meaning": "我凭印象先说一下，……（没查资料，大概数）",
+   "example": "Off the top of my head, it's around two million euros, but let me confirm.",
+   "exampleZh": "我凭印象大概是两百万欧元，不过我再确认一下。",
+   "usage": "被临时问到数字时先给个大概，同时表明还需核实；不要说 In my memory..."
+  }
+ ]
+}
