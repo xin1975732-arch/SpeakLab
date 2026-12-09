@@ -1,0 +1,190 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T05:49:05.310Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Recognize revenue",
+   "meaning": "确认收入（会计上计入收入）",
+   "example": "We can only recognize revenue on the bundle once the devices are delivered to the customer.",
+   "exampleZh": "捆绑套餐的收入只有在设备交付给客户后才能确认。",
+   "chinglish": "不要说 confirm the income；会计上“确认收入”是 recognize revenue"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Build in a buffer",
+   "meaning": "（在预算/计划里）预留缓冲",
+   "example": "Given the chip shortage, let's build in a buffer for component costs in the Q2 forecast.",
+   "exampleZh": "考虑到芯片短缺，我们在二季度预测里给元器件成本留点缓冲。",
+   "chinglish": "不要说 leave some space money；预留余量用 build in a buffer / cushion"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Drill down into the numbers",
+   "meaning": "深挖数据，往下拆分到细节",
+   "example": "Before we explain the miss to management, we need to drill down into the numbers by region and channel.",
+   "exampleZh": "在向管理层解释没达标之前，我们得按区域和渠道把数据往下拆细。",
+   "chinglish": "不要说 study the numbers deeply"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Extend payment terms",
+   "meaning": "延长付款账期",
+   "example": "Procurement is trying to extend payment terms with our main supplier from 60 to 90 days.",
+   "exampleZh": "采购部正在争取把主要供应商的账期从 60 天延长到 90 天。",
+   "chinglish": "不要说 delay the payment time；账期是 payment terms"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Make a business case for something",
+   "meaning": "为某事论证商业价值（拿出立项理由）",
+   "example": "If the product team wants more headcount, they need to make a business case for it with clear ROI.",
+   "exampleZh": "产品团队如果想加人，需要拿出有明确投资回报的立项理由。",
+   "chinglish": "不要说 give a reason report；立项论证叫 business case"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Hit a lower price point",
+   "meaning": "把售价做到更低的价位段",
+   "example": "To reach mass-market consumers, our next pair of AI glasses has to hit a lower price point.",
+   "exampleZh": "要打入大众市场，我们下一代 AI 眼镜必须把价格做到更低的价位段。",
+   "chinglish": "不要说 make the price lower level"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track net revenue retention",
+   "meaning": "跟踪净收入留存率（NRR）",
+   "example": "Investors will ask us to track net revenue retention, not just new bookings.",
+   "exampleZh": "投资人会要求我们跟踪净收入留存率，而不只是新签订单。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Run A/B tests",
+   "meaning": "做 A/B 测试",
+   "example": "The e-commerce team will run A/B tests on the checkout page to see which layout converts better.",
+   "exampleZh": "电商团队会在结账页面做 A/B 测试，看哪种布局转化更好。",
+   "chinglish": "不要说 do AB experiment；常用 run A/B tests"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Improve unit economics",
+   "meaning": "改善单位经济模型（每单位的收入与成本）",
+   "example": "Selling accessories alongside the speaker could improve unit economics without raising the headline price.",
+   "exampleZh": "随音箱一起卖配件可以在不提标价的情况下改善单位经济模型。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Re-engage dormant users",
+   "meaning": "重新激活沉睡用户",
+   "example": "We're launching a push campaign to re-engage dormant users who haven't opened the app in 30 days.",
+   "exampleZh": "我们要做一轮推送活动，重新激活 30 天没打开 App 的沉睡用户。",
+   "chinglish": "不要说 wake up sleeping users"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Wrap up the meeting",
+   "meaning": "结束会议 / 收尾",
+   "example": "Let's wrap up the meeting with a quick recap of the action items.",
+   "exampleZh": "我们快速回顾一下待办事项，然后结束会议。",
+   "chinglish": "不要说 finish the meeting now；收尾常用 wrap up"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Run something by someone",
+   "meaning": "把某事先给某人过一下 / 征求意见",
+   "example": "Can I run the revised forecast by you before I send it to the CFO?",
+   "exampleZh": "我把修改后的预测发给 CFO 之前，能先给你过一下吗？",
+   "chinglish": "不要说 let you check it first one time"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Hit the ground running",
+   "meaning": "一上手就能立刻投入工作",
+   "example": "With my FP&A background in hardware, I can hit the ground running in this role.",
+   "exampleZh": "我有硬件行业的 FP&A 经验，入职后能马上上手。",
+   "chinglish": "不要说 I can work immediately without training"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Bridge the gap between teams",
+   "meaning": "在团队之间架起沟通桥梁",
+   "example": "A good finance BP helps bridge the gap between the product team and the finance team.",
+   "exampleZh": "好的财务 BP 能在产品团队和财务团队之间架起桥梁。",
+   "chinglish": "不要说 be a bridge of two teams"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Weigh the pros and cons",
+   "meaning": "权衡利弊",
+   "example": "Before we switch to a new contract manufacturer, we should weigh the pros and cons carefully.",
+   "exampleZh": "在换新的代工厂之前，我们应该仔细权衡利弊。",
+   "chinglish": "不要说 compare the good and bad points"
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's driving ...?",
+   "meaning": "……是什么原因导致的？（追问驱动因素）",
+   "example": "What's driving the jump in marketing spend this month?",
+   "exampleZh": "这个月营销费用大涨是什么原因？",
+   "usage": "追问数字背后的原因，财务 BP 最常用；比 Why ... increased so much? 更专业，不要说 What is the reason of ..."
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "If I had to guess, I'd say ...",
+   "meaning": "如果让我猜的话，我觉得……",
+   "example": "If I had to guess, I'd say most of the variance comes from FX.",
+   "exampleZh": "如果让我猜，我觉得大部分差异来自汇率。",
+   "usage": "没有确切数据时给出初步判断，表明这只是推测；比 Maybe ... 更有把握感，也给自己留余地"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "When you say ..., do you mean ... or ...?",
+   "meaning": "你说的……，是指……还是……？",
+   "example": "When you say 'cost', do you mean unit cost or total program cost?",
+   "exampleZh": "你说的“成本”，是指单位成本还是整个项目的总成本？",
+   "usage": "对方用词有歧义时给出两个选项让对方选，比 What do you mean? 更具体、更礼貌"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Negotiation",
+   "pattern": "I can live with that.",
+   "meaning": "这个我可以接受。",
+   "example": "A two-week delay on the report? I can live with that.",
+   "exampleZh": "报告推迟两周？这个我可以接受。",
+   "usage": "表示虽然不是最理想但能接受，谈判和协调中很常用；不要说 I can accept it，听起来生硬"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Daily Communication",
+   "pattern": "On a related note, ...",
+   "meaning": "顺带说一个相关的事……",
+   "example": "On a related note, has anyone heard back from the supplier about the price increase?",
+   "exampleZh": "顺带问一个相关的事，有人收到供应商关于涨价的回复吗？",
+   "usage": "自然地从当前话题转到相关话题；比 And another thing 更得体，不要说 By the way 去开启正式话题"
+  }
+ ]
+}
