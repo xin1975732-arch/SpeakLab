@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-09T07:20:04.361Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Carry out a stock count",
+   "meaning": "进行存货盘点",
+   "example": "We carry out a stock count in all warehouses on December 31.",
+   "exampleZh": "12 月 31 日我们在所有仓库进行存货盘点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Align the budget with strategy",
+   "meaning": "使预算与战略一致",
+   "example": "The budget must align with strategy: more spend on AI, less on legacy.",
+   "exampleZh": "预算必须与战略一致：AI 多投，老业务少投。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Quantify the timing difference",
+   "meaning": "量化时间性差异",
+   "example": "Can you quantify the timing difference between orders and shipments?",
+   "exampleZh": "你能量化一下订单和发货之间的时间性差异吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Optimize inventory levels",
+   "meaning": "优化库存水平",
+   "example": "We optimized inventory levels and released 3 million in cash.",
+   "exampleZh": "我们优化了库存水平，释放了 300 万现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Separate fixed and variable costs",
+   "meaning": "区分固定成本和变动成本",
+   "example": "To find the break-even point, separate fixed and variable costs first.",
+   "exampleZh": "要算盈亏平衡点，先区分固定成本和变动成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Debut at a trade show",
+   "meaning": "在展会上首次亮相",
+   "example": "The new glasses will debut at a trade show in Las Vegas in January.",
+   "exampleZh": "新眼镜一月将在拉斯维加斯展会首次亮相。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Respond to voice commands",
+   "meaning": "响应语音指令",
+   "example": "The glasses respond to voice commands even in noisy streets.",
+   "exampleZh": "眼镜在嘈杂街道上也能响应语音指令。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Grow the user base",
+   "meaning": "扩大用户基础",
+   "example": "We grew the user base by 40% this year.",
+   "exampleZh": "今年我们的用户基础增长了 40%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Run a referral campaign",
+   "meaning": "开展推荐活动",
+   "example": "We'll run a referral campaign giving both users a free month.",
+   "exampleZh": "我们会做推荐活动，双方各得一个月免费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Lower the bill of materials",
+   "meaning": "降低物料清单成本",
+   "example": "A cheaper display panel lowered the bill of materials by 12 dollars.",
+   "exampleZh": "更便宜的屏幕把物料成本降低了 12 美元。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Set goals for the new year",
+   "meaning": "制定新年目标",
+   "example": "In the first meeting, we'll set goals for the new year.",
+   "exampleZh": "第一次会议我们会制定新年目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Share best practices",
+   "meaning": "分享最佳实践",
+   "example": "The Asia team will share best practices on inventory planning.",
+   "exampleZh": "亚洲团队会分享库存计划的最佳实践。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Run late",
+   "meaning": "迟到、晚了",
+   "example": "Sorry, I'm running late; start without me.",
+   "exampleZh": "抱歉我要迟到了，你们先开始。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Find a win-win solution",
+   "meaning": "找到双赢方案",
+   "example": "Let's find a win-win solution on volume and price.",
+   "exampleZh": "我们在量和价上找个双赢方案。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Test a hypothesis",
+   "meaning": "验证假设",
+   "example": "We tested the hypothesis that price drives returns, and it's false.",
+   "exampleZh": "我们验证了价格导致退货的假设，结果不成立。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's our biggest priority for next year?",
+   "meaning": "我们明年最大的优先事项是什么？",
+   "example": "If we can only do one thing, what's our biggest priority for next year?",
+   "exampleZh": "如果只能做一件事，明年最优先的是什么？",
+   "usage": "逼大家聚焦"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "If I had to pick one, it would be ...",
+   "meaning": "如果只能选一个，那就是……",
+   "example": "If I had to pick one, it would be fixing gross margin.",
+   "exampleZh": "如果只能选一个，那就是修复毛利。",
+   "usage": "回答取舍类问题"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Daily Communication",
+   "pattern": "Sorry, I didn't catch that.",
+   "meaning": "抱歉，我没听清。",
+   "example": "Sorry, I didn't catch that. Could you repeat the last number?",
+   "exampleZh": "抱歉没听清，能再说一下最后那个数吗？",
+   "usage": "比 Pardon? 更自然，电话会常用"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's close with ...",
+   "meaning": "我们以……收尾。",
+   "example": "Let's close with a quick round of feedback.",
+   "exampleZh": "我们最后快速轮一圈反馈收尾。",
+   "usage": "结束会议"
+  }
+ ]
+}

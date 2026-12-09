@@ -260,3 +260,11 @@ details summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
 .rate button.on { outline: 3px solid var(--violet); outline-offset: 2px; }
 .lastfix { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 13px; }
 .lastfix .btn { margin-left: auto; }
+
+/* 未来课表 */
+details.up-day { margin-bottom: 10px; padding: 14px 18px; }
+details.up-day > summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; list-style: none; }
+details.up-day > summary::-webkit-details-marker { display: none; }
+details.up-day > summary::before { content: '▸'; color: var(--violet); transition: transform .15s; }
+details.up-day[open] > summary::before { transform: rotate(90deg); }
+details.up-day .up-preview { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 46ch; }

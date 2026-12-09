@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-09T07:20:04.046Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Post the journal entries",
+   "meaning": "过账/录入会计分录",
+   "example": "Please post the journal entries by noon so we can run the trial balance.",
+   "exampleZh": "请中午前过完分录，我们好跑试算平衡。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Sign off on the budget",
+   "meaning": "批准预算",
+   "example": "The CFO will sign off on the budget at the end of the week.",
+   "exampleZh": "CFO 本周末会批准预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Attribute the variance to ...",
+   "meaning": "把差异归因于……",
+   "example": "We attribute most of the variance to delayed shipments.",
+   "exampleZh": "我们把大部分差异归因于发货延迟。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Earn a healthy margin",
+   "meaning": "赚取可观利润率",
+   "example": "Accessories earn a healthy margin even at low volumes.",
+   "exampleZh": "配件即使量小也有不错的利润率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Influence without authority",
+   "meaning": "在没有职权的情况下施加影响",
+   "example": "Finance BPs need to influence without authority.",
+   "exampleZh": "财务 BP 需要在没有直接职权的情况下施加影响。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Refresh the product line",
+   "meaning": "更新产品线",
+   "example": "We refresh the product line every 18 months.",
+   "exampleZh": "我们每 18 个月更新一次产品线。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Integrate a large language model",
+   "meaning": "集成大语言模型",
+   "example": "We plan to integrate a large language model into the voice assistant.",
+   "exampleZh": "我们计划在语音助手中集成大语言模型。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Retain power users",
+   "meaning": "留住重度用户",
+   "example": "Power users generate 60% of revenue, so retaining them matters most.",
+   "exampleZh": "重度用户贡献了 60% 的收入，所以留住他们最重要。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Recoup the R&D investment",
+   "meaning": "收回研发投入",
+   "example": "We need to sell two million units to recoup the R&D investment.",
+   "exampleZh": "我们需要卖两百万台才能收回研发投入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Build a two-sided marketplace",
+   "meaning": "打造双边市场",
+   "example": "The app store is a two-sided marketplace of developers and users.",
+   "exampleZh": "应用商店是开发者和用户的双边市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Go around the table",
+   "meaning": "（会上）轮流发言",
+   "example": "Let's go around the table and hear from each region.",
+   "exampleZh": "我们轮一圈，听听每个区域的情况。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Be on the same wavelength",
+   "meaning": "想法一致、合拍",
+   "example": "The product team and finance are finally on the same wavelength.",
+   "exampleZh": "产品团队和财务终于想到一块去了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Clear my calendar",
+   "meaning": "清空日程",
+   "example": "I'll clear my calendar on Thursday to finish the forecast.",
+   "exampleZh": "周四我会把日程清空来完成预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Look at it from a different angle",
+   "meaning": "换个角度看",
+   "example": "If we look at it from a different angle, the cost is actually an investment.",
+   "exampleZh": "换个角度看，这笔成本其实是投资。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Hold firm on price",
+   "meaning": "在价格上坚持立场",
+   "example": "We'll hold firm on price but be flexible on delivery dates.",
+   "exampleZh": "我们在价格上坚持，但交期上可以灵活。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "What's the worst-case scenario?",
+   "meaning": "最坏的情况是什么？",
+   "example": "If the chip is late, what's the worst-case scenario for Q1?",
+   "exampleZh": "如果芯片晚到，一季度最坏情况是什么？",
+   "usage": "做风险讨论的常用问句"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "To be honest, I'm not sure, but ...",
+   "meaning": "说实话我不太确定，但……",
+   "example": "To be honest, I'm not sure, but I think it's a timing issue.",
+   "exampleZh": "说实话我不确定，但我觉得是时间性差异。",
+   "usage": "坦诚不确定又给出判断"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "I couldn't agree more.",
+   "meaning": "我完全同意。",
+   "example": "I couldn't agree more; we need a clearer pricing strategy.",
+   "exampleZh": "完全同意，我们需要更清晰的定价策略。",
+   "usage": "强烈赞同，比 I very agree（错误）地道"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Moving on to ...",
+   "meaning": "接下来讲……",
+   "example": "Moving on to the cash position.",
+   "exampleZh": "接下来讲现金情况。",
+   "usage": "切换议题"
+  }
+ ]
+}

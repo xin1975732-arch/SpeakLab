@@ -67,6 +67,21 @@ const server = http.createServer((req, res) => {
     await ctx3.close();
   });
 
+  await step('未来课表：预览之后的工作日内容，但不入库', async () => {
+    const fut = JSON.parse(fs.readFileSync(path.join(ROOT, 'pushes', 'index.json'), 'utf8')).pushes.filter((p) => p.date > '2026-12-07');
+    const before = await page.evaluate(() => SL.store.state.vocab.length);
+    await page.goto(url('2026-12-07').replace('#/today', '#/upcoming'));
+    await page.waitForSelector('details.up-day', { timeout: 15000 });
+    const n = await page.$$eval('details.up-day', (x) => x.length);
+    ok(n === fut.length, '应显示 ' + fut.length + ' 天，实际 ' + n);
+    ok(!(await page.$$eval('details.up-day summary', (x) => x.map((s) => s.textContent).join()).then((t) => t.includes('2026-12-07'))), '今天不应出现在未来课表里');
+    await page.screenshot({ path: path.join(__dirname, 'screenshots', 'up_upcoming.png'), fullPage: false });
+    await page.fill('#up-q', 'buffer'); await page.press('#up-q', 'Enter'); await page.dispatchEvent('#up-q', 'change');
+    await page.waitForTimeout(400);
+    const after = await page.evaluate(() => SL.store.state.vocab.length);
+    ok(after === before, '预览不能入库：' + before + ' → ' + after);
+  });
+
   await step('全程无 JS 错误', async () => ok(!errors.length, errors.join(' | ')));
   await browser.close(); server.close();
   console.log(log.join('\n')); console.log(`\n推送端到端测试：${pass} 通过，${fail} 失败`);

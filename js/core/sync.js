@@ -87,5 +87,14 @@
     if (!done.includes(date)) await SL.store.setMeta({ pushesImported: done.concat([date]) });
   }
 
+  // 未来课表：读取已提前生成、但日期还没到的推送（只预览，不入库；到当天打开时才自动入库）
+  sync.upcoming = async function () {
+    const today = U.today();
+    const index = await getJSON('pushes/index.json');
+    const list = (index.pushes || []).filter((p) => U.isValidDate(p.date) && p.date > today).sort((a, b) => (a.date < b.date ? -1 : 1));
+    const files = await Promise.all(list.map((p) => getJSON(p.file || ('pushes/' + p.date + '.json')).catch(() => null)));
+    return list.map((p, i) => ({ date: p.date, items: (files[i] && files[i].items) || [], patterns: (files[i] && files[i].patterns) || [], failed: !files[i] }));
+  };
+
   SL.sync = sync;
 })(typeof window !== 'undefined' ? window : globalThis);

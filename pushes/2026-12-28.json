@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-09T07:20:04.273Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Perform a cut-off test",
+   "meaning": "做截止性测试",
+   "example": "Auditors will perform a cut-off test on shipments around December 31.",
+   "exampleZh": "审计师会对 12 月 31 日前后的发货做截止性测试。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Present the plan to the board",
+   "meaning": "向董事会汇报计划",
+   "example": "We present the plan to the board in the second week of January.",
+   "exampleZh": "我们一月第二周向董事会汇报计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Reconcile the two reports",
+   "meaning": "核对两份报表",
+   "example": "Can you reconcile the two reports? The revenue figures don't match.",
+   "exampleZh": "你能核对一下两份报表吗？收入数字对不上。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Defer capital expenditure",
+   "meaning": "推迟资本支出",
+   "example": "To protect cash, we'll defer capital expenditure on the new line.",
+   "exampleZh": "为保护现金，我们推迟新产线的资本支出。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce the cost to serve",
+   "meaning": "降低服务成本",
+   "example": "Moving support to chat reduced the cost to serve by 20%.",
+   "exampleZh": "把客服转到在线聊天，服务成本降低了 20%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Handle post-holiday returns",
+   "meaning": "处理节后退货",
+   "example": "We expect to handle post-holiday returns of around 8%.",
+   "exampleZh": "预计节后退货率在 8% 左右。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Shrink the form factor",
+   "meaning": "缩小外形尺寸",
+   "example": "The new chip lets us shrink the form factor by 30%.",
+   "exampleZh": "新芯片让外形尺寸缩小了 30%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Onboard new customers",
+   "meaning": "引导新客户上手",
+   "example": "A short video helps onboard new customers in two minutes.",
+   "exampleZh": "一段短视频两分钟就能让新客户上手。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Reduce involuntary churn",
+   "meaning": "减少被动流失",
+   "example": "Updating expired cards automatically reduces involuntary churn.",
+   "exampleZh": "自动更新过期银行卡能减少被动流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Analyze user behavior",
+   "meaning": "分析用户行为",
+   "example": "We analyze user behavior to decide which features to build.",
+   "exampleZh": "我们分析用户行为来决定开发哪些功能。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Catch up after the break",
+   "meaning": "假期后碰一下",
+   "example": "Let's catch up after the break and review the numbers.",
+   "exampleZh": "假期后我们碰一下，过一下数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Get everyone up to speed",
+   "meaning": "让大家了解最新情况",
+   "example": "Can you get everyone up to speed on what changed while we were away?",
+   "exampleZh": "你能跟大家同步一下我们不在时有什么变化吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a lot on my plate",
+   "meaning": "手头事情很多",
+   "example": "I have a lot on my plate this week with the year-end close.",
+   "exampleZh": "这周年结，我手上事情很多。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Identify the bottleneck",
+   "meaning": "找出瓶颈",
+   "example": "We identified the bottleneck: approvals take three days.",
+   "exampleZh": "我们找到了瓶颈：审批要三天。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Draw a line",
+   "meaning": "划定底线",
+   "example": "We have to draw a line on discounts above 15%.",
+   "exampleZh": "超过 15% 的折扣我们必须划清底线。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "How was your break?",
+   "meaning": "假期过得怎么样？",
+   "example": "How was your break? Did you get some rest?",
+   "exampleZh": "假期过得怎么样？休息好了吗？",
+   "usage": "节后寒暄"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "It was great, thanks. I ...",
+   "meaning": "很好，谢谢。我……",
+   "example": "It was great, thanks. I finally had time to read.",
+   "exampleZh": "很好，谢谢，我终于有时间看书了。",
+   "usage": "回答寒暄要带一个细节，对话才接得下去"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Business Meetings",
+   "pattern": "Are we talking about ... or ...?",
+   "meaning": "我们说的是……还是……？",
+   "example": "Are we talking about gross or net revenue?",
+   "exampleZh": "我们说的是总收入还是净收入？",
+   "usage": "对概念做区分"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "On that note, ...",
+   "meaning": "说到这个，……",
+   "example": "On that note, has anyone heard from procurement?",
+   "exampleZh": "说到这个，有人收到采购的消息吗？",
+   "usage": "顺着话题引出新内容"
+  }
+ ]
+}

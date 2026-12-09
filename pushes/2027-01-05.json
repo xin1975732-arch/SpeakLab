@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-05",
+ "generatedAt": "2026-12-09T07:20:04.559Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Draft the commentary",
+   "meaning": "起草分析说明",
+   "example": "I'll draft the commentary on the December results.",
+   "exampleZh": "我来起草 12 月业绩的分析说明。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Update the outlook",
+   "meaning": "更新展望",
+   "example": "We'll update the outlook after the Q4 results.",
+   "exampleZh": "四季度结果出来后我们更新展望。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Compare year over year",
+   "meaning": "同比比较",
+   "example": "Compared year over year, revenue grew 18%.",
+   "exampleZh": "同比来看收入增长了 18%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Protect the bottom line",
+   "meaning": "保护利润",
+   "example": "Cutting low-margin SKUs will protect the bottom line.",
+   "exampleZh": "砍掉低毛利 SKU 能保护利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce logistics costs",
+   "meaning": "降低物流成本",
+   "example": "Consolidating shipments helped reduce logistics costs.",
+   "exampleZh": "合并发货帮助降低了物流成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Integrate with third-party apps",
+   "meaning": "与第三方应用集成",
+   "example": "The glasses now integrate with third-party apps like maps.",
+   "exampleZh": "眼镜现在可以与地图等第三方应用集成。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Respond to competitor pricing",
+   "meaning": "应对竞品定价",
+   "example": "We need to respond to competitor pricing without starting a price war.",
+   "exampleZh": "我们要应对竞品定价，又不能挑起价格战。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Measure engagement",
+   "meaning": "衡量用户参与度",
+   "example": "We measure engagement by weekly active minutes.",
+   "exampleZh": "我们用每周活跃分钟数衡量参与度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Acquire users organically",
+   "meaning": "自然获客",
+   "example": "Most of our users were acquired organically through search.",
+   "exampleZh": "我们大部分用户通过搜索自然获取。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Qualify a new supplier",
+   "meaning": "认证新供应商",
+   "example": "It takes six months to qualify a new supplier for the camera module.",
+   "exampleZh": "认证摄像头模组的新供应商要六个月。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Present the findings",
+   "meaning": "展示调查结果",
+   "example": "I'll present the findings at Thursday's review.",
+   "exampleZh": "周四复盘会上我来展示结论。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Work closely with ...",
+   "meaning": "与……紧密合作",
+   "example": "I work closely with the supply chain team on cost.",
+   "exampleZh": "我在成本上与供应链团队紧密合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Touch on a topic",
+   "meaning": "简单提及某话题",
+   "example": "In the email, I'll briefly touch on the budget.",
+   "exampleZh": "邮件里我会简单提一下预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Set a deadline for a decision",
+   "meaning": "给决定设截止期",
+   "example": "Let's set a deadline for a decision: end of January.",
+   "exampleZh": "我们给决定设个期限：一月底。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Validate the data",
+   "meaning": "验证数据",
+   "example": "Before presenting, validate the data against the ledger.",
+   "exampleZh": "汇报前先用总账验证数据。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What does success look like for ...?",
+   "meaning": "……怎样算成功？",
+   "example": "What does success look like for this campaign?",
+   "exampleZh": "这次活动怎样算成功？",
+   "usage": "设定目标时常用"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "For me, success would be ...",
+   "meaning": "对我来说，成功就是……",
+   "example": "For me, success would be breaking even by Q3.",
+   "exampleZh": "对我来说，三季度前打平就算成功。",
+   "usage": "回答目标定义"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let's think this through.",
+   "meaning": "我们把这个想清楚。",
+   "example": "Before we commit, let's think this through.",
+   "exampleZh": "承诺之前，我们先把这个想清楚。",
+   "usage": "提醒大家别急着下结论"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Let me hand over to ...",
+   "meaning": "我交给……来讲",
+   "example": "Let me hand over to Maria for the sales update.",
+   "exampleZh": "我交给 Maria 讲销售更新。",
+   "usage": "汇报中交接发言"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-09T07:20:04.407Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Cut off revenue at year-end",
+   "meaning": "年末收入截止",
+   "example": "We cut off revenue at year-end based on delivery date.",
+   "exampleZh": "我们按交付日期做年末收入截止。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Look ahead to next year",
+   "meaning": "展望明年",
+   "example": "Let's look ahead to next year's growth drivers.",
+   "exampleZh": "我们展望一下明年的增长驱动。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Lock in supplier prices",
+   "meaning": "锁定供应商价格",
+   "example": "We locked in supplier prices for the first half of next year.",
+   "exampleZh": "我们锁定了明年上半年的供应商价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Close the year with positive cash flow",
+   "meaning": "全年以正现金流收官",
+   "example": "We closed the year with positive free cash flow for the first time.",
+   "exampleZh": "我们首次以正的自由现金流结束全年。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Challenge the status quo",
+   "meaning": "挑战现状",
+   "example": "Good BPs challenge the status quo instead of reporting history.",
+   "exampleZh": "好的 BP 挑战现状，而不只是汇报历史。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Beat sales expectations",
+   "meaning": "销量超预期",
+   "example": "Holiday sales beat expectations by 15%.",
+   "exampleZh": "节日销量超预期 15%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Mark a turning point",
+   "meaning": "标志着转折点",
+   "example": "This year marked a turning point for smart glasses.",
+   "exampleZh": "今年标志着智能眼镜的转折点。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Roadmap the next generation",
+   "meaning": "规划下一代产品路线",
+   "example": "We're roadmapping the next generation with a better camera.",
+   "exampleZh": "我们在规划下一代产品，摄像头会更好。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Reach a subscriber milestone",
+   "meaning": "达到订阅用户里程碑",
+   "example": "We reached the milestone of one million subscribers.",
+   "exampleZh": "我们达到了一百万订阅用户的里程碑。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Expand into new markets",
+   "meaning": "拓展新市场",
+   "example": "Next year we'll expand into new markets in Southeast Asia.",
+   "exampleZh": "明年我们会拓展东南亚新市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Ring in the new year",
+   "meaning": "迎接新年",
+   "example": "How are you going to ring in the new year?",
+   "exampleZh": "你打算怎么迎接新年？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Thank everyone for their hard work",
+   "meaning": "感谢大家的努力",
+   "example": "I want to thank everyone for their hard work this year.",
+   "exampleZh": "我想感谢大家今年的努力。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Start the year strong",
+   "meaning": "开年开个好头",
+   "example": "Let's start the year strong with a clean close.",
+   "exampleZh": "我们用一次干净的关账开个好头。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Set measurable goals",
+   "meaning": "设定可衡量的目标",
+   "example": "Set measurable goals, like cutting close time to four days.",
+   "exampleZh": "设定可衡量的目标，比如把关账缩短到四天。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Talk about your career goals",
+   "meaning": "谈谈你的职业目标",
+   "example": "Be ready to talk about your career goals for the next three years.",
+   "exampleZh": "准备好谈谈未来三年的职业目标。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Do you have any new year's resolutions?",
+   "meaning": "你有新年计划吗？",
+   "example": "Do you have any new year's resolutions?",
+   "exampleZh": "你有什么新年计划吗？",
+   "usage": "节日寒暄"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "In the next few years, I'd like to ...",
+   "meaning": "未来几年，我希望……",
+   "example": "In the next few years, I'd like to move into a BP role in tech.",
+   "exampleZh": "未来几年，我希望转到科技行业做 BP。",
+   "usage": "回答职业规划"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Daily Communication",
+   "pattern": "It's been quite a year.",
+   "meaning": "这一年真不容易/真精彩。",
+   "example": "It's been quite a year, hasn't it?",
+   "exampleZh": "这一年可真不简单，对吧？",
+   "usage": "年末感慨"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-09T07:20:04.087Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Accrue the year-end bonus",
+   "meaning": "计提年终奖",
+   "example": "We need to accrue the year-end bonus in December even though it's paid in March.",
+   "exampleZh": "年终奖虽然三月才发，但 12 月就要计提。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Set realistic targets",
+   "meaning": "设定现实可行的目标",
+   "example": "We should set realistic targets so the team stays motivated.",
+   "exampleZh": "我们应该设定现实的目标，让团队保持动力。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Cap travel spending",
+   "meaning": "给差旅费用设上限",
+   "example": "We'll cap travel spending at last year's level.",
+   "exampleZh": "差旅费上限定在去年水平。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Build a cash reserve",
+   "meaning": "建立现金储备",
+   "example": "We want to build a cash reserve before the expansion.",
+   "exampleZh": "扩张之前我们要建立现金储备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Normalize for one-offs",
+   "meaning": "剔除一次性因素",
+   "example": "After normalizing for one-offs, EBITDA is in line with plan.",
+   "exampleZh": "剔除一次性因素后，EBITDA 与计划一致。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Capture hands-free video",
+   "meaning": "免提拍摄视频",
+   "example": "Users love that they can capture hands-free video while cycling.",
+   "exampleZh": "用户喜欢骑车时也能免提拍视频。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Ramp down production",
+   "meaning": "逐步减产",
+   "example": "We'll ramp down production of the old model in January.",
+   "exampleZh": "一月份我们会逐步减产老款。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track daily active users",
+   "meaning": "跟踪日活跃用户",
+   "example": "We track daily active users as a proxy for engagement.",
+   "exampleZh": "我们用日活作为用户参与度的替代指标。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Grandfather existing subscribers",
+   "meaning": "对老订阅用户保留原价",
+   "example": "We'll grandfather existing subscribers at the old price for a year.",
+   "exampleZh": "老订阅用户一年内保留原价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Source components from multiple suppliers",
+   "meaning": "多供应商采购元器件",
+   "example": "We source components from multiple suppliers to reduce risk.",
+   "exampleZh": "我们从多家供应商采购元器件来降低风险。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Send out the minutes",
+   "meaning": "发出会议纪要",
+   "example": "I'll send out the minutes by end of day.",
+   "exampleZh": "我今天下班前发会议纪要。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Cover for someone",
+   "meaning": "替某人顶班",
+   "example": "Can you cover for me while I'm off next week?",
+   "exampleZh": "我下周休假，你能帮我顶一下吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Wrap up for the year",
+   "meaning": "结束今年的工作",
+   "example": "Let's wrap up for the year and pick this up in January.",
+   "exampleZh": "今年就先到这，一月再继续。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Do a post-mortem",
+   "meaning": "做事后复盘",
+   "example": "Let's do a post-mortem on the launch delays in January.",
+   "exampleZh": "一月份我们对发布延迟做个复盘。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Explain a career change",
+   "meaning": "解释职业转换",
+   "example": "Be ready to explain your career change in two or three sentences.",
+   "exampleZh": "准备好用两三句话解释你的职业转换。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What are the key risks we should be aware of?",
+   "meaning": "我们需要注意哪些关键风险？",
+   "example": "Before we approve, what are the key risks we should be aware of?",
+   "exampleZh": "批准之前，我们需要注意哪些关键风险？",
+   "usage": "评审项目时的标准问题"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "On second thought, ...",
+   "meaning": "再想想，……",
+   "example": "On second thought, let's keep the old supplier as a backup.",
+   "exampleZh": "再想想，还是把老供应商留作备选。",
+   "usage": "改变主意时自然的表达"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "When you say \"soon\", what timeline are we talking about?",
+   "meaning": "你说的“很快”大概是什么时间？",
+   "example": "When you say \"soon\", what timeline are we talking about?",
+   "exampleZh": "你说“很快”，具体是什么时间？",
+   "usage": "把模糊说法问具体"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Daily Communication",
+   "pattern": "All in all, ...",
+   "meaning": "总的来说，……",
+   "example": "All in all, it was a strong year for the team.",
+   "exampleZh": "总的来说，今年团队表现很好。",
+   "usage": "年终总结常用"
+  }
+ ]
+}

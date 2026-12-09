@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-09T07:20:04.009Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Consolidate the subsidiaries",
+   "meaning": "合并子公司报表",
+   "example": "We consolidate the subsidiaries in euros for group reporting.",
+   "exampleZh": "集团报告中我们用欧元合并子公司报表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Build a driver-based model",
+   "meaning": "建立驱动因素模型",
+   "example": "A driver-based model lets us update the forecast when volume changes.",
+   "exampleZh": "驱动因素模型让我们在销量变化时快速更新预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the swing",
+   "meaning": "解释（数据的）大幅波动",
+   "example": "Can you explain the swing in marketing spend between October and November?",
+   "exampleZh": "你能解释一下 10 月和 11 月营销费用的大幅波动吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Trim headcount costs",
+   "meaning": "削减人力成本",
+   "example": "Instead of layoffs, we'll trim headcount costs through attrition.",
+   "exampleZh": "我们不裁员，而是通过自然减员削减人力成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Forecast cash on a 13-week basis",
+   "meaning": "做 13 周现金预测",
+   "example": "During the launch, we forecast cash on a 13-week basis.",
+   "exampleZh": "发布期间我们做 13 周滚动现金预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Hit thermal limits",
+   "meaning": "碰到散热上限",
+   "example": "Running the large model on-device hits thermal limits after ten minutes.",
+   "exampleZh": "在端侧跑大模型十分钟后就会碰到散热上限。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Build an ecosystem",
+   "meaning": "构建生态",
+   "example": "Apple-style success depends on building an ecosystem, not a single device.",
+   "exampleZh": "苹果式的成功靠的是构建生态，而不是单个设备。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Charge a take rate",
+   "meaning": "收取平台抽成",
+   "example": "The app store charges a take rate of 15 to 30 percent.",
+   "exampleZh": "应用商店收取 15% 到 30% 的抽成。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Lock in annual plans",
+   "meaning": "锁定年付套餐",
+   "example": "We give a discount to lock in annual plans and reduce churn.",
+   "exampleZh": "我们打折锁定年付用户，降低流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Display information in the field of view",
+   "meaning": "在视野中显示信息",
+   "example": "The glasses display information in your field of view, like translations.",
+   "exampleZh": "眼镜会在视野中显示信息，比如翻译。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Raise a point",
+   "meaning": "提出一个观点",
+   "example": "I'd like to raise a point about the timeline.",
+   "exampleZh": "我想就时间线提一点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Hand over to someone",
+   "meaning": "交接给某人",
+   "example": "Before my holiday, I'll hand over the close tasks to Peter.",
+   "exampleZh": "休假前我会把关账工作交接给 Peter。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Wish someone a good holiday",
+   "meaning": "祝某人假期愉快",
+   "example": "Thanks for all your help this year; have a great holiday!",
+   "exampleZh": "谢谢你今年的帮助，假期愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Buy some time",
+   "meaning": "争取时间",
+   "example": "Sending a preliminary estimate will buy us some time.",
+   "exampleZh": "先发一个初步估算能帮我们争取时间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Highlight transferable skills",
+   "meaning": "突出可迁移技能",
+   "example": "When changing industries, highlight transferable skills like modeling and stakeholder management.",
+   "exampleZh": "换行业时，要突出建模和利益相关方管理这类可迁移技能。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Is there anything I can do to help with ...?",
+   "meaning": "……有什么我能帮忙的吗？",
+   "example": "Is there anything I can do to help with the launch budget?",
+   "exampleZh": "发布预算有什么我能帮忙的吗？",
+   "usage": "主动提供支持，建立 BP 信任"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "I'm inclined to think ...",
+   "meaning": "我倾向于认为……",
+   "example": "I'm inclined to think we should wait for January data.",
+   "exampleZh": "我倾向于等一月份的数据。",
+   "usage": "表达观点但不武断"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Daily Communication",
+   "pattern": "Did I get that right?",
+   "meaning": "我理解得对吗？",
+   "example": "So the deadline is the 20th, not the 22nd. Did I get that right?",
+   "exampleZh": "截止是 20 号不是 22 号，我理解得对吗？",
+   "usage": "复述后确认"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "To sum up where we are, ...",
+   "meaning": "总结一下目前的情况……",
+   "example": "To sum up where we are, pricing is agreed, timing is open.",
+   "exampleZh": "总结一下：定价已定，时间待定。",
+   "usage": "阶段性总结"
+  }
+ ]
+}

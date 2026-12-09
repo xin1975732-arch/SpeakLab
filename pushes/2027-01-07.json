@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-07",
+ "generatedAt": "2026-12-09T07:20:04.650Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Explain the numbers to non-finance people",
+   "meaning": "向非财务人员解释数字",
+   "example": "A good BP can explain the numbers to non-finance people.",
+   "exampleZh": "好的 BP 能把数字讲给非财务人员听懂。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Model different scenarios",
+   "meaning": "模拟不同情景",
+   "example": "We model different scenarios: base, upside and downside.",
+   "exampleZh": "我们模拟不同情景：基准、乐观和悲观。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Control fixed costs",
+   "meaning": "控制固定成本",
+   "example": "Controlling fixed costs gives us flexibility if sales drop.",
+   "exampleZh": "控制固定成本能让我们在销量下滑时更灵活。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Identify loss-making products",
+   "meaning": "识别亏损产品",
+   "example": "We identified loss-making products and phased them out.",
+   "exampleZh": "我们识别出亏损产品并逐步淘汰。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Monitor the burn rate",
+   "meaning": "监控烧钱速度",
+   "example": "For the new venture, we monitor the burn rate monthly.",
+   "exampleZh": "新业务我们每月监控烧钱速度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Build in premium materials",
+   "meaning": "采用高端材料",
+   "example": "We built in premium materials like titanium to justify the price.",
+   "exampleZh": "我们采用钛等高端材料来支撑价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "License the technology",
+   "meaning": "授权技术",
+   "example": "We could license the technology to other device makers.",
+   "exampleZh": "我们可以把技术授权给其他设备厂商。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Build a community",
+   "meaning": "打造社区",
+   "example": "Building a community of creators keeps users engaged.",
+   "exampleZh": "打造创作者社区能保持用户活跃。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Track the activation rate",
+   "meaning": "跟踪激活率",
+   "example": "We track the activation rate in the first 24 hours.",
+   "exampleZh": "我们跟踪前 24 小时的激活率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Launch a developer kit",
+   "meaning": "发布开发者套件",
+   "example": "We'll launch a developer kit so others can build apps.",
+   "exampleZh": "我们会发布开发者套件让别人开发应用。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Summarize the discussion",
+   "meaning": "总结讨论",
+   "example": "Can someone summarize the discussion for those who joined late?",
+   "exampleZh": "谁能给晚到的人总结一下讨论？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Resolve a conflict",
+   "meaning": "解决冲突",
+   "example": "We resolved the conflict by agreeing on shared KPIs.",
+   "exampleZh": "我们通过共同的 KPI 解决了冲突。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Keep you posted",
+   "meaning": "随时告诉你进展",
+   "example": "I'll keep you posted on the supplier talks.",
+   "exampleZh": "供应商谈判有进展我随时告诉你。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Bargain hard",
+   "meaning": "狠狠砍价",
+   "example": "The retailer bargained hard on the launch price.",
+   "exampleZh": "零售商在首发价上狠狠砍价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Simplify the process",
+   "meaning": "简化流程",
+   "example": "We simplified the process from 12 steps to 5.",
+   "exampleZh": "我们把流程从 12 步简化到 5 步。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "What are we missing?",
+   "meaning": "我们漏了什么？",
+   "example": "The numbers look too good. What are we missing?",
+   "exampleZh": "数字好得不正常，我们漏了什么？",
+   "usage": "引导大家找盲点"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "I see where you're coming from, but ...",
+   "meaning": "我理解你的出发点，但……",
+   "example": "I see where you're coming from, but the cost is too high.",
+   "exampleZh": "我理解你的出发点，但成本太高了。",
+   "usage": "礼貌地表达不同意见"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "What exactly do you need from me?",
+   "meaning": "你具体需要我提供什么？",
+   "example": "What exactly do you need from me, and by when?",
+   "exampleZh": "你具体需要我提供什么，什么时候要？",
+   "usage": "明确需求和时限"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "I'll have it to you by ...",
+   "meaning": "我会在……前给你。",
+   "example": "I'll have it to you by Friday noon.",
+   "exampleZh": "我周五中午前给你。",
+   "usage": "承诺交付时间"
+  }
+ ]
+}

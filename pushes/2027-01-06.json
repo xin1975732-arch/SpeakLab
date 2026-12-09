@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-06",
+ "generatedAt": "2026-12-09T07:20:04.604Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Comply with accounting standards",
+   "meaning": "遵守会计准则",
+   "example": "All entries must comply with IFRS accounting standards.",
+   "exampleZh": "所有分录必须遵守 IFRS 会计准则。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Agree on the baseline",
+   "meaning": "对基准达成一致",
+   "example": "First, let's agree on the baseline before adding new projects.",
+   "exampleZh": "加新项目之前，先对基准达成一致。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Negotiate better payment terms",
+   "meaning": "谈更好的付款条件",
+   "example": "We negotiated better payment terms with our largest supplier.",
+   "exampleZh": "我们和最大供应商谈到了更好的付款条件。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Push back with data",
+   "meaning": "用数据反驳",
+   "example": "When sales wants more budget, push back with data.",
+   "exampleZh": "销售想要更多预算时，用数据反驳。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Spot a trend",
+   "meaning": "发现趋势",
+   "example": "I spotted a trend: returns rise every time we discount.",
+   "exampleZh": "我发现一个趋势：每次打折退货都上升。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Outsource manufacturing",
+   "meaning": "外包生产",
+   "example": "We outsource manufacturing to a partner in Vietnam.",
+   "exampleZh": "我们把生产外包给越南的合作伙伴。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Weigh under 50 grams",
+   "meaning": "重量低于 50 克",
+   "example": "To be comfortable all day, the glasses must weigh under 50 grams.",
+   "exampleZh": "要全天舒适佩戴，眼镜必须低于 50 克。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Improve the LTV to CAC ratio",
+   "meaning": "提升 LTV/CAC 比率",
+   "example": "Raising prices improved the LTV to CAC ratio to 3.5.",
+   "exampleZh": "提价让 LTV/CAC 比率提升到 3.5。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Tier the pricing",
+   "meaning": "分级定价",
+   "example": "We tier the pricing into basic, plus and pro.",
+   "exampleZh": "我们把定价分成基础、增强和专业三级。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Price below cost",
+   "meaning": "低于成本定价",
+   "example": "Some brands price below cost to win market share.",
+   "exampleZh": "有些品牌低于成本定价来抢份额。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Make a recommendation",
+   "meaning": "提出建议",
+   "example": "Based on the analysis, I'd make a recommendation to delay.",
+   "exampleZh": "基于分析，我建议推迟。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Keep track of action items",
+   "meaning": "跟踪行动项",
+   "example": "I'll keep track of action items in a shared sheet.",
+   "exampleZh": "我会在共享表里跟踪行动项。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Get something off my chest",
+   "meaning": "一吐为快",
+   "example": "I need to get something off my chest about the deadline.",
+   "exampleZh": "关于截止日期我得说出心里话。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Weigh up the options",
+   "meaning": "权衡各种选择",
+   "example": "Let's weigh up the options before we decide.",
+   "exampleZh": "决定前我们先权衡一下各种选择。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Ask about the team structure",
+   "meaning": "询问团队结构",
+   "example": "At the end, ask about the team structure and who you'd report to.",
+   "exampleZh": "最后问一下团队结构以及向谁汇报。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Could you tell me more about ...?",
+   "meaning": "能多介绍一下……吗？",
+   "example": "Could you tell me more about how finance works with product here?",
+   "exampleZh": "能多介绍一下这里财务和产品怎么合作吗？",
+   "usage": "面试反问环节"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "As far as I know, ...",
+   "meaning": "据我所知，……",
+   "example": "As far as I know, the contract ends in March.",
+   "exampleZh": "据我所知，合同三月到期。",
+   "usage": "对信息有保留时用"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Negotiation",
+   "pattern": "That's not quite what I had in mind.",
+   "meaning": "这跟我想的不太一样。",
+   "example": "That's not quite what I had in mind; can we look at other options?",
+   "exampleZh": "这跟我想的不太一样，能看看别的方案吗？",
+   "usage": "委婉表示不满意"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "In a nutshell, ...",
+   "meaning": "简而言之，……",
+   "example": "In a nutshell, we're ahead on revenue and behind on margin.",
+   "exampleZh": "简而言之，收入超前，毛利落后。",
+   "usage": "一句话总结"
+  }
+ ]
+}

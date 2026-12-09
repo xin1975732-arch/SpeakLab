@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-09T07:20:03.889Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Run the month-end close",
+   "meaning": "执行月结",
+   "example": "We run the month-end close in five working days.",
+   "exampleZh": "我们五个工作日内完成月结。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Sandbag the forecast",
+   "meaning": "故意把预测做低（留余地）",
+   "example": "Sales tends to sandbag the forecast so they can beat it later.",
+   "exampleZh": "销售习惯把预测做低，之后好超额完成。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Benchmark against peers",
+   "meaning": "与同行对标",
+   "example": "Let's benchmark our opex ratio against peers in consumer electronics.",
+   "exampleZh": "我们把费用率和消费电子同行做个对标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Shorten the cash conversion cycle",
+   "meaning": "缩短现金转换周期",
+   "example": "Moving to pre-orders could shorten our cash conversion cycle significantly.",
+   "exampleZh": "改成预售可以大幅缩短我们的现金转换周期。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Translate numbers into actions",
+   "meaning": "把数字转化成行动",
+   "example": "A good BP translates numbers into actions the business can take.",
+   "exampleZh": "好的 BP 能把数字转化成业务能执行的行动。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Monetize through ads",
+   "meaning": "通过广告变现",
+   "example": "The free app will monetize through ads until we launch paid features.",
+   "exampleZh": "在推出付费功能前，免费 App 通过广告变现。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Address privacy concerns",
+   "meaning": "回应隐私担忧",
+   "example": "Before launch, we have to address privacy concerns about the built-in camera.",
+   "exampleZh": "发布前我们得回应大家对内置摄像头的隐私担忧。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Bundle at a discount",
+   "meaning": "打折捆绑销售",
+   "example": "We bundle the charging case at a discount to raise the average order value.",
+   "exampleZh": "我们把充电盒打折捆绑，以提高客单价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Gain market share",
+   "meaning": "获得市场份额",
+   "example": "We gained market share in Europe despite a shrinking market.",
+   "exampleZh": "尽管市场萎缩，我们在欧洲的份额还是提升了。",
+   "chinglish": "不要说 get more market percent"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Calculate the payback period",
+   "meaning": "计算（获客成本）回收期",
+   "example": "Our CAC payback period is about fourteen months.",
+   "exampleZh": "我们的获客成本回收期大约 14 个月。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep the meeting on track",
+   "meaning": "让会议不跑题",
+   "example": "Could you help me keep the meeting on track? We have a lot to cover.",
+   "exampleZh": "能帮我控制一下会议别跑题吗？内容很多。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Align on next steps",
+   "meaning": "对下一步达成一致",
+   "example": "Let's align on next steps before everyone drops off the call.",
+   "exampleZh": "大家下线前，我们先对齐下一步。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Fill someone in",
+   "meaning": "给某人补充情况",
+   "example": "I missed the meeting. Can you fill me in on what was decided?",
+   "exampleZh": "我错过了会议，能跟我讲讲定了什么吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Make a counteroffer",
+   "meaning": "提出还价",
+   "example": "The supplier made a counteroffer of 3% instead of 5%.",
+   "exampleZh": "供应商还价 3%，而不是 5%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Prioritize the quick wins",
+   "meaning": "优先做见效快的事",
+   "example": "Let's prioritize the quick wins and plan the system change for next year.",
+   "exampleZh": "先做见效快的，系统改造放到明年计划。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Have we considered ...?",
+   "meaning": "我们考虑过……吗？",
+   "example": "Have we considered leasing instead of buying the equipment?",
+   "exampleZh": "我们考虑过租赁设备而不是购买吗？",
+   "usage": "委婉提出替代方案"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Daily Communication",
+   "pattern": "Now that I think about it, ...",
+   "meaning": "现在想想，……",
+   "example": "Now that I think about it, the dip started when we changed the price.",
+   "exampleZh": "现在想想，下滑是从我们改价开始的。",
+   "usage": "边想边说时自然的开头"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "One example that comes to mind is ...",
+   "meaning": "我想到的一个例子是……",
+   "example": "One example that comes to mind is when I rebuilt the forecast model.",
+   "exampleZh": "我想到的一个例子是我重建预测模型那次。",
+   "usage": "面试回答行为题的好开头"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "So the action items are ...",
+   "meaning": "那么行动项是……",
+   "example": "So the action items are: Anna updates the model, I check the FX.",
+   "exampleZh": "那么行动项是：Anna 更新模型，我核对汇率。",
+   "usage": "会议结束前确认谁做什么"
+  }
+ ]
+}

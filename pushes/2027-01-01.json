@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-01",
+ "generatedAt": "2026-12-09T07:20:04.455Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Kick off the year-end close",
+   "meaning": "启动年结",
+   "example": "We kick off the year-end close on the first working day.",
+   "exampleZh": "我们在第一个工作日启动年结。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Communicate the targets",
+   "meaning": "传达目标",
+   "example": "We'll communicate the targets to all teams next week.",
+   "exampleZh": "下周我们会把目标传达给所有团队。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Review prior-year performance",
+   "meaning": "回顾上一年业绩",
+   "example": "Let's review prior-year performance before setting Q1 targets.",
+   "exampleZh": "设定一季度目标前，先回顾上一年业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Rank products by profitability",
+   "meaning": "按盈利能力给产品排序",
+   "example": "We ranked products by profitability and found five loss-makers.",
+   "exampleZh": "我们按盈利能力给产品排序，发现五个亏损产品。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan for seasonal cash needs",
+   "meaning": "为季节性资金需求做计划",
+   "example": "We plan for seasonal cash needs before the summer build.",
+   "exampleZh": "夏季备货前，我们为季节性资金需求做计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Set the tone for the year",
+   "meaning": "为全年定基调",
+   "example": "The January trade show sets the tone for the year.",
+   "exampleZh": "一月份的展会为全年定下基调。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Enter mass production",
+   "meaning": "进入量产",
+   "example": "The new model enters mass production in March.",
+   "exampleZh": "新机型三月进入量产。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Win back lapsed users",
+   "meaning": "赢回流失用户",
+   "example": "A New Year offer helped win back lapsed users.",
+   "exampleZh": "新年优惠帮我们赢回了流失用户。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Diversify revenue streams",
+   "meaning": "实现收入来源多元化",
+   "example": "We want to diversify revenue streams beyond hardware.",
+   "exampleZh": "我们希望收入来源不只依赖硬件。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Reach a wider audience",
+   "meaning": "触达更广泛人群",
+   "example": "Prescription lenses help the glasses reach a wider audience.",
+   "exampleZh": "支持处方镜片让眼镜触达更多人群。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Make a fresh start",
+   "meaning": "重新开始",
+   "example": "The new year is a chance to make a fresh start.",
+   "exampleZh": "新年是重新开始的机会。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Set the direction",
+   "meaning": "确定方向",
+   "example": "The CEO will set the direction at the town hall.",
+   "exampleZh": "CEO 会在全员大会上确定方向。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Commit to a deadline",
+   "meaning": "承诺截止日期",
+   "example": "Can you commit to a deadline for the pricing proposal?",
+   "exampleZh": "你能承诺定价方案的截止日期吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Tackle the backlog",
+   "meaning": "处理积压",
+   "example": "First week back, we'll tackle the backlog of invoices.",
+   "exampleZh": "回来第一周先处理积压的发票。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Renew the agreement",
+   "meaning": "续签协议",
+   "example": "We need to renew the agreement with the logistics partner.",
+   "exampleZh": "我们需要和物流伙伴续签协议。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "What are you looking forward to this year?",
+   "meaning": "你今年最期待什么？",
+   "example": "What are you looking forward to this year?",
+   "exampleZh": "你今年最期待什么？",
+   "usage": "新年话题"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "I'm really looking forward to ...",
+   "meaning": "我非常期待……",
+   "example": "I'm really looking forward to the new product launch.",
+   "exampleZh": "我非常期待新产品发布。",
+   "usage": "注意 look forward to 后接名词或 -ing"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "First things first, ...",
+   "meaning": "首先，……",
+   "example": "First things first, let's confirm the close calendar.",
+   "exampleZh": "首先，我们确认一下关账日历。",
+   "usage": "开场排序"
+  }
+ ]
+}

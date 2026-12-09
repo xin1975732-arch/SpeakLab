@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-09T07:20:04.173Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Finalize the year-end accounts",
+   "meaning": "完成年终账目",
+   "example": "We aim to finalize the year-end accounts by mid-January.",
+   "exampleZh": "我们目标在一月中旬完成年终账目。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Collect overdue receivables",
+   "meaning": "收回逾期应收",
+   "example": "We collected most overdue receivables before year-end.",
+   "exampleZh": "年底前我们收回了大部分逾期应收。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Carry over unused budget",
+   "meaning": "结转未用预算",
+   "example": "Unused budget cannot be carried over to next year.",
+   "exampleZh": "未用预算不能结转到下一年。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Highlight the key drivers",
+   "meaning": "突出关键驱动因素",
+   "example": "In the summary, highlight the key drivers rather than every line.",
+   "exampleZh": "总结里突出关键驱动因素，而不是逐行解释。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Improve the product mix",
+   "meaning": "改善产品结构",
+   "example": "Improving the product mix toward premium models raised our margin.",
+   "exampleZh": "产品结构向高端倾斜提升了我们的利润率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Sell out over the holidays",
+   "meaning": "节日季卖断货",
+   "example": "The headphones sold out over the holidays in three markets.",
+   "exampleZh": "耳机在三个市场节日期间卖断货。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Push an over-the-air update",
+   "meaning": "推送 OTA 无线升级",
+   "example": "We'll push an over-the-air update to fix the battery bug.",
+   "exampleZh": "我们会推送 OTA 升级修复电池问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Gift a subscription",
+   "meaning": "赠送订阅",
+   "example": "Many customers gift a subscription along with the device.",
+   "exampleZh": "很多客户连同设备一起赠送订阅。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "See a spike in downloads",
+   "meaning": "下载量激增",
+   "example": "We see a spike in downloads on Christmas Day when people unbox devices.",
+   "exampleZh": "圣诞节大家拆设备时，下载量会激增。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Handle peak traffic",
+   "meaning": "应对流量高峰",
+   "example": "Our servers must handle peak traffic on Christmas morning.",
+   "exampleZh": "我们的服务器必须扛住圣诞早上的流量高峰。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a quiet day",
+   "meaning": "（工作）清闲的一天",
+   "example": "It's Christmas Eve, so it's a quiet day in the office.",
+   "exampleZh": "今天平安夜，办公室很清闲。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Be on call",
+   "meaning": "随时待命",
+   "example": "Someone from IT will be on call during the holidays.",
+   "exampleZh": "假期期间 IT 会有人随时待命。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Postpone until the new year",
+   "meaning": "推迟到新年",
+   "example": "Let's postpone the strategy session until the new year.",
+   "exampleZh": "战略会议推到新年吧。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Have a contingency plan",
+   "meaning": "有应急预案",
+   "example": "We have a contingency plan if the system goes down during close.",
+   "exampleZh": "关账时系统宕机我们有应急预案。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Follow up after an interview",
+   "meaning": "面试后跟进",
+   "example": "Send a short thank-you email to follow up after an interview.",
+   "exampleZh": "面试后发一封简短的感谢邮件跟进。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Are you around next week?",
+   "meaning": "你下周在吗？",
+   "example": "Are you around next week, or are you off?",
+   "exampleZh": "你下周在吗，还是休假？",
+   "usage": "节假日前确认对方是否在"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "I'll be checking emails occasionally.",
+   "meaning": "我会偶尔看邮件。",
+   "example": "I'm off, but I'll be checking emails occasionally.",
+   "exampleZh": "我休假，但会偶尔看邮件。",
+   "usage": "休假前告知可联系程度"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Same to you!",
+   "meaning": "你也是！",
+   "example": "Merry Christmas! — Same to you!",
+   "exampleZh": "圣诞快乐！——你也是！",
+   "usage": "回应祝福"
+  }
+ ]
+}
