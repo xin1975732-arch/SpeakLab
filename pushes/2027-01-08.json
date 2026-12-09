@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-08",
+ "generatedAt": "2026-12-09T07:20:04.698Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Submit the group reporting pack",
+   "meaning": "提交集团报告包",
+   "example": "We submit the group reporting pack by the eighth working day.",
+   "exampleZh": "我们在第八个工作日前提交集团报告包。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Revisit the assumptions",
+   "meaning": "重新审视假设",
+   "example": "If demand changes, we'll revisit the assumptions in March.",
+   "exampleZh": "如果需求变化，我们三月会重新审视假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Separate volume from price effects",
+   "meaning": "区分量和价的影响",
+   "example": "Let's separate volume from price effects to see the real story.",
+   "exampleZh": "我们把量和价的影响分开，看清真实情况。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Act as a sparring partner",
+   "meaning": "充当讨论伙伴",
+   "example": "I act as a sparring partner for the product director.",
+   "exampleZh": "我是产品总监的讨论伙伴。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Drive efficiency",
+   "meaning": "提升效率",
+   "example": "Automation will drive efficiency in accounts payable.",
+   "exampleZh": "自动化会提升应付团队的效率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Pre-order the new device",
+   "meaning": "预订新设备",
+   "example": "Customers can pre-order the new device from next week.",
+   "exampleZh": "客户下周起可以预订新设备。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Capture the early market",
+   "meaning": "抢占早期市场",
+   "example": "We want to capture the early market before big players arrive.",
+   "exampleZh": "我们想在巨头入场前抢占早期市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Improve the attach rate",
+   "meaning": "提升附加销售率",
+   "example": "Improving the attach rate of cases and warranties adds margin.",
+   "exampleZh": "提升保护壳和延保的附加率能增加利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Segment revenue by cohort",
+   "meaning": "按批次拆分收入",
+   "example": "We segment revenue by cohort to understand retention.",
+   "exampleZh": "我们按批次拆分收入来理解留存。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Secure long-term capacity",
+   "meaning": "锁定长期产能",
+   "example": "We secured long-term capacity at the foundry for two years.",
+   "exampleZh": "我们在晶圆厂锁定了两年的长期产能。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Close the loop",
+   "meaning": "形成闭环（反馈结果）",
+   "example": "Please close the loop with sales once the price is approved.",
+   "exampleZh": "价格批下来后请给销售一个反馈闭环。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Give credit where it's due",
+   "meaning": "该表扬就表扬",
+   "example": "I want to give credit where it's due: Anna built this model.",
+   "exampleZh": "该表扬的要表扬：这个模型是 Anna 做的。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a good weekend",
+   "meaning": "周末愉快",
+   "example": "Thanks, everyone. Have a good weekend!",
+   "exampleZh": "谢谢大家，周末愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Prevent it from happening again",
+   "meaning": "防止再次发生",
+   "example": "We added a check to prevent it from happening again.",
+   "exampleZh": "我们加了一道检查，防止再次发生。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Negotiate the offer",
+   "meaning": "谈 offer",
+   "example": "Once you get the offer, it's normal to negotiate the package.",
+   "exampleZh": "拿到 offer 后谈薪酬待遇很正常。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Does anyone have any concerns before we decide?",
+   "meaning": "决定之前大家还有什么顾虑吗？",
+   "example": "Does anyone have any concerns before we decide?",
+   "exampleZh": "决定之前大家还有顾虑吗？",
+   "usage": "做决定前征求意见"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Thanks for flagging that.",
+   "meaning": "谢谢你提出来。",
+   "example": "Thanks for flagging that; I'll look into it.",
+   "exampleZh": "谢谢提醒，我去查一下。",
+   "usage": "别人提出问题时的专业回应"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "With that in mind, ...",
+   "meaning": "考虑到这一点，……",
+   "example": "With that in mind, I suggest we cut the budget by 5%.",
+   "exampleZh": "考虑到这点，我建议预算削减 5%。",
+   "usage": "从事实过渡到建议"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Daily Communication",
+   "pattern": "That's it from me.",
+   "meaning": "我就讲这么多。",
+   "example": "That's it from me. Any questions?",
+   "exampleZh": "我就讲这么多，有问题吗？",
+   "usage": "汇报结束语"
+  }
+ ]
+}

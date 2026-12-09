@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-09T07:20:04.317Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare a reconciliation schedule",
+   "meaning": "准备对账明细表",
+   "example": "Please prepare a reconciliation schedule for the intercompany balances.",
+   "exampleZh": "请为关联方往来余额准备对账明细表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Build in contingency",
+   "meaning": "预留应急费用",
+   "example": "We built in contingency of 5% for unexpected costs.",
+   "exampleZh": "我们预留了 5% 的应急费用应对意外成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Calculate the return on investment",
+   "meaning": "计算投资回报率",
+   "example": "Let's calculate the return on investment before approving the new store.",
+   "exampleZh": "批准新店之前先算一下投资回报率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Track cost per unit",
+   "meaning": "跟踪单位成本",
+   "example": "We track cost per unit weekly during the ramp.",
+   "exampleZh": "爬坡期间我们每周跟踪单位成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Provide decision support",
+   "meaning": "提供决策支持",
+   "example": "My role is to provide decision support to the product team.",
+   "exampleZh": "我的角色是为产品团队提供决策支持。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Extend the use cases",
+   "meaning": "拓展使用场景",
+   "example": "We want to extend the use cases beyond music and calls.",
+   "exampleZh": "我们想把使用场景拓展到音乐和通话之外。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Partner with carriers",
+   "meaning": "与运营商合作",
+   "example": "We partner with carriers to sell the device on monthly plans.",
+   "exampleZh": "我们与运营商合作，按月付套餐销售设备。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Reduce latency",
+   "meaning": "降低延迟",
+   "example": "On-device AI reduces latency to under 100 milliseconds.",
+   "exampleZh": "端侧 AI 把延迟降到 100 毫秒以下。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track expansion revenue",
+   "meaning": "跟踪扩展收入",
+   "example": "Expansion revenue from upgrades now covers our churn.",
+   "exampleZh": "升级带来的扩展收入已经能覆盖流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Model the lifetime profit per user",
+   "meaning": "测算单用户生命周期利润",
+   "example": "We model the lifetime profit per user including hardware and subscription.",
+   "exampleZh": "我们测算单用户生命周期利润，包含硬件和订阅。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Speak up in meetings",
+   "meaning": "在会上发言",
+   "example": "Don't be afraid to speak up in meetings if you see a risk.",
+   "exampleZh": "如果看到风险，别怕在会上说出来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Build rapport",
+   "meaning": "建立融洽关系",
+   "example": "Grabbing coffee is an easy way to build rapport with sales.",
+   "exampleZh": "一起喝咖啡是和销售建立关系的简单方式。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Get the ball rolling",
+   "meaning": "开个头、启动",
+   "example": "I'll send the first draft to get the ball rolling.",
+   "exampleZh": "我先发初稿，开个头。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Break the problem into pieces",
+   "meaning": "把问题拆成小块",
+   "example": "Let's break the problem into pieces: price, volume and cost.",
+   "exampleZh": "我们把问题拆开：价格、销量和成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Describe your strengths",
+   "meaning": "描述你的优势",
+   "example": "Describe your strengths with examples, not adjectives.",
+   "exampleZh": "用例子而不是形容词来描述你的优势。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "What would you do differently?",
+   "meaning": "你会怎么做得不一样？",
+   "example": "If we ran the launch again, what would you do differently?",
+   "exampleZh": "如果重新做这次发布，你会怎么做得不一样？",
+   "usage": "复盘和面试都常用"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "In hindsight, I would have ...",
+   "meaning": "事后看，我当时应该……",
+   "example": "In hindsight, I would have involved sales earlier.",
+   "exampleZh": "事后看，我当时应该更早让销售参与。",
+   "usage": "回答反思类问题，显得成熟"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "That's a great question.",
+   "meaning": "这个问题很好。",
+   "example": "That's a great question. Let me think for a second.",
+   "exampleZh": "这个问题很好，我想一下。",
+   "usage": "给自己争取思考时间"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "The way I see it, ...",
+   "meaning": "在我看来，……",
+   "example": "The way I see it, the issue is pricing, not demand.",
+   "exampleZh": "在我看来，问题是定价而不是需求。",
+   "usage": "表达个人观点"
+  }
+ ]
+}

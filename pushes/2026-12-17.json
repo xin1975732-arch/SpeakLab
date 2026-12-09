@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-09T07:20:03.972Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the management accounts",
+   "meaning": "编制管理报表",
+   "example": "I prepare the management accounts for the leadership team every month.",
+   "exampleZh": "我每月为管理层编制管理报表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Roll forward the forecast",
+   "meaning": "滚动更新预测",
+   "example": "We roll forward the forecast every month to keep a 12-month view.",
+   "exampleZh": "我们每月滚动更新预测，保持未来 12 个月的视图。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Manage working capital",
+   "meaning": "管理营运资本",
+   "example": "Managing working capital is critical when we build inventory before launch.",
+   "exampleZh": "发布前备库存时，管理营运资本至关重要。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Sit in on the business review",
+   "meaning": "列席业务复盘会",
+   "example": "I sit in on the weekly business review to understand the drivers behind the numbers.",
+   "exampleZh": "我列席每周业务复盘，了解数字背后的驱动因素。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Turn a profit",
+   "meaning": "实现盈利",
+   "example": "The subscription business is expected to turn a profit next year.",
+   "exampleZh": "订阅业务预计明年实现盈利。",
+   "chinglish": "不要说 make profit come out"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Pair with a smartphone",
+   "meaning": "与手机配对",
+   "example": "The glasses pair with a smartphone to handle heavy AI tasks.",
+   "exampleZh": "眼镜和手机配对，由手机处理重的 AI 任务。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Cannibalize sales",
+   "meaning": "蚕食（自家）销量",
+   "example": "The cheaper model might cannibalize sales of our flagship.",
+   "exampleZh": "低价机型可能会蚕食我们旗舰机的销量。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Lower the price point",
+   "meaning": "降低价位",
+   "example": "Lowering the price point to 299 could double our addressable market.",
+   "exampleZh": "把价位降到 299 可能让可触达市场翻倍。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Measure gross revenue retention",
+   "meaning": "衡量总收入留存率（GRR）",
+   "example": "Gross revenue retention tells us how much revenue we keep before upsell.",
+   "exampleZh": "总收入留存率告诉我们在追加销售之前能留住多少收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Leverage word of mouth",
+   "meaning": "利用口碑传播",
+   "example": "We leverage word of mouth through a referral program.",
+   "exampleZh": "我们通过推荐计划利用口碑传播。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Kick off the meeting",
+   "meaning": "开始会议",
+   "example": "Let's kick off the meeting with a quick update from each team.",
+   "exampleZh": "我们先请各组做个简短更新，开始会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Pull your weight",
+   "meaning": "尽到自己那份力",
+   "example": "Everyone needs to pull their weight to hit the deadline.",
+   "exampleZh": "每个人都要尽力才能赶上截止日期。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Drop someone a line",
+   "meaning": "给某人发个消息",
+   "example": "Drop me a line when the file is ready.",
+   "exampleZh": "文件好了给我发个消息。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Rule out an option",
+   "meaning": "排除一个选项",
+   "example": "We can rule out air freight; it's too expensive.",
+   "exampleZh": "空运可以排除了，太贵。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Sweeten the deal",
+   "meaning": "给交易加点甜头",
+   "example": "We could sweeten the deal with free shipping for the first order.",
+   "exampleZh": "我们可以首单包邮来增加吸引力。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Do you have a minute to ...?",
+   "meaning": "你有一分钟……吗？",
+   "example": "Do you have a minute to go through these numbers?",
+   "exampleZh": "你有一分钟一起看下这些数吗？",
+   "usage": "打断别人前的礼貌开场"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Short answer: yes. Long answer: ...",
+   "meaning": "简单说：是。展开说：……",
+   "example": "Short answer: yes. Long answer: only if volume holds.",
+   "exampleZh": "简单说：可以。展开说：前提是销量撑得住。",
+   "usage": "先给结论再给条件，管理层喜欢"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "That brings me to ...",
+   "meaning": "这就引出了……",
+   "example": "That brings me to the second point: cash.",
+   "exampleZh": "这就引出了第二点：现金。",
+   "usage": "做汇报时自然过渡"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Negotiation",
+   "pattern": "Let me get back to you on that.",
+   "meaning": "这个我回头答复你。",
+   "example": "Let me get back to you on that once I check with my manager.",
+   "exampleZh": "我跟经理确认后再答复你。",
+   "usage": "不想当场承诺时用"
+  }
+ ]
+}

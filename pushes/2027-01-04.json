@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-04",
+ "generatedAt": "2026-12-09T07:20:04.501Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Meet the reporting deadline",
+   "meaning": "赶上报告截止日期",
+   "example": "We must meet the reporting deadline for the group on January 8.",
+   "exampleZh": "我们必须赶上 1 月 8 日的集团报告截止日。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Cascade targets down to teams",
+   "meaning": "把目标层层分解到团队",
+   "example": "We cascade targets down to teams so everyone knows their number.",
+   "exampleZh": "我们把目标层层分解到团队，让每个人都知道自己的数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Review vendor spend",
+   "meaning": "审查供应商支出",
+   "example": "We review vendor spend quarterly to find savings.",
+   "exampleZh": "我们每季度审查供应商支出寻找节约空间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Sweep cash to the parent company",
+   "meaning": "把现金归集到母公司",
+   "example": "Every month we sweep cash to the parent company.",
+   "exampleZh": "我们每月把现金归集到母公司。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Set up a regular check-in",
+   "meaning": "建立定期沟通",
+   "example": "Let's set up a regular check-in with the product lead.",
+   "exampleZh": "我们和产品负责人建立定期沟通吧。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Unveil a new lineup",
+   "meaning": "发布新产品阵容",
+   "example": "The company will unveil a new lineup at CES.",
+   "exampleZh": "公司将在 CES 上发布新的产品阵容。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run a small model locally",
+   "meaning": "在本地运行小模型",
+   "example": "The glasses run a small model locally and call the cloud for complex tasks.",
+   "exampleZh": "眼镜在本地跑小模型，复杂任务调用云端。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Monitor the churn rate",
+   "meaning": "监控流失率",
+   "example": "We monitor the churn rate by cohort every month.",
+   "exampleZh": "我们每月按批次监控流失率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Introduce a family plan",
+   "meaning": "推出家庭套餐",
+   "example": "We'll introduce a family plan to raise revenue per account.",
+   "exampleZh": "我们会推出家庭套餐，提高每个账户的收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Trade off cost and performance",
+   "meaning": "在成本与性能之间权衡",
+   "example": "Every hardware decision trades off cost and performance.",
+   "exampleZh": "每个硬件决策都是成本与性能的权衡。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Set the ground rules",
+   "meaning": "定下基本规则",
+   "example": "Let's set the ground rules: cameras on, no laptops.",
+   "exampleZh": "我们先定规矩：开摄像头，不用笔记本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Clarify roles and responsibilities",
+   "meaning": "明确角色与职责",
+   "example": "We need to clarify roles and responsibilities for the new project.",
+   "exampleZh": "新项目要先明确角色和职责。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Ease back into work",
+   "meaning": "慢慢恢复工作状态",
+   "example": "I'm easing back into work after the holidays.",
+   "exampleZh": "假期后我在慢慢恢复工作状态。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Map out the process",
+   "meaning": "梳理流程",
+   "example": "Let's map out the process before automating it.",
+   "exampleZh": "自动化之前先把流程梳理清楚。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Research the company",
+   "meaning": "研究公司",
+   "example": "Research the company's latest earnings before the interview.",
+   "exampleZh": "面试前研究一下公司最新的财报。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Who owns ...?",
+   "meaning": "……由谁负责？",
+   "example": "Who owns the pricing decision for the new model?",
+   "exampleZh": "新机型的定价由谁负责？",
+   "usage": "明确责任人，比 Who is responsible for 更简洁"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "That sits with ...",
+   "meaning": "那归……负责",
+   "example": "That sits with the product team, but finance signs off.",
+   "exampleZh": "那归产品团队管，财务审批。",
+   "usage": "说明归属"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Business Meetings",
+   "pattern": "Can I just check ...?",
+   "meaning": "我能确认一下……吗？",
+   "example": "Can I just check: is this in euros or dollars?",
+   "exampleZh": "我确认一下：这是欧元还是美元？",
+   "usage": "插话确认"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Fair enough.",
+   "meaning": "有道理/行吧。",
+   "example": "Fair enough, let's go with your version.",
+   "exampleZh": "有道理，就用你的版本。",
+   "usage": "接受对方观点"
+  }
+ ]
+}

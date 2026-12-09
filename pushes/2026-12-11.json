@@ -1,0 +1,190 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-09T07:20:03.792Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Book an adjustment",
+   "meaning": "做一笔调整分录",
+   "example": "We need to book an adjustment for the duplicate invoice before the close.",
+   "exampleZh": "关账前我们需要为那张重复发票做一笔调整。",
+   "chinglish": "不要说 make an adjust；记账用 book"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Rebase the forecast",
+   "meaning": "重新设定预测基数",
+   "example": "After the price cut, we have to rebase the forecast on the new average selling price.",
+   "exampleZh": "降价之后，我们要按新的平均售价重新设定预测基数。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Bridge from budget to actuals",
+   "meaning": "做从预算到实际的差异桥",
+   "example": "Can you build a bridge from budget to actuals showing volume, price and mix?",
+   "exampleZh": "你能做一个从预算到实际的差异桥，拆出量、价、结构吗？",
+   "chinglish": "不要说 make a bridge picture；直接说 build a bridge / walk"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Dilute the gross margin",
+   "meaning": "稀释毛利率",
+   "example": "The low-cost model will grow volume but dilute the gross margin.",
+   "exampleZh": "低价机型会带来销量，但会拉低毛利率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Rationalize the supplier base",
+   "meaning": "精简供应商",
+   "example": "Procurement plans to rationalize the supplier base from twelve vendors to five.",
+   "exampleZh": "采购计划把供应商从 12 家精简到 5 家。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Clear out old inventory",
+   "meaning": "清理旧库存",
+   "example": "We need to clear out old inventory before the new model hits the shelves.",
+   "exampleZh": "新机型上架前，我们得把旧库存清掉。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run inference at the edge",
+   "meaning": "在边缘端运行推理",
+   "example": "Running inference at the edge cuts latency and protects user privacy.",
+   "exampleZh": "在边缘端跑推理可以降低延迟并保护用户隐私。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Lift the conversion rate",
+   "meaning": "提升转化率",
+   "example": "The new onboarding flow lifted the conversion rate by three points.",
+   "exampleZh": "新的引导流程把转化率提升了 3 个百分点。",
+   "chinglish": "不要说 the conversion rate improved 3%（百分点 vs 百分比要分清：3 points）"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Upsell to a premium tier",
+   "meaning": "向高阶套餐追加销售",
+   "example": "About ten percent of free-trial users upsell to the premium tier within a month.",
+   "exampleZh": "大约 10% 的试用用户一个月内会升级到高级套餐。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Build a moat",
+   "meaning": "建立护城河",
+   "example": "Our data from millions of devices helps us build a moat competitors can't easily copy.",
+   "exampleZh": "几百万台设备的数据帮我们建立了竞争对手难以复制的护城河。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Take this offline",
+   "meaning": "会后单独再聊",
+   "example": "This is getting into the weeds; let's take this offline after the meeting.",
+   "exampleZh": "这个太细了，我们会后单独聊。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Leave room for negotiation",
+   "meaning": "留出谈判空间",
+   "example": "Let's open at a higher price to leave room for negotiation.",
+   "exampleZh": "我们开价高一点，给谈判留出空间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Give someone the benefit of the doubt",
+   "meaning": "（在不确定时）相信对方",
+   "example": "The numbers look odd, but I'll give them the benefit of the doubt until I see the details.",
+   "exampleZh": "数字看着奇怪，但在看到细节之前我先相信他们。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Manage expectations",
+   "meaning": "管理（对方的）预期",
+   "example": "We should manage expectations with sales: the new price list won't be ready this month.",
+   "exampleZh": "我们得管理好销售的预期：新价目表这个月出不来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Come up with a workaround",
+   "meaning": "想出一个变通办法",
+   "example": "Until IT fixes the system, we came up with a workaround in Excel.",
+   "exampleZh": "在 IT 修好系统之前，我们用 Excel 想了个变通办法。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "How confident are you in ...?",
+   "meaning": "你对……有多大把握？",
+   "example": "How confident are you in the Q1 volume numbers?",
+   "exampleZh": "你对一季度的销量数字有多大把握？",
+   "usage": "财务 BP 高频问法，比 Is this number correct? 更专业、不带指责"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "That makes sense. The only thing I'd add is ...",
+   "meaning": "有道理。我唯一想补充的是……",
+   "example": "That makes sense. The only thing I'd add is the FX impact.",
+   "exampleZh": "有道理。我唯一想补充的是汇率影响。",
+   "usage": "先认同再补充，比直接说 But ... 更顺"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Before we move on, ...",
+   "meaning": "在我们往下讲之前，……",
+   "example": "Before we move on, can we agree on the owner for this action?",
+   "exampleZh": "往下讲之前，我们能先定下这项的负责人吗？",
+   "usage": "开会切换议题前收尾用"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "The bottom line is ...",
+   "meaning": "核心结论是……",
+   "example": "The bottom line is we're two million short of target.",
+   "exampleZh": "核心就是我们离目标还差两百万。",
+   "usage": "给结论用，避免长篇铺垫"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let me play devil's advocate for a moment.",
+   "meaning": "我先唱个反调。",
+   "example": "Let me play devil's advocate for a moment: what if demand drops?",
+   "exampleZh": "我先唱个反调：如果需求下滑呢？",
+   "usage": "提出反面观点前先打招呼，显得是为了讨论而不是抬杠"
+  }
+ ]
+}

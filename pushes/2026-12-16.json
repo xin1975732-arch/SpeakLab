@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-09T07:20:03.929Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Capitalize development costs",
+   "meaning": "将研发费用资本化",
+   "example": "We capitalize development costs once the project reaches technical feasibility.",
+   "exampleZh": "项目达到技术可行性后，我们把开发费用资本化。",
+   "chinglish": "不要说 make the cost into assets"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Lock in the assumptions",
+   "meaning": "锁定假设",
+   "example": "We need to lock in the assumptions by Friday so the model can be finalized.",
+   "exampleZh": "周五前要锁定假设，模型才能定稿。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Flag anything over threshold",
+   "meaning": "标出超过阈值的项目",
+   "example": "Please flag anything over a 5% variance threshold in your commentary.",
+   "exampleZh": "请在说明中标出所有差异超过 5% 阈值的项目。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Run a contribution margin analysis",
+   "meaning": "做边际贡献分析",
+   "example": "Let's run a contribution margin analysis by channel before cutting any SKU.",
+   "exampleZh": "砍任何 SKU 之前，先按渠道做边际贡献分析。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Renegotiate the contract",
+   "meaning": "重新谈合同",
+   "example": "With volumes doubling, we should renegotiate the contract with the EMS partner.",
+   "exampleZh": "销量翻倍了，我们应该和代工厂重新谈合同。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Ship with a dedicated AI chip",
+   "meaning": "搭载专用 AI 芯片出货",
+   "example": "The next model will ship with a dedicated AI chip for voice processing.",
+   "exampleZh": "下一代机型会搭载专用 AI 芯片处理语音。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Launch in time for the holidays",
+   "meaning": "赶在节日季前发布",
+   "example": "We must launch in time for the holidays or we miss 40% of annual sales.",
+   "exampleZh": "必须赶在节日季前发布，否则会错过全年 40% 的销量。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Activate new users",
+   "meaning": "激活新用户",
+   "example": "Only half of downloads activate as new users within the first week.",
+   "exampleZh": "只有一半的下载在第一周内激活为新用户。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Offer a free trial",
+   "meaning": "提供免费试用",
+   "example": "We offer a 30-day free trial with every pair of glasses.",
+   "exampleZh": "每副眼镜都提供 30 天免费试用。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Scale the platform",
+   "meaning": "扩大平台规模",
+   "example": "To scale the platform, we need more third-party developers.",
+   "exampleZh": "要扩大平台规模，我们需要更多第三方开发者。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Run over time",
+   "meaning": "（会议）超时",
+   "example": "Sorry, the last meeting ran over time; I'm joining now.",
+   "exampleZh": "抱歉，上一个会超时了，我现在加入。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Step on someone's toes",
+   "meaning": "越界、得罪别人",
+   "example": "I don't want to step on marketing's toes, but these numbers don't add up.",
+   "exampleZh": "我不想越界管市场部的事，但这些数字对不上。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Keep it short",
+   "meaning": "长话短说",
+   "example": "I'll keep it short: we're on track for the quarter.",
+   "exampleZh": "我长话短说：本季度进度正常。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Reach a compromise",
+   "meaning": "达成妥协",
+   "example": "After two hours, we reached a compromise on the payment terms.",
+   "exampleZh": "两小时后，我们在付款条件上达成了妥协。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Tell me about a time when ...",
+   "meaning": "讲一次你……的经历",
+   "example": "Tell me about a time when you disagreed with a business leader.",
+   "exampleZh": "讲一次你和业务负责人意见不合的经历。",
+   "chinglish": "行为面试最常见问法，要用 STAR 结构回答"
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Where are we with ...?",
+   "meaning": "……进展到哪了？",
+   "example": "Where are we with the supplier contract?",
+   "exampleZh": "供应商合同进展到哪了？",
+   "usage": "问进度最常用，比 What is the progress of ... 自然"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Good catch.",
+   "meaning": "发现得好。",
+   "example": "Good catch. I'll fix the formula.",
+   "exampleZh": "发现得好，我去改公式。",
+   "usage": "别人指出错误时大方回应"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Business Meetings",
+   "pattern": "Can we take a step back?",
+   "meaning": "我们能先退一步看吗？",
+   "example": "Can we take a step back? What problem are we solving?",
+   "exampleZh": "我们先退一步：我们到底在解决什么问题？",
+   "usage": "讨论陷入细节时拉回大方向"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "My gut feeling is ...",
+   "meaning": "我的直觉是……",
+   "example": "My gut feeling is the drop is seasonal, but let me check.",
+   "exampleZh": "我的直觉是下降是季节性的，但我核实一下。",
+   "usage": "表达未经验证的判断，同时留余地"
+  }
+ ]
+}

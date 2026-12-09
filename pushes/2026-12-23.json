@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-09T07:20:04.125Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Write off bad debt",
+   "meaning": "核销坏账",
+   "example": "We had to write off bad debt from a distributor that went bankrupt.",
+   "exampleZh": "一家经销商破产，我们只能核销这笔坏账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Reallocate the budget",
+   "meaning": "重新分配预算",
+   "example": "We reallocated the budget from TV ads to digital campaigns.",
+   "exampleZh": "我们把预算从电视广告重新分配到数字营销。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Compare margins across channels",
+   "meaning": "比较各渠道利润率",
+   "example": "When we compare margins across channels, retail is the weakest.",
+   "exampleZh": "比较各渠道利润率后，零售渠道最弱。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Implement zero-based budgeting",
+   "meaning": "实施零基预算",
+   "example": "We implemented zero-based budgeting for all G&A costs.",
+   "exampleZh": "我们对所有管理费用实施了零基预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Earn a seat at the table",
+   "meaning": "获得参与决策的资格",
+   "example": "By adding real insight, finance earns a seat at the table.",
+   "exampleZh": "通过提供真正的洞察，财务才能参与决策。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Personalize recommendations",
+   "meaning": "个性化推荐",
+   "example": "AI helps us personalize recommendations and increase basket size.",
+   "exampleZh": "AI 帮我们做个性化推荐，提高客单量。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Offer a trade-in program",
+   "meaning": "提供以旧换新",
+   "example": "A trade-in program encourages loyal customers to upgrade.",
+   "exampleZh": "以旧换新鼓励忠实用户升级。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Translate conversations in real time",
+   "meaning": "实时翻译对话",
+   "example": "The killer feature is translating conversations in real time.",
+   "exampleZh": "杀手级功能是实时翻译对话。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Price at a premium",
+   "meaning": "溢价定价",
+   "example": "We can price at a premium because of the brand and design.",
+   "exampleZh": "凭借品牌和设计，我们可以溢价定价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Reduce friction at checkout",
+   "meaning": "减少结账环节的阻力",
+   "example": "Reducing friction at checkout lifted sales by 8%.",
+   "exampleZh": "减少结账阻力让销售提升了 8%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Put something to a vote",
+   "meaning": "付诸表决",
+   "example": "If we can't agree, let's put it to a vote.",
+   "exampleZh": "如果意见不一，我们就表决。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Share the workload",
+   "meaning": "分担工作量",
+   "example": "Let's share the workload so no one is overwhelmed during the close.",
+   "exampleZh": "我们分担一下工作量，关账时别让谁累垮。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be out of office",
+   "meaning": "不在办公室（休假）",
+   "example": "I'll be out of office from the 24th to the 2nd.",
+   "exampleZh": "我 24 号到 2 号不在办公室。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Agree in principle",
+   "meaning": "原则上同意",
+   "example": "We agree in principle, but the details need legal review.",
+   "exampleZh": "我们原则上同意，但细节需要法务审核。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Learn from mistakes",
+   "meaning": "从错误中学习",
+   "example": "The point of the review is to learn from mistakes, not to blame people.",
+   "exampleZh": "复盘的目的是从错误中学习，而不是追责。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Any plans for the holidays?",
+   "meaning": "假期有什么安排吗？",
+   "example": "Any plans for the holidays? Are you going home?",
+   "exampleZh": "假期有什么安排？回家吗？",
+   "usage": "节前寒暄常用"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Nothing special, just ...",
+   "meaning": "没什么特别的，就是……",
+   "example": "Nothing special, just relaxing with family.",
+   "exampleZh": "没什么特别的，就和家人放松一下。",
+   "usage": "回答寒暄"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I really appreciate your help with ...",
+   "meaning": "非常感谢你在……上的帮助",
+   "example": "I really appreciate your help with the budget this year.",
+   "exampleZh": "非常感谢你今年在预算上的帮助。",
+   "usage": "年底表达感谢"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "Looking back, ...",
+   "meaning": "回头看，……",
+   "example": "Looking back, we should have hedged earlier.",
+   "exampleZh": "回头看，我们应该更早做套保。",
+   "usage": "复盘时常用"
+  }
+ ]
+}

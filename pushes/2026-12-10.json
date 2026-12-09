@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-09T07:20:03.744Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Restate the financials",
+   "meaning": "重述财务报表（更正已发布数字）",
+   "example": "If the audit finds the error is material, we may have to restate the financials for Q3.",
+   "exampleZh": "如果审计认为这个错误是重大的，我们可能要重述三季度的财报。",
+   "chinglish": "不要说 change the report again；正式更正已发布报表用 restate"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Phase the budget",
+   "meaning": "把预算按月份/季度分摊",
+   "example": "Let's phase the budget by month so the marketing spike in November is visible.",
+   "exampleZh": "我们把预算按月分摊，这样 11 月的营销高峰就能看出来。",
+   "chinglish": "不要说 divide the budget to months；按期间分摊叫 phase"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Absorb the cost increase",
+   "meaning": "自行消化成本上涨",
+   "example": "We decided to absorb the cost increase this quarter rather than raise retail prices.",
+   "exampleZh": "我们决定本季度自己消化成本上涨，而不是提高零售价。",
+   "chinglish": "不要说 eat the cost by ourselves（太口语）；正式场合用 absorb"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Accelerate collections",
+   "meaning": "加快回款",
+   "example": "If we can accelerate collections from our top three distributors, we won't need the credit line.",
+   "exampleZh": "如果能加快前三大经销商的回款，我们就不用动用授信额度。",
+   "chinglish": "不要说 speed up getting money back；回款用 collections"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Challenge the business case",
+   "meaning": "质疑/挑战业务方案",
+   "example": "As finance BP, my job is to challenge the business case, not just approve the numbers.",
+   "exampleZh": "作为财务 BP，我的工作是挑战业务方案，而不只是审批数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Pack more features into a lighter frame",
+   "meaning": "在更轻的镜框里塞进更多功能",
+   "example": "The engineering team is trying to pack more features into a lighter frame without hurting battery life.",
+   "exampleZh": "工程团队在努力把更多功能塞进更轻的镜框里，同时不影响续航。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Offload compute to the cloud",
+   "meaning": "把算力卸载到云端",
+   "example": "Cheaper models offload compute to the cloud, which raises our server costs per user.",
+   "exampleZh": "低价机型把算力放到云端，这会提高我们每个用户的服务器成本。",
+   "chinglish": "不要说 put the calculation on the cloud；用 offload compute"
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Cross-sell to existing customers",
+   "meaning": "向现有客户交叉销售",
+   "example": "It's far cheaper to cross-sell accessories to existing customers than to acquire new ones.",
+   "exampleZh": "向现有客户交叉销售配件，比获取新客户便宜得多。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Hit the Rule of 40",
+   "meaning": "达到“40 法则”（增长率+利润率≥40%）",
+   "example": "Investors want to see whether the software business can hit the Rule of 40 next year.",
+   "exampleZh": "投资人想看软件业务明年能不能达到 40 法则。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Break even on the hardware",
+   "meaning": "硬件本身做到不亏",
+   "example": "We barely break even on the hardware; the real margin comes from the subscription.",
+   "exampleZh": "硬件本身我们只是勉强不亏，真正的利润来自订阅。",
+   "chinglish": "不要说 no lose no win；盈亏平衡用 break even"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Table the discussion",
+   "meaning": "把讨论暂时搁置（美式）",
+   "example": "We're out of time, so let's table the discussion on pricing until Friday.",
+   "exampleZh": "时间到了，定价的讨论先搁置到周五。",
+   "chinglish": "注意：美式 table = 搁置，英式 table = 提出，跨国会议上最好说 park this for now"
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Loop in the right people",
+   "meaning": "把对的人拉进来",
+   "example": "Before we commit to the date, let's loop in the right people from supply chain.",
+   "exampleZh": "在确定日期之前，先把供应链那边对的人拉进来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Circle back on something",
+   "meaning": "回头再跟进某事",
+   "example": "I don't have the latest numbers yet; can I circle back on that this afternoon?",
+   "exampleZh": "我还没有最新数据，下午再回来跟你对这个可以吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Narrow down the root cause",
+   "meaning": "缩小范围找到根本原因",
+   "example": "We've narrowed down the root cause to a mapping error in the cost center hierarchy.",
+   "exampleZh": "我们已经把根本原因缩小到成本中心层级里的一个映射错误。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Walk you through my experience",
+   "meaning": "带你过一遍我的经历",
+   "example": "Let me walk you through my experience in FP&A and how it fits this role.",
+   "exampleZh": "我带您过一遍我在 FP&A 的经历，以及它和这个岗位怎么匹配。",
+   "chinglish": "不要说 introduce my experience to you；面试里用 walk you through"
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What would it take to ...?",
+   "meaning": "要做到……需要什么？",
+   "example": "What would it take to bring the launch forward by two weeks?",
+   "exampleZh": "要把发布提前两周，需要什么条件？",
+   "usage": "比 How can we ... 更务实，逼对方说出具体资源和条件"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "I'm still trying to wrap my head around ...",
+   "meaning": "我还在努力理解/消化……",
+   "example": "I'm still trying to wrap my head around why freight costs doubled.",
+   "exampleZh": "我还在琢磨为什么运费翻了一倍。",
+   "usage": "承认还没完全想明白，比 I don't understand 更自然、不显得被动"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "It depends on ..., but generally ...",
+   "meaning": "要看……，但一般来说……",
+   "example": "It depends on the channel, but generally our online margin is higher.",
+   "exampleZh": "要看渠道，但一般来说线上毛利更高。",
+   "usage": "先给条件再给结论，避免只说 it depends 显得回避"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Just so I'm clear, ...",
+   "meaning": "我确认一下，……",
+   "example": "Just so I'm clear, are we including returns in this number?",
+   "exampleZh": "我确认一下，这个数字包含退货吗？",
+   "usage": "比 I want to confirm 更口语、更礼貌"
+  }
+ ]
+}

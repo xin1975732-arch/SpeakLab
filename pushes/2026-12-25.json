@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-09T07:20:04.221Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare for the audit",
+   "meaning": "准备审计",
+   "example": "We need to prepare for the audit starting in February.",
+   "exampleZh": "我们要为二月开始的审计做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Hit the full-year target",
+   "meaning": "完成全年目标",
+   "example": "We're on track to hit the full-year target thanks to holiday sales.",
+   "exampleZh": "多亏节日销售，我们有望完成全年目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Eliminate duplicate tools",
+   "meaning": "砍掉重复工具",
+   "example": "We eliminated duplicate tools and saved 200k in licenses.",
+   "exampleZh": "我们砍掉了重复的工具，省下 20 万许可费。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Maintain enough liquidity",
+   "meaning": "保持足够的流动性",
+   "example": "We must maintain enough liquidity to cover three months of costs.",
+   "exampleZh": "我们必须保持足够流动性，覆盖三个月成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Build trust with business leaders",
+   "meaning": "与业务负责人建立信任",
+   "example": "Building trust with business leaders takes consistent, reliable numbers.",
+   "exampleZh": "和业务负责人建立信任，靠的是持续可靠的数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Receive a lukewarm response",
+   "meaning": "反响平平",
+   "example": "The first version received a lukewarm response because of short battery life.",
+   "exampleZh": "第一代因为续航短，反响平平。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Generate buzz",
+   "meaning": "制造话题、引发热议",
+   "example": "The teaser video generated buzz before the launch.",
+   "exampleZh": "预告片在发布前引发了热议。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Benchmark against competitors",
+   "meaning": "与竞品做跑分/对标",
+   "example": "We benchmark against competitors on speed and battery.",
+   "exampleZh": "我们在速度和续航上与竞品对标。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Benefit from economies of scale",
+   "meaning": "享受规模经济",
+   "example": "We will benefit from economies of scale, which will lower unit cost once we pass a million units.",
+   "exampleZh": "超过一百万台后，规模经济会降低单位成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Report annual recurring revenue",
+   "meaning": "报告年度经常性收入（ARR）",
+   "example": "We report annual recurring revenue to investors every quarter.",
+   "exampleZh": "我们每季度向投资人报告 ARR。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Take some time off",
+   "meaning": "休息一段时间",
+   "example": "I'm taking some time off to recharge.",
+   "exampleZh": "我休息一段时间充充电。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Reflect on the year",
+   "meaning": "回顾这一年",
+   "example": "Let's take a moment to reflect on the year.",
+   "exampleZh": "我们花点时间回顾这一年。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Celebrate a win",
+   "meaning": "庆祝成功",
+   "example": "We should celebrate the win on the launch with the whole team.",
+   "exampleZh": "我们该和整个团队庆祝这次发布的成功。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Set priorities for next year",
+   "meaning": "制定明年的优先事项",
+   "example": "In January we'll set priorities for next year.",
+   "exampleZh": "一月份我们会制定明年的优先事项。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Update your CV",
+   "meaning": "更新简历",
+   "example": "Use the holidays to update your CV with this year's achievements.",
+   "exampleZh": "利用假期把今年的成果更新到简历里。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "What do you enjoy most about your role?",
+   "meaning": "你最喜欢你工作的哪一点？",
+   "example": "What do you enjoy most about your role in FP&A?",
+   "exampleZh": "你最喜欢 FP&A 工作的哪一点？",
+   "usage": "面试或社交都可用"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "What I enjoy most is ...",
+   "meaning": "我最喜欢的是……",
+   "example": "What I enjoy most is turning data into decisions.",
+   "exampleZh": "我最喜欢的是把数据变成决策。",
+   "usage": "回答喜好类问题"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Daily Communication",
+   "pattern": "If I'm honest with myself, ...",
+   "meaning": "说实话（反省自己）……",
+   "example": "If I'm honest with myself, I need to speak up more in meetings.",
+   "exampleZh": "说实话，我需要在会上多发言。",
+   "usage": "自我反思时用"
+  }
+ ]
+}

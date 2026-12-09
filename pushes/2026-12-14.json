@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-09T07:20:03.839Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Disclose in the notes",
+   "meaning": "在附注中披露",
+   "example": "The pending lawsuit doesn't hit the P&L yet, but we must disclose it in the notes.",
+   "exampleZh": "这起未决诉讼还没影响利润表，但我们必须在附注里披露。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Stress-test the plan",
+   "meaning": "对计划做压力测试",
+   "example": "Let's stress-test the plan against a 20% drop in demand.",
+   "exampleZh": "我们用需求下降 20% 的情形给计划做个压力测试。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Isolate the FX impact",
+   "meaning": "把汇率影响单独剥离出来",
+   "example": "Once we isolate the FX impact, the underlying growth is only 4%.",
+   "exampleZh": "把汇率影响剥离后，实际增长只有 4%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Stretch payables",
+   "meaning": "延长应付账款付款期",
+   "example": "Stretching payables helps cash in the short term but can damage supplier relationships.",
+   "exampleZh": "拖长应付付款期短期内有利于现金，但可能伤害供应商关系。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Allocate overhead",
+   "meaning": "分摊间接费用",
+   "example": "How we allocate overhead can make a product line look profitable or not.",
+   "exampleZh": "间接费用怎么分摊，会决定一条产品线看上去赚不赚钱。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Win over mainstream consumers",
+   "meaning": "赢得大众消费者",
+   "example": "Smart glasses won't scale until they win over mainstream consumers, not just tech fans.",
+   "exampleZh": "智能眼镜要赢得大众消费者而不只是科技爱好者，才能放量。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Shorten the replacement cycle",
+   "meaning": "缩短换机周期",
+   "example": "AI features could shorten the replacement cycle for phones from four years to three.",
+   "exampleZh": "AI 功能可能把手机换机周期从四年缩短到三年。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track monthly recurring revenue",
+   "meaning": "跟踪月度经常性收入（MRR）",
+   "example": "We track monthly recurring revenue separately from one-off hardware sales.",
+   "exampleZh": "我们把月度经常性收入和一次性硬件销售分开跟踪。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Go viral",
+   "meaning": "爆火、病毒式传播",
+   "example": "A product demo went viral on social media and we sold out in two days.",
+   "exampleZh": "一条产品演示在社交媒体上爆了，两天就卖光。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Optimize for power efficiency",
+   "meaning": "针对能效做优化",
+   "example": "The chip is optimized for power efficiency rather than raw performance.",
+   "exampleZh": "这颗芯片是针对能效而不是纯性能优化的。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Set the agenda",
+   "meaning": "定会议议程",
+   "example": "I'll set the agenda and send it out by Wednesday.",
+   "exampleZh": "我来定议程，周三前发出来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Walk away from the deal",
+   "meaning": "放弃这笔交易",
+   "example": "If they insist on 90-day terms, we're prepared to walk away from the deal.",
+   "exampleZh": "如果他们坚持 90 天账期，我们准备放弃这单。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Give someone a hand",
+   "meaning": "帮某人一把",
+   "example": "Do you need me to give you a hand with the board deck?",
+   "exampleZh": "董事会材料需要我帮你一把吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Think outside the box",
+   "meaning": "跳出常规思考",
+   "example": "We need to think outside the box to cut logistics costs this year.",
+   "exampleZh": "今年要降物流成本，我们得跳出常规来想。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Quantify the impact",
+   "meaning": "量化影响/成果",
+   "example": "Whenever possible, quantify the impact of your work, like \"saved 1.2 million\".",
+   "exampleZh": "尽可能量化你的工作成果，比如“节省了 120 万”。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's the thinking behind ...?",
+   "meaning": "……背后的考虑是什么？",
+   "example": "What's the thinking behind launching in March?",
+   "exampleZh": "三月发布的考虑是什么？",
+   "usage": "比 Why ... 更柔和，不像质问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "From a finance point of view, ...",
+   "meaning": "从财务角度看，……",
+   "example": "From a finance point of view, the deal only works above 30% margin.",
+   "exampleZh": "从财务角度看，毛利 30% 以上这单才成立。",
+   "usage": "BP 发言常用开头，表明立场"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Daily Communication",
+   "pattern": "Could you say a bit more about ...?",
+   "meaning": "你能再多讲讲……吗？",
+   "example": "Could you say a bit more about the risk on supply?",
+   "exampleZh": "能再多讲讲供应方面的风险吗？",
+   "usage": "让对方展开，比 Please explain 更自然"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Negotiation",
+   "pattern": "I hear you, but ...",
+   "meaning": "我理解你的意思，但……",
+   "example": "I hear you, but we can't go below this price.",
+   "exampleZh": "我理解，但我们不能低于这个价格。",
+   "usage": "先表示听到了再表达不同意，语气不硬"
+  }
+ ]
+}
