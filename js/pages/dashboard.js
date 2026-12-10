@@ -23,7 +23,8 @@
       else todo = `今日批次已入库。复习 ${qn} 个，薄弱强化 ${q.weak.length} 个。`;
 
       el.innerHTML = `
-        <div class="hero">
+        <div class="hero space-hero">
+          ${SL.space ? SL.space.scene() : ''}
           <h2>${greet} 👋</h2>
           <p>${esc(todo)}</p>
           <div class="hero-stats">
