@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-18",
- "generatedAt": "2026-12-10T08:21:20.386Z",
+ "generatedAt": "2026-12-10T21:25:24.119Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,12 +51,12 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Launch a campaign",
-   "meaning": "发起活动",
-   "example": "We launched a campaign for spring.",
-   "exampleZh": "我们发起了春季活动。",
-   "chinglish": ""
+   "subcategory": "Consumer Electronics",
+   "phrase": "Rationalize the SKU portfolio",
+   "meaning": "精简 SKU 组合",
+   "example": "We have 46 color and lens combinations; it's time to rationalize the SKU portfolio.",
+   "exampleZh": "我们有 46 种颜色和镜片组合，是时候精简 SKU 了。",
+   "chinglish": "Reduce the SKU number"
   },
   {
    "category": "AI & Consumer Electronics",

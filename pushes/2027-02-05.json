@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-05",
- "generatedAt": "2026-12-10T08:17:56.612Z",
+ "generatedAt": "2026-12-10T21:25:21.351Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -79,10 +79,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Product Economics",
-   "phrase": "Drive volume",
-   "meaning": "带动销量",
-   "example": "A lower price will drive volume but cut margin.",
-   "exampleZh": "降价会带动销量但压缩利润。",
+   "phrase": "Measure forecast bias",
+   "meaning": "衡量预测偏差（系统性高估或低估）",
+   "example": "When we measured forecast bias, sales had over-forecast seven quarters in a row.",
+   "exampleZh": "我们衡量预测偏差后发现，销售已经连续七个季度高估了。",
    "chinglish": ""
   },
   {

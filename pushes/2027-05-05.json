@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-05-05",
- "generatedAt": "2026-12-10T08:25:57.623Z",
+ "generatedAt": "2026-12-10T21:25:27.358Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Train the sales staff",
-   "meaning": "培训销售人员",
-   "example": "We train the sales staff to demo the glasses.",
-   "exampleZh": "我们培训销售人员演示眼镜。",
+   "subcategory": "Product Economics",
+   "phrase": "Quantify cannibalization",
+   "meaning": "量化新品对老产品的蚕食效应",
+   "example": "We need to quantify cannibalization before we launch a cheaper model next to the flagship.",
+   "exampleZh": "在旗舰旁边推出更便宜的型号之前，我们要先量化蚕食效应。",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-21",
- "generatedAt": "2026-12-10T08:14:44.088Z",
+ "generatedAt": "2026-12-10T21:25:20.318Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -52,11 +52,11 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Launch a limited edition",
-   "meaning": "推出限量版",
-   "example": "We launched a limited edition in collaboration with a designer.",
-   "exampleZh": "我们和设计师合作推出了限量版。",
-   "chinglish": ""
+   "phrase": "Avoid channel stuffing",
+   "meaning": "避免向渠道压货（虚增当期收入）",
+   "example": "Sales wants to ship another 20k units in December, but finance has to avoid channel stuffing.",
+   "exampleZh": "销售想在十二月再发两万台，但财务必须避免向渠道压货。",
+   "chinglish": "Press goods to the channel"
   },
   {
    "category": "AI & Consumer Electronics",

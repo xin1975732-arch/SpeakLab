@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-26",
- "generatedAt": "2026-12-10T08:25:57.013Z",
+ "generatedAt": "2026-12-10T21:25:26.680Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Raise awareness",
-   "meaning": "提高认知",
-   "example": "Ads raise awareness of AI glasses.",
-   "exampleZh": "广告提高了对 AI 眼镜的认知。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Bridge gross to net revenue",
+   "meaning": "做总收入到净收入的桥接（扣除返利、MDF、退货等）",
+   "example": "Can you bridge gross to net revenue? Rebates and returns took almost 14% off this quarter.",
+   "exampleZh": "你能做一下总收入到净收入的桥接吗？这个季度返利和退货扣掉了将近 14%。",
    "chinglish": ""
   },
   {

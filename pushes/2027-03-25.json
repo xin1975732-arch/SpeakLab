@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-25",
- "generatedAt": "2026-12-10T08:21:20.756Z",
+ "generatedAt": "2026-12-10T21:25:24.572Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Win a tech award",
-   "meaning": "获得科技奖",
-   "example": "The glasses won a tech award in Asia.",
-   "exampleZh": "眼镜在亚洲获得了科技奖。",
+   "subcategory": "Product Economics",
+   "phrase": "Hedge the USD exposure on components",
+   "meaning": "对元器件采购的美元敞口做套期保值",
+   "example": "Most of our BOM is priced in dollars, so we hedge the USD exposure on components six months out.",
+   "exampleZh": "我们大部分 BOM 以美元计价，所以提前六个月对元器件的美元敞口做套保。",
    "chinglish": ""
   },
   {

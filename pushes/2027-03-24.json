@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-24",
- "generatedAt": "2026-12-10T08:21:20.675Z",
+ "generatedAt": "2026-12-10T21:25:24.475Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Drive growth in Asia",
-   "meaning": "推动亚洲增长",
-   "example": "Partnerships will drive growth in Asia.",
-   "exampleZh": "合作将推动亚洲增长。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Pass the tariff through to customers",
+   "meaning": "把关税成本转嫁给客户",
+   "example": "We can only pass the tariff through to customers in the US; in Europe we'll have to absorb it.",
+   "exampleZh": "我们只能在美国把关税转嫁给客户，在欧洲只能自己消化。",
    "chinglish": ""
   },
   {

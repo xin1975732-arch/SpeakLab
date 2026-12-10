@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-16",
- "generatedAt": "2026-12-10T08:25:56.515Z",
+ "generatedAt": "2026-12-10T21:25:26.099Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Offer a slimmer design",
-   "meaning": "提供更纤薄的设计",
-   "example": "The new model offers a slimmer design.",
-   "exampleZh": "新款设计更纤薄。",
+   "subcategory": "AI Hardware",
+   "phrase": "Model the cloud cost per active device",
+   "meaning": "测算每台活跃设备的云端成本",
+   "example": "Every voice query hits the cloud, so we need to model the cloud cost per active device.",
+   "exampleZh": "每次语音请求都要调用云端，所以我们要测算每台活跃设备的云成本。",
    "chinglish": ""
   },
   {

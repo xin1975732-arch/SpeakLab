@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-12",
- "generatedAt": "2026-12-10T08:25:56.225Z",
+ "generatedAt": "2026-12-10T21:25:25.725Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Scale the business",
-   "meaning": "扩大业务规模",
-   "example": "We need more engineers to scale the business.",
-   "exampleZh": "我们需要更多工程师来扩大业务规模。",
+   "subcategory": "AI Hardware",
+   "phrase": "Place a last-time buy",
+   "meaning": "下末次采购订单（元器件停产前的最后一次采购）",
+   "example": "The chip is being discontinued, so we have to place a last-time buy covering 18 months of service parts.",
+   "exampleZh": "这款芯片要停产了，我们得下一笔末次采购，覆盖 18 个月的维修备件。",
    "chinglish": ""
   },
   {

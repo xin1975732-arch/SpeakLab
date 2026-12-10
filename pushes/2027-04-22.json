@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-22",
- "generatedAt": "2026-12-10T08:25:56.848Z",
+ "generatedAt": "2026-12-10T21:25:26.482Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Launch in new cities",
-   "meaning": "在新城市上线",
-   "example": "We'll launch in new cities in June.",
-   "exampleZh": "六月我们在新城市上线。",
+   "subcategory": "Product Economics",
+   "phrase": "Under-absorb factory overhead",
+   "meaning": "工厂间接费用分摊不足（产量低导致单位成本上升）",
+   "example": "If volume drops below 40k, we'll under-absorb factory overhead and unit cost will jump.",
+   "exampleZh": "如果产量跌破四万台，工厂间接费用就会分摊不足，单位成本会跳升。",
    "chinglish": ""
   },
   {

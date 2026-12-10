@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-08",
- "generatedAt": "2026-12-10T08:17:56.667Z",
+ "generatedAt": "2026-12-10T21:25:21.459Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,12 +78,12 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Spread through referrals",
-   "meaning": "通过推荐传播",
-   "example": "Our product spreads through referrals from happy customers.",
-   "exampleZh": "我们的产品通过满意用户推荐传播。",
-   "chinglish": ""
+   "subcategory": "AI Hardware",
+   "phrase": "Meet the supplier's MOQ",
+   "meaning": "满足供应商的最小起订量",
+   "example": "To meet the supplier's MOQ, we'd have to buy 50k sensors, twice our annual need.",
+   "exampleZh": "为了满足供应商的最小起订量，我们得买五万个传感器，是全年需求量的两倍。",
+   "chinglish": "Reach the minimum order"
   },
   {
    "category": "AI & Consumer Electronics",

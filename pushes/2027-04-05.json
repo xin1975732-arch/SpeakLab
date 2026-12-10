@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-05",
- "generatedAt": "2026-12-10T08:25:55.813Z",
+ "generatedAt": "2026-12-10T21:25:57.032Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -60,11 +60,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Grow the newsletter list",
-   "meaning": "扩大邮件订阅名单",
-   "example": "We grew the newsletter list to 200,000 subscribers.",
-   "exampleZh": "邮件订阅名单增长到 20 万。",
+   "subcategory": "Product Economics",
+   "phrase": "Set up supply chain financing",
+   "meaning": "搭建供应链金融（让供应商提前从银行拿到货款）",
+   "example": "If we set up supply chain financing, suppliers get paid early and we can still pay at 90 days.",
+   "exampleZh": "如果搭建供应链金融，供应商能提前拿到钱，我们仍然可以 90 天后付款。",
    "chinglish": ""
   },
   {

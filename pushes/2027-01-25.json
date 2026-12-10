@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-25",
- "generatedAt": "2026-12-10T08:14:44.188Z",
+ "generatedAt": "2026-12-10T21:25:20.510Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -61,10 +61,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Launch in new colors",
-   "meaning": "推出新配色",
-   "example": "Launching in new colors gave sales a short boost.",
-   "exampleZh": "推出新配色给销量带来短期提升。",
+   "phrase": "Fund co-op marketing with MDF",
+   "meaning": "用市场发展基金（MDF）支持与零售商的联合营销",
+   "example": "We'll fund co-op marketing with MDF, so the cost should be booked as contra-revenue, not opex.",
+   "exampleZh": "我们用 MDF 支持联合营销，所以这笔费用应冲减收入，而不是计入运营费用。",
    "chinglish": ""
   },
   {

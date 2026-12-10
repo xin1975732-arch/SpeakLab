@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-03",
- "generatedAt": "2026-12-10T08:17:56.476Z",
+ "generatedAt": "2026-12-10T21:25:21.159Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -88,10 +88,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Slash prices",
-   "meaning": "大幅降价",
-   "example": "Competitors slashed prices after the holidays.",
-   "exampleZh": "节后竞争对手大幅降价。",
+   "phrase": "Run the S&OP cycle",
+   "meaning": "运行产销协同（S&OP）流程",
+   "example": "Finance should be in the room when we run the S&OP cycle, not just read the minutes afterward.",
+   "exampleZh": "跑 S&OP 流程时财务应该在场，而不是事后只看会议纪要。",
    "chinglish": ""
   },
   {

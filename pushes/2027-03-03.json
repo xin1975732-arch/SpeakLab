@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-03",
- "generatedAt": "2026-12-10T08:21:19.512Z",
+ "generatedAt": "2026-12-10T21:25:23.093Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -69,11 +69,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Drive app downloads",
-   "meaning": "带动 App 下载",
-   "example": "QR codes on the box drive app downloads.",
-   "exampleZh": "包装上的二维码带动了 App 下载。",
+   "subcategory": "Product Economics",
+   "phrase": "Walk through the mix shift",
+   "meaning": "讲解产品结构（mix）变化的影响",
+   "example": "Revenue is up but margin is down; let me walk through the mix shift toward the entry model.",
+   "exampleZh": "收入涨了但毛利率降了，我来讲一下产品结构向入门款倾斜的影响。",
    "chinglish": ""
   },
   {

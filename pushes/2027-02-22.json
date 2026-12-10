@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-22",
- "generatedAt": "2026-12-10T08:17:57.293Z",
+ "generatedAt": "2026-12-10T21:25:22.415Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -60,11 +60,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Generate media coverage",
-   "meaning": "获得媒体报道",
-   "example": "The demo generated media coverage in 20 countries.",
-   "exampleZh": "演示在 20 个国家获得了媒体报道。",
+   "subcategory": "AI Hardware",
+   "phrase": "Pay for the tooling upfront",
+   "meaning": "预付模具费",
+   "example": "If we pay for the tooling upfront, the supplier will take 30 cents off each unit.",
+   "exampleZh": "如果我们预付模具费，供应商每台便宜 0.3 欧。",
    "chinglish": ""
   },
   {

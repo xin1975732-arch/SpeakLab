@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-01",
- "generatedAt": "2026-12-10T08:25:55.630Z",
+ "generatedAt": "2026-12-10T21:25:25.060Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Detect a fall",
-   "meaning": "检测跌倒",
-   "example": "The glasses can detect a fall and call for help.",
-   "exampleZh": "眼镜能检测跌倒并呼救。",
+   "subcategory": "AI Hardware",
+   "phrase": "Track first-pass yield",
+   "meaning": "跟踪一次通过率（直通率）",
+   "example": "We track first-pass yield daily on the new line; anything below 92% eats into our margin.",
+   "exampleZh": "我们每天跟踪新产线的直通率，低于 92% 就会侵蚀毛利。",
    "chinglish": ""
   },
   {

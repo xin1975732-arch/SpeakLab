@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-27",
- "generatedAt": "2026-12-10T08:25:57.101Z",
+ "generatedAt": "2026-12-10T21:25:26.768Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Run a beta program",
-   "meaning": "开展内测计划",
-   "example": "We run a beta program with 1,000 users.",
-   "exampleZh": "我们与 1000 名用户开展内测。",
+   "subcategory": "AI Hardware",
+   "phrase": "Track device activations",
+   "meaning": "跟踪设备激活量",
+   "example": "Shipments look great, but we should track device activations to see real end-user demand.",
+   "exampleZh": "出货看起来很好，但我们应该跟踪设备激活量来看真实的终端需求。",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-04",
- "generatedAt": "2026-12-10T08:21:19.607Z",
+ "generatedAt": "2026-12-10T21:25:56.943Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Lead with design",
-   "meaning": "以设计取胜",
-   "example": "Our brand leads with design, not specs.",
-   "exampleZh": "我们的品牌靠设计而不是参数取胜。",
+   "subcategory": "Product Economics",
+   "phrase": "Transfer control at delivery",
+   "meaning": "在交付时转移控制权（决定收入确认时点）",
+   "example": "Under the new terms we transfer control at delivery, so December units still in transit become January revenue.",
+   "exampleZh": "新条款下我们在交付时转移控制权，所以十二月还在路上的货会变成一月的收入。",
    "chinglish": ""
   },
   {

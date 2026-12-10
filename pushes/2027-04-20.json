@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-20",
- "generatedAt": "2026-12-10T08:25:56.691Z",
+ "generatedAt": "2026-12-10T21:25:26.293Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Get positive press",
-   "meaning": "获得正面报道",
-   "example": "The launch got positive press.",
-   "exampleZh": "发布获得了正面报道。",
+   "subcategory": "Product Economics",
+   "phrase": "Set a hardware margin floor",
+   "meaning": "设定硬件毛利底线",
+   "example": "We set a hardware margin floor of 20%, so any bundle below that needs CFO approval.",
+   "exampleZh": "我们把硬件毛利底线设为 20%，低于这个水平的套装都需要 CFO 批准。",
    "chinglish": ""
   },
   {

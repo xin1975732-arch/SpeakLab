@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-26",
- "generatedAt": "2026-12-10T08:21:20.825Z",
+ "generatedAt": "2026-12-10T21:25:24.670Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Measure word-of-mouth",
-   "meaning": "衡量口碑",
-   "example": "We measure word-of-mouth with a referral survey.",
-   "exampleZh": "我们用推荐调查衡量口碑。",
+   "subcategory": "Product Economics",
+   "phrase": "Estimate the cost of a recall",
+   "meaning": "估算产品召回成本",
+   "example": "Legal wants a worst case, so let's estimate the cost of a recall including logistics and refunds.",
+   "exampleZh": "法务要最坏情况，我们把物流和退款都算进去估算一下召回成本。",
    "chinglish": ""
   },
   {

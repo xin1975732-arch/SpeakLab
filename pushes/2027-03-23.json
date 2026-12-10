@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-23",
- "generatedAt": "2026-12-10T08:21:20.595Z",
+ "generatedAt": "2026-12-10T21:25:24.391Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -79,10 +79,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "AI Hardware",
-   "phrase": "Test in real conditions",
-   "meaning": "在真实环境测试",
-   "example": "We test in real conditions like rain and cold.",
-   "exampleZh": "我们在雨天、寒冷等真实环境测试。",
+   "phrase": "Expedite parts by air freight",
+   "meaning": "空运加急料件",
+   "example": "Expediting parts by air freight saved the launch, but it cost us 1.50 euros per unit.",
+   "exampleZh": "空运加急料件保住了上市日期，但每台多花了 1.5 欧。",
    "chinglish": ""
   },
   {

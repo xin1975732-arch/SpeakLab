@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-17",
- "generatedAt": "2026-12-10T08:17:57.114Z",
+ "generatedAt": "2026-12-10T21:25:22.123Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -60,11 +60,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Gamify the experience",
-   "meaning": "把体验游戏化",
-   "example": "We gamified the experience with weekly streaks.",
-   "exampleZh": "我们用每周连续打卡把体验游戏化。",
+   "subcategory": "AI Hardware",
+   "phrase": "Run a should-cost analysis",
+   "meaning": "做应该成本分析（自下而上估算供应商的合理报价）",
+   "example": "Before the next sourcing round, let's run a should-cost analysis on the camera module.",
+   "exampleZh": "下一轮采购之前，我们先对摄像头模组做一个应该成本分析。",
    "chinglish": ""
   },
   {

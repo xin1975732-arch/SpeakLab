@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-18",
- "generatedAt": "2026-12-10T08:17:57.172Z",
+ "generatedAt": "2026-12-10T21:25:22.224Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -52,10 +52,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "AI Hardware",
-   "phrase": "Pass drop tests",
-   "meaning": "通过跌落测试",
-   "example": "The frame must pass drop tests from 1.5 meters.",
-   "exampleZh": "镜框必须通过 1.5 米跌落测试。",
+   "phrase": "Benchmark the teardown cost",
+   "meaning": "对标竞品拆机成本",
+   "example": "Let's benchmark the teardown cost of the competitor's glasses against our BOM.",
+   "exampleZh": "我们拿竞品眼镜的拆机成本和我们的 BOM 对标一下。",
    "chinglish": ""
   },
   {

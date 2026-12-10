@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-28",
- "generatedAt": "2026-12-10T08:25:57.195Z",
+ "generatedAt": "2026-12-10T21:25:26.870Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Grow the app ecosystem",
-   "meaning": "发展应用生态",
-   "example": "We need to grow the app ecosystem.",
-   "exampleZh": "我们需要发展应用生态。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Negotiate the retailer margin",
+   "meaning": "谈判零售商的毛利点数",
+   "example": "The retailer wants 35%; we need to negotiate the retailer margin down to 30% or the bundle won't work.",
+   "exampleZh": "零售商要 35%，我们得把零售商毛利谈到 30%，否则这个套装做不下来。",
    "chinglish": ""
   },
   {

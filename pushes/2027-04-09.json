@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-09",
- "generatedAt": "2026-12-10T08:25:56.131Z",
+ "generatedAt": "2026-12-10T21:25:25.628Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -79,10 +79,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Gain market momentum",
-   "meaning": "获得市场势头",
-   "example": "The product is gaining market momentum.",
-   "exampleZh": "产品正获得市场势头。",
+   "phrase": "Plan the end-of-life transition",
+   "meaning": "规划老产品停产换代的过渡",
+   "example": "We need to plan the end-of-life transition so Gen 1 stock runs out right as Gen 2 lands.",
+   "exampleZh": "我们要规划好停产换代，让一代库存刚好在二代到货时卖完。",
    "chinglish": ""
   },
   {

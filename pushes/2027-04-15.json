@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-15",
- "generatedAt": "2026-12-10T08:25:56.444Z",
+ "generatedAt": "2026-12-10T21:25:26.002Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Bring AI into everyday life",
-   "meaning": "把 AI 带入日常生活",
-   "example": "Smart glasses bring AI into everyday life.",
-   "exampleZh": "智能眼镜把 AI 带入日常生活。",
+   "subcategory": "Product Economics",
+   "phrase": "Build a bottoms-up volume forecast",
+   "meaning": "自下而上地搭建销量预测",
+   "example": "Let's build a bottoms-up volume forecast by retailer instead of assuming a top-down market share.",
+   "exampleZh": "我们按零售商自下而上地做销量预测，而不是用自上而下的市场份额去推。",
    "chinglish": ""
   },
   {

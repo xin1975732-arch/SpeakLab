@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-19",
- "generatedAt": "2026-12-10T08:17:57.230Z",
+ "generatedAt": "2026-12-10T21:25:22.323Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Compete on price",
-   "meaning": "打价格战",
-   "example": "We don't want to compete on price alone.",
-   "exampleZh": "我们不想单纯打价格战。",
+   "subcategory": "AI Hardware",
+   "phrase": "Deliver year-on-year cost-downs",
+   "meaning": "实现逐年降本",
+   "example": "The contract requires suppliers to deliver year-on-year cost-downs of at least 5%.",
+   "exampleZh": "合同要求供应商每年至少降本 5%。",
    "chinglish": ""
   },
   {

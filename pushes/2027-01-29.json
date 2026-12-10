@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-29",
- "generatedAt": "2026-12-10T08:14:44.404Z",
+ "generatedAt": "2026-12-10T21:25:20.892Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -79,10 +79,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Lead the category",
-   "meaning": "领先这个品类",
-   "example": "We want to lead the category in Europe.",
-   "exampleZh": "我们想在欧洲领跑这个品类。",
+   "phrase": "Track the RMA rate",
+   "meaning": "跟踪返修（退货授权）率",
+   "example": "We track the RMA rate weekly, and the hinge issue pushed it to 4% this month.",
+   "exampleZh": "我们每周跟踪返修率，这个月铰链问题把它推高到了 4%。",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-16",
- "generatedAt": "2026-12-10T08:17:57.053Z",
+ "generatedAt": "2026-12-10T21:25:22.036Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Address battery concerns",
-   "meaning": "回应续航担忧",
-   "example": "The new case addresses battery concerns.",
-   "exampleZh": "新的充电盒回应了续航担忧。",
+   "subcategory": "Product Economics",
+   "phrase": "Calculate the fully loaded unit cost",
+   "meaning": "计算完全成本口径的单位成本（含运费、关税、保修等）",
+   "example": "Once you calculate the fully loaded unit cost, the 38% margin drops to about 29%.",
+   "exampleZh": "按完全成本算单位成本后，38% 的毛利率会降到 29% 左右。",
    "chinglish": ""
   },
   {

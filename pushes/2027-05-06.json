@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-05-06",
- "generatedAt": "2026-12-10T08:25:57.692Z",
+ "generatedAt": "2026-12-10T21:25:27.444Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Improve user experience",
-   "meaning": "改善用户体验",
-   "example": "We improved user experience in the app.",
-   "exampleZh": "我们改善了 App 的用户体验。",
+   "subcategory": "Product Economics",
+   "phrase": "Release the reserve",
+   "meaning": "冲回（释放）多计提的准备金",
+   "example": "Returns came in lower than expected, so we can release part of the reserve this quarter.",
+   "exampleZh": "退货比预期少，所以这个季度可以冲回部分准备金。",
    "chinglish": ""
   },
   {

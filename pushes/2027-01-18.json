@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-18",
- "generatedAt": "2026-12-10T08:14:43.940Z",
+ "generatedAt": "2026-12-10T21:25:20.032Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -52,11 +52,11 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Showcase at CES",
-   "meaning": "在 CES 上展示",
-   "example": "We showcased the prototype at CES and got great press.",
-   "exampleZh": "我们在 CES 上展示了原型，媒体反响很好。",
-   "chinglish": ""
+   "phrase": "Prebuild ahead of Chinese New Year",
+   "meaning": "春节前提前备货（避免工厂停工期间断货）",
+   "example": "We need to prebuild ahead of Chinese New Year, so Q1 inventory will spike in January.",
+   "exampleZh": "我们需要在春节前提前备货，所以一季度库存会在一月份冲高。",
+   "chinglish": "Prepare goods before Spring Festival"
   },
   {
    "category": "AI & Consumer Electronics",

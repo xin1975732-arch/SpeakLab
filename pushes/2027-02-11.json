@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-11",
- "generatedAt": "2026-12-10T08:17:56.843Z",
+ "generatedAt": "2026-12-10T21:25:21.754Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Gain traction in Asia",
-   "meaning": "在亚洲获得增长势头",
-   "example": "The product is gaining traction in Asia.",
-   "exampleZh": "产品在亚洲势头渐起。",
+   "subcategory": "AI Hardware",
+   "phrase": "Negotiate the assembly fee with the ODM",
+   "meaning": "与 ODM（原始设计制造商）谈组装费",
+   "example": "We need to negotiate the assembly fee with the ODM before we lock the Gen 2 BOM.",
+   "exampleZh": "在锁定二代 BOM 之前，我们需要和 ODM 谈一下组装费。",
    "chinglish": ""
   },
   {

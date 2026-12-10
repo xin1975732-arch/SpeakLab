@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-08",
- "generatedAt": "2026-12-10T08:21:19.770Z",
+ "generatedAt": "2026-12-10T21:25:23.372Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Integrate with messaging apps",
-   "meaning": "与消息应用集成",
-   "example": "The glasses integrate with messaging apps.",
-   "exampleZh": "眼镜与消息应用集成。",
+   "subcategory": "Product Economics",
+   "phrase": "Allocate the transaction price",
+   "meaning": "在硬件和服务等履约义务之间分摊交易价格",
+   "example": "We allocate the transaction price between the device and the subscription based on standalone selling prices.",
+   "exampleZh": "我们根据单独售价在设备和订阅之间分摊交易价格。",
    "chinglish": ""
   },
   {

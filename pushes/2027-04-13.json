@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-13",
- "generatedAt": "2026-12-10T08:25:56.294Z",
+ "generatedAt": "2026-12-10T21:25:57.320Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Subscription Model",
-   "phrase": "Offer a free month",
-   "meaning": "提供免费一个月",
-   "example": "We offer a free month to returning users.",
-   "exampleZh": "我们给回归用户免费一个月。",
+   "subcategory": "Product Economics",
+   "phrase": "Allocate R&D costs to product lines",
+   "meaning": "把研发成本分摊到各产品线",
+   "example": "Once we allocate R&D costs to product lines, the smart glasses are still loss-making.",
+   "exampleZh": "把研发成本分摊到各产品线后，智能眼镜仍然是亏损的。",
    "chinglish": ""
   },
   {

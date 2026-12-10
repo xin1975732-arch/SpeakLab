@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-30",
- "generatedAt": "2026-12-10T08:25:57.354Z",
+ "generatedAt": "2026-12-10T21:25:27.070Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Blend into everyday eyewear",
-   "meaning": "融入日常眼镜",
-   "example": "The goal is glasses that blend into everyday eyewear.",
-   "exampleZh": "目标是做出和普通眼镜看不出区别的产品。",
+   "subcategory": "AI Hardware",
+   "phrase": "Reserve capacity at the factory",
+   "meaning": "预订工厂产能",
+   "example": "To hit the Q4 volume, we need to reserve capacity at the factory with a deposit by June.",
+   "exampleZh": "为了达成四季度销量，我们要在六月前付定金预订工厂产能。",
    "chinglish": ""
   },
   {
