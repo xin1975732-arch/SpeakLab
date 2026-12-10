@@ -43,10 +43,10 @@
   {
    "category": "Finance & FP&A",
    "subcategory": "Variance Analysis",
-   "phrase": "Flag a red flag early",
-   "meaning": "及早示警",
-   "example": "If sell-through slows, flag it early, not at month-end.",
-   "exampleZh": "如果动销放缓，要早点预警，不要等到月底。",
+   "phrase": "Raise a red flag early",
+   "meaning": "及早发出警示",
+   "example": "If sell-through slows, raise a red flag early, not at month-end.",
+   "exampleZh": "如果动销放缓，要早点发出警示，不要等到月底。",
    "chinglish": ""
   },
   {
