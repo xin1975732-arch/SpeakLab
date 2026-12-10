@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-15",
+ "generatedAt": "2026-12-10T08:25:56.444Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the quarterly reporting pack",
+   "meaning": "准备季度报告包",
+   "example": "We prepare the quarterly reporting pack for the group.",
+   "exampleZh": "我们为集团准备季度报告包。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Revise the volume assumptions",
+   "meaning": "修订销量假设",
+   "example": "We revised the volume assumptions after Q1.",
+   "exampleZh": "一季度后我们修订了销量假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the delta",
+   "meaning": "解释差值",
+   "example": "Can you explain the delta between the two forecasts?",
+   "exampleZh": "你能解释两版预测之间的差值吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Fund the inventory build",
+   "meaning": "为备货提供资金",
+   "example": "We'll fund the inventory build from the credit line.",
+   "exampleZh": "我们用授信额度为备货提供资金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Rationalize the office space",
+   "meaning": "精简办公空间",
+   "example": "Hybrid work let us rationalize the office space.",
+   "exampleZh": "混合办公让我们精简了办公空间。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Bring AI into everyday life",
+   "meaning": "把 AI 带入日常生活",
+   "example": "Smart glasses bring AI into everyday life.",
+   "exampleZh": "智能眼镜把 AI 带入日常生活。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Add a second microphone",
+   "meaning": "增加第二个麦克风",
+   "example": "A second microphone improves voice pickup.",
+   "exampleZh": "第二个麦克风提升拾音。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Scale paid acquisition",
+   "meaning": "扩大付费获客",
+   "example": "We'll scale paid acquisition once CAC is stable.",
+   "exampleZh": "获客成本稳定后我们扩大付费获客。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Build a subscription habit",
+   "meaning": "培养订阅习惯",
+   "example": "Weekly content builds a subscription habit.",
+   "exampleZh": "每周内容培养订阅习惯。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Expand the product range",
+   "meaning": "扩展产品线",
+   "example": "We'll expand the product range with sports glasses.",
+   "exampleZh": "我们会用运动眼镜扩展产品线。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Clarify the next steps",
+   "meaning": "明确下一步",
+   "example": "Let's clarify the next steps before we leave.",
+   "exampleZh": "离开前明确下一步。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Partner with IT",
+   "meaning": "与 IT 合作",
+   "example": "Finance partners with IT on the new system.",
+   "exampleZh": "财务在新系统上与 IT 合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Catch you later",
+   "meaning": "回头见",
+   "example": "Thanks, catch you later!",
+   "exampleZh": "谢谢，回头见！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Discuss career progression",
+   "meaning": "讨论职业发展",
+   "example": "Discuss career progression in the second interview.",
+   "exampleZh": "在二面讨论职业发展。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Stress-test the solution",
+   "meaning": "对方案做压力测试",
+   "example": "Stress-test the solution with extreme cases.",
+   "exampleZh": "用极端情况对方案做压力测试。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "What does career progression look like here?",
+   "meaning": "这里的职业发展路径是怎样的？",
+   "example": "What does career progression look like here?",
+   "exampleZh": "这里的职业发展路径是怎样的？",
+   "usage": "面试反问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "Typically, people move from ... to ... within ...",
+   "meaning": "通常，人们在……内从……升到……",
+   "example": "Typically, people move from analyst to manager within three years.",
+   "exampleZh": "通常三年内从分析师升到经理。",
+   "usage": "描述路径"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Catch you later!",
+   "meaning": "回头见！",
+   "example": "Catch you later!",
+   "exampleZh": "回头见！",
+   "usage": "道别"
+  }
+ ]
+}

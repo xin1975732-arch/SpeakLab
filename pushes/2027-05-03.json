@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-03",
+ "generatedAt": "2026-12-10T08:25:57.435Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Start the April close",
+   "meaning": "开始四月关账",
+   "example": "We start the April close today.",
+   "exampleZh": "今天开始四月关账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Kick off the mid-year forecast",
+   "meaning": "启动年中预测",
+   "example": "We kick off the mid-year forecast this week.",
+   "exampleZh": "本周启动年中预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Prepare the April variance",
+   "meaning": "准备四月差异分析",
+   "example": "Please prepare the April variance by Thursday.",
+   "exampleZh": "请周四前准备四月差异分析。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan the summer cash needs",
+   "meaning": "规划夏季资金需求",
+   "example": "We plan the summer cash needs for the build.",
+   "exampleZh": "我们为备货规划夏季资金需求。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Launch a savings program",
+   "meaning": "启动节约计划",
+   "example": "We launched a savings program across all teams.",
+   "exampleZh": "我们在所有团队启动了节约计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Announce a new partnership",
+   "meaning": "宣布新合作",
+   "example": "We'll announce a new partnership with an eyewear chain.",
+   "exampleZh": "我们将宣布与眼镜连锁的新合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Start the pilot run",
+   "meaning": "开始试产",
+   "example": "We start the pilot run next week.",
+   "exampleZh": "下周开始试产。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Grow in new segments",
+   "meaning": "在新细分市场增长",
+   "example": "We want to grow in new segments like seniors.",
+   "exampleZh": "我们想在老年人等新细分市场增长。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Launch the summer offer",
+   "meaning": "推出夏季优惠",
+   "example": "We'll launch the summer offer in June.",
+   "exampleZh": "六月推出夏季优惠。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Prepare for Prime Day",
+   "meaning": "为 Prime Day 做准备",
+   "example": "We're preparing for Prime Day in July.",
+   "exampleZh": "我们在为七月 Prime Day 做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Get back to business",
+   "meaning": "回到正事",
+   "example": "Welcome back. Let's get back to business.",
+   "exampleZh": "欢迎回来，回到正事吧。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Refresh the priorities",
+   "meaning": "更新优先级",
+   "example": "Let's refresh the priorities for May.",
+   "exampleZh": "更新五月的优先级。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Recharge your batteries",
+   "meaning": "充电、恢复精力",
+   "example": "The holiday helped me recharge my batteries.",
+   "exampleZh": "假期让我恢复了精力。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Prepare the negotiation",
+   "meaning": "准备谈判",
+   "example": "We prepare the negotiation with clear limits.",
+   "exampleZh": "我们带着明确底线准备谈判。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Set clear priorities",
+   "meaning": "设定明确优先级",
+   "example": "Set clear priorities for the month.",
+   "exampleZh": "设定本月明确的优先级。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Did you have a good break?",
+   "meaning": "假期过得好吗？",
+   "example": "Did you have a good break?",
+   "exampleZh": "假期过得好吗？",
+   "usage": "假期后寒暄"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Yes, it was nice to switch off.",
+   "meaning": "是的，能放空真好。",
+   "example": "Yes, it was nice to switch off for a few days.",
+   "exampleZh": "是的，能放空几天真好。",
+   "usage": "回答寒暄"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's make this month count.",
+   "meaning": "让这个月有价值。",
+   "example": "We have a busy month; let's make this month count.",
+   "exampleZh": "这个月很忙，要让它有价值。",
+   "usage": "鼓舞开场"
+  }
+ ]
+}

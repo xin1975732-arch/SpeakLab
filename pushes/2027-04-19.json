@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-19",
+ "generatedAt": "2026-12-10T08:25:56.608Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Report the quarterly cash flow",
+   "meaning": "报告季度现金流",
+   "example": "We report the quarterly cash flow to the bank.",
+   "exampleZh": "我们向银行报告季度现金流。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Agree the hiring plan",
+   "meaning": "确定招聘计划",
+   "example": "We agreed the hiring plan for H2.",
+   "exampleZh": "我们确定了下半年的招聘计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the volume shortfall",
+   "meaning": "解释销量不足",
+   "example": "Supply delays explain the volume shortfall.",
+   "exampleZh": "供应延迟解释了销量不足。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Track overdue invoices",
+   "meaning": "跟踪逾期发票",
+   "example": "We track overdue invoices weekly.",
+   "exampleZh": "我们每周跟踪逾期发票。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Benchmark freight rates",
+   "meaning": "对标运费",
+   "example": "We benchmark freight rates every quarter.",
+   "exampleZh": "我们每季度对标运费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Test in real-world conditions",
+   "meaning": "在真实场景测试",
+   "example": "We test the glasses in real-world conditions.",
+   "exampleZh": "我们在真实场景测试眼镜。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Ramp up the supply chain",
+   "meaning": "扩大供应链产能",
+   "example": "We need to ramp up the supply chain for autumn.",
+   "exampleZh": "我们需要为秋季扩大供应链产能。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Optimize for retention",
+   "meaning": "针对留存优化",
+   "example": "We optimize for retention, not just sign-ups.",
+   "exampleZh": "我们针对留存而不只是注册做优化。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Improve the renewal rate",
+   "meaning": "提高续订率",
+   "example": "Reminders improved the renewal rate.",
+   "exampleZh": "提醒提高了续订率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Gain shelf visibility",
+   "meaning": "获得货架曝光",
+   "example": "End-cap displays gain shelf visibility.",
+   "exampleZh": "端架陈列获得货架曝光。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Recap the decisions",
+   "meaning": "回顾决定",
+   "example": "Let me recap the decisions.",
+   "exampleZh": "我回顾一下决定。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Deliver on promises",
+   "meaning": "兑现承诺",
+   "example": "Deliver on promises to build trust.",
+   "exampleZh": "兑现承诺才能建立信任。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Start the week right",
+   "meaning": "开个好头",
+   "example": "Let's start the week right with a clear plan.",
+   "exampleZh": "用清晰计划开个好头。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Hold firm",
+   "meaning": "坚持立场",
+   "example": "We'll hold firm on the payment terms.",
+   "exampleZh": "我们在付款条件上坚持立场。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Check the assumptions",
+   "meaning": "检查假设",
+   "example": "Check the assumptions before blaming the model.",
+   "exampleZh": "怪模型之前先检查假设。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Are we sure about ...?",
+   "meaning": "我们确定……吗？",
+   "example": "Are we sure about the volume assumption?",
+   "exampleZh": "我们确定销量假设没问题吗？",
+   "usage": "质疑假设"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "Fairly sure, but I'll double-check.",
+   "meaning": "比较确定，但我再核对一下。",
+   "example": "Fairly sure, but I'll double-check with sales.",
+   "exampleZh": "比较确定，但我和销售再核对。",
+   "usage": "谨慎回答"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "On balance, ...",
+   "meaning": "权衡来看，……",
+   "example": "On balance, I think we should go ahead.",
+   "exampleZh": "权衡来看，我认为应该推进。",
+   "usage": "权衡后表态"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-23",
+ "generatedAt": "2026-12-10T08:25:56.925Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the dividend proposal",
+   "meaning": "准备分红方案",
+   "example": "The CFO will prepare the dividend proposal.",
+   "exampleZh": "CFO 会准备分红方案。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for the holiday season",
+   "meaning": "规划节日季",
+   "example": "We start planning for the holiday season in April.",
+   "exampleZh": "我们四月开始规划节日季。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Identify the key swings",
+   "meaning": "找出关键波动",
+   "example": "Identify the key swings in each region.",
+   "exampleZh": "找出各区域的关键波动。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Review the cash position weekly",
+   "meaning": "每周检查现金状况",
+   "example": "We review the cash position weekly with the treasurer.",
+   "exampleZh": "我们每周与司库检查现金状况。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Find cheaper alternatives",
+   "meaning": "寻找更便宜的替代品",
+   "example": "We found cheaper alternatives for packaging.",
+   "exampleZh": "我们找到了更便宜的包装替代品。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Draw crowds at the booth",
+   "meaning": "在展位吸引大批人群",
+   "example": "The live translation demo drew crowds at the booth.",
+   "exampleZh": "实时翻译演示在展位吸引了大批人群。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Integrate the new sensor",
+   "meaning": "集成新传感器",
+   "example": "We integrated the new sensor in the prototype.",
+   "exampleZh": "我们在原型中集成了新传感器。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Drive engagement through content",
+   "meaning": "通过内容推动参与",
+   "example": "We drive engagement through daily content.",
+   "exampleZh": "我们通过每日内容推动参与。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Introduce student pricing",
+   "meaning": "推出学生价",
+   "example": "We introduced student pricing in Europe.",
+   "exampleZh": "我们在欧洲推出了学生价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Launch a new color",
+   "meaning": "推出新配色",
+   "example": "We launched a new color for spring.",
+   "exampleZh": "我们推出了春季新配色。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Close with a summary",
+   "meaning": "以总结收尾",
+   "example": "Close with a summary and next steps.",
+   "exampleZh": "以总结和下一步收尾。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Celebrate a team win",
+   "meaning": "庆祝团队胜利",
+   "example": "Let's celebrate a team win on Friday.",
+   "exampleZh": "周五庆祝团队胜利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Wish someone a nice weekend",
+   "meaning": "祝周末愉快",
+   "example": "Wishing you a nice weekend!",
+   "exampleZh": "祝你周末愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Follow up with the recruiter",
+   "meaning": "跟进招聘人员",
+   "example": "Follow up with the recruiter after a week.",
+   "exampleZh": "一周后跟进招聘人员。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Review what went well",
+   "meaning": "回顾做得好的地方",
+   "example": "Review what went well, not only problems.",
+   "exampleZh": "回顾做得好的，不只问题。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Is there any update on my application?",
+   "meaning": "我的申请有进展吗？",
+   "example": "Hi, is there any update on my application?",
+   "exampleZh": "你好，我的申请有进展吗？",
+   "usage": "跟进招聘"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "We'll get back to you by ...",
+   "meaning": "我们会在……前回复你",
+   "example": "We'll get back to you by Friday.",
+   "exampleZh": "我们周五前回复你。",
+   "usage": "招聘方回答"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Thanks for your time, everyone.",
+   "meaning": "谢谢大家抽时间。",
+   "example": "Thanks for your time, everyone.",
+   "exampleZh": "谢谢大家抽时间。",
+   "usage": "结束"
+  }
+ ]
+}

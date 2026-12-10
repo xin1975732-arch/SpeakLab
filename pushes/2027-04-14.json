@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-14",
+ "generatedAt": "2026-12-10T08:25:56.360Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Comply with SOX",
+   "meaning": "遵守萨班斯法案",
+   "example": "The US entity must comply with SOX controls.",
+   "exampleZh": "美国子公司必须遵守萨班斯法案的控制要求。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan the back-to-school season",
+   "meaning": "规划返校季",
+   "example": "We plan the back-to-school season in April.",
+   "exampleZh": "我们四月规划返校季。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Measure gross profit per unit",
+   "meaning": "衡量单台毛利",
+   "example": "We measure gross profit per unit by channel.",
+   "exampleZh": "我们按渠道衡量单台毛利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Translate feedback into action",
+   "meaning": "把反馈转化为行动",
+   "example": "Translate feedback into action quickly.",
+   "exampleZh": "快速把反馈转化为行动。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce inventory write-offs",
+   "meaning": "减少存货核销",
+   "example": "Better forecasting reduced inventory write-offs.",
+   "exampleZh": "更好的预测减少了存货核销。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Expand to Southeast Asia",
+   "meaning": "扩展到东南亚",
+   "example": "We'll expand to Southeast Asia next year.",
+   "exampleZh": "明年我们扩展到东南亚。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Improve margins through scale",
+   "meaning": "通过规模提升利润",
+   "example": "We'll improve margins through scale.",
+   "exampleZh": "我们会通过规模提升利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Report the CAC by channel",
+   "meaning": "按渠道报告获客成本",
+   "example": "We report the CAC by channel monthly.",
+   "exampleZh": "我们每月按渠道报告获客成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Test the firmware",
+   "meaning": "测试固件",
+   "example": "QA tests the firmware before release.",
+   "exampleZh": "QA 在发布前测试固件。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Launch a trade-in offer",
+   "meaning": "推出以旧换新优惠",
+   "example": "We launched a trade-in offer for old glasses.",
+   "exampleZh": "我们推出了旧眼镜以旧换新优惠。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Hand over to the next speaker",
+   "meaning": "交给下一位发言人",
+   "example": "I'll now hand over to the next speaker.",
+   "exampleZh": "现在交给下一位发言人。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Collaborate remotely",
+   "meaning": "远程协作",
+   "example": "We collaborate remotely across three countries.",
+   "exampleZh": "我们跨三个国家远程协作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a lot on",
+   "meaning": "事情很多",
+   "example": "I have a lot on today; can we talk tomorrow?",
+   "exampleZh": "我今天事很多，明天聊？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Ask for a better deal",
+   "meaning": "争取更好条件",
+   "example": "We asked for a better deal on shipping.",
+   "exampleZh": "我们争取了更好的运费条件。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Prepare a fallback",
+   "meaning": "准备后备方案",
+   "example": "Prepare a fallback if the supplier fails.",
+   "exampleZh": "供应商出问题时要有后备方案。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Negotiation",
+   "pattern": "Is there any room for negotiation?",
+   "meaning": "有谈判空间吗？",
+   "example": "Is there any room for negotiation on price?",
+   "exampleZh": "价格上有谈判空间吗？",
+   "usage": "探空间"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Negotiation",
+   "pattern": "There might be some flexibility if ...",
+   "meaning": "如果……可能有些灵活性",
+   "example": "There might be some flexibility if you order more.",
+   "exampleZh": "如果你多订，可能有些灵活性。",
+   "usage": "有条件地回应"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Over to you, ...",
+   "meaning": "交给你了，……",
+   "example": "Over to you, Maria.",
+   "exampleZh": "Maria，交给你了。",
+   "usage": "交棒"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-05",
+ "generatedAt": "2026-12-10T08:25:55.813Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Finalize the Q1 numbers",
+   "meaning": "确定一季度数字",
+   "example": "We'll finalize the Q1 numbers on Wednesday.",
+   "exampleZh": "我们周三确定一季度数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Update the outlook for the year",
+   "meaning": "更新全年展望",
+   "example": "After Q1, we'll update the outlook for the year.",
+   "exampleZh": "一季度后我们更新全年展望。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Spot a negative trend",
+   "meaning": "发现负面趋势",
+   "example": "We spotted a negative trend in repeat orders.",
+   "exampleZh": "我们发现复购有负面趋势。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Build up inventory ahead of launch",
+   "meaning": "发布前备货",
+   "example": "We'll build up inventory ahead of launch, which ties up cash.",
+   "exampleZh": "发布前我们会备货，这会占用现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce energy costs",
+   "meaning": "降低能源成本",
+   "example": "New equipment will reduce energy costs at the factory.",
+   "exampleZh": "新设备会降低工厂能源成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Choose between cost and performance",
+   "meaning": "在成本与性能间选择",
+   "example": "We had to choose between cost and performance.",
+   "exampleZh": "我们不得不在成本和性能之间选择。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Grow the newsletter list",
+   "meaning": "扩大邮件订阅名单",
+   "example": "We grew the newsletter list to 200,000 subscribers.",
+   "exampleZh": "邮件订阅名单增长到 20 万。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Extend the trial period",
+   "meaning": "延长试用期",
+   "example": "We extended the trial period to 60 days.",
+   "exampleZh": "我们把试用期延长到 60 天。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Integrate with fitness apps",
+   "meaning": "与健身应用集成",
+   "example": "The glasses integrate with fitness apps for runners.",
+   "exampleZh": "眼镜为跑步者集成健身应用。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Build a creator economy",
+   "meaning": "打造创作者经济",
+   "example": "We want to build a creator economy around our device.",
+   "exampleZh": "我们想围绕设备打造创作者经济。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Agree on owners",
+   "meaning": "确定负责人",
+   "example": "Let's agree on owners for each action.",
+   "exampleZh": "给每个行动项确定负责人。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Get a decision from someone",
+   "meaning": "让某人拍板",
+   "example": "We need to get a decision from the VP by Friday.",
+   "exampleZh": "周五前要让 VP 拍板。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Get back into the swing of things",
+   "meaning": "重新进入状态",
+   "example": "I'm getting back into the swing of things after the break.",
+   "exampleZh": "假期后我在重新进入状态。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Negotiate the renewal",
+   "meaning": "谈续约",
+   "example": "We'll negotiate the renewal in May.",
+   "exampleZh": "五月我们谈续约。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Scope the problem",
+   "meaning": "界定问题范围",
+   "example": "First, scope the problem: which products and markets?",
+   "exampleZh": "首先界定问题范围：哪些产品和市场？",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "How did Q1 land?",
+   "meaning": "一季度最终怎样？",
+   "example": "How did Q1 land against forecast?",
+   "exampleZh": "一季度和预测比最终怎样？",
+   "usage": "口语问结果"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "We landed slightly below ..., mainly because ...",
+   "meaning": "我们略低于……，主要因为……",
+   "example": "We landed slightly below forecast, mainly because of delays.",
+   "exampleZh": "略低于预测，主要因为延迟。",
+   "usage": "报告结果"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "With that, let me turn to ...",
+   "meaning": "说完这个，我转到……",
+   "example": "With that, let me turn to the Q2 outlook.",
+   "exampleZh": "说完这个，我转到二季度展望。",
+   "usage": "过渡"
+  }
+ ]
+}

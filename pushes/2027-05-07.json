@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-07",
+ "generatedAt": "2026-12-10T08:25:57.791Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Complete the April close",
+   "meaning": "完成四月关账",
+   "example": "We completed the April close on time.",
+   "exampleZh": "我们按时完成了四月关账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Share the forecast update",
+   "meaning": "分享预测更新",
+   "example": "I'll share the forecast update with the team.",
+   "exampleZh": "我把预测更新分享给团队。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Summarize the key variances",
+   "meaning": "总结关键差异",
+   "example": "Summarize the key variances in three bullets.",
+   "exampleZh": "用三点总结关键差异。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Report the cash position",
+   "meaning": "报告现金状况",
+   "example": "We report the cash position to the CFO weekly.",
+   "exampleZh": "我们每周向 CFO 报告现金状况。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Celebrate the savings",
+   "meaning": "庆祝节约成果",
+   "example": "We celebrated the savings with the team.",
+   "exampleZh": "我们和团队庆祝了节约成果。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Reach a sales milestone",
+   "meaning": "达成销售里程碑",
+   "example": "We reached a sales milestone of 100,000 units.",
+   "exampleZh": "我们达成了 10 万台的销售里程碑。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Prepare the ramp",
+   "meaning": "准备产能爬坡",
+   "example": "We're preparing the ramp for July.",
+   "exampleZh": "我们在为七月爬坡做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Tap into seasonal demand",
+   "meaning": "把握季节性需求",
+   "example": "Sunglasses-style frames tap into seasonal demand in summer.",
+   "exampleZh": "太阳镜款镜框能把握夏季的季节性需求。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Review the pricing tiers",
+   "meaning": "复盘定价档位",
+   "example": "We'll review the pricing tiers in June.",
+   "exampleZh": "六月复盘定价档位。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Get ready for the summer",
+   "meaning": "为夏季做准备",
+   "example": "Retail is getting ready for the summer.",
+   "exampleZh": "零售在为夏季做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Close the meeting",
+   "meaning": "结束会议",
+   "example": "Let me close the meeting with thanks.",
+   "exampleZh": "我用感谢结束会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Keep up the good work",
+   "meaning": "继续保持",
+   "example": "Keep up the good work, everyone!",
+   "exampleZh": "大家继续保持！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Put your feet up",
+   "meaning": "歇一歇、好好休息",
+   "example": "You've earned it; put your feet up this weekend.",
+   "exampleZh": "你辛苦了，这周末好好歇歇。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Wrap up the deal",
+   "meaning": "收尾交易",
+   "example": "We'll wrap up the deal next week.",
+   "exampleZh": "下周收尾交易。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Reflect on the week",
+   "meaning": "反思这一周",
+   "example": "Reflect on the week and plan the next.",
+   "exampleZh": "反思这周并计划下周。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "How was the week for everyone?",
+   "meaning": "大家这周过得怎样？",
+   "example": "How was the week for everyone?",
+   "exampleZh": "大家这周过得怎样？",
+   "usage": "周会开场"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Busy but productive.",
+   "meaning": "忙但很有成效。",
+   "example": "Busy but productive.",
+   "exampleZh": "忙但很有成效。",
+   "usage": "简洁回答"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Keep up the good work.",
+   "meaning": "继续保持。",
+   "example": "Great week. Keep up the good work.",
+   "exampleZh": "很棒的一周，继续保持。",
+   "usage": "鼓励收尾"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-12",
+ "generatedAt": "2026-12-10T08:25:56.225Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Answer auditor queries",
+   "meaning": "回答审计师询问",
+   "example": "We answer auditor queries within two days.",
+   "exampleZh": "我们两天内回答审计师询问。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Run a sensitivity analysis",
+   "meaning": "做敏感性分析",
+   "example": "Run a sensitivity analysis on price and volume.",
+   "exampleZh": "对价格和销量做敏感性分析。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Increase the share of services",
+   "meaning": "提高服务占比",
+   "example": "We want to increase the share of services in revenue.",
+   "exampleZh": "我们想提高服务收入占比。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Drive data-driven decisions",
+   "meaning": "推动数据驱动决策",
+   "example": "Finance drives data-driven decisions.",
+   "exampleZh": "财务推动数据驱动决策。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce freight costs",
+   "meaning": "降低运费",
+   "example": "Sea freight reduced freight costs by 60%.",
+   "exampleZh": "海运让运费降低了 60%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Scale the business",
+   "meaning": "扩大业务规模",
+   "example": "We need more engineers to scale the business.",
+   "exampleZh": "我们需要更多工程师来扩大业务规模。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Build a premium line",
+   "meaning": "打造高端产品线",
+   "example": "We'll build a premium line in titanium.",
+   "exampleZh": "我们会推出钛合金高端产品线。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track logo retention",
+   "meaning": "跟踪客户留存数",
+   "example": "Logo retention is above 90%.",
+   "exampleZh": "客户留存数高于 90%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Sign off the prototype",
+   "meaning": "批准原型",
+   "example": "The CEO signed off the prototype.",
+   "exampleZh": "CEO 批准了原型。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Get FDA approval",
+   "meaning": "获得 FDA 批准",
+   "example": "The health feature needs FDA approval in the US.",
+   "exampleZh": "健康功能在美国需要 FDA 批准。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Summarize in one slide",
+   "meaning": "用一页总结",
+   "example": "Summarize the quarter in one slide.",
+   "exampleZh": "用一页总结本季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Work around constraints",
+   "meaning": "绕开限制",
+   "example": "We need to work around constraints in the factory.",
+   "exampleZh": "我们得绕开工厂的限制。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Get the ball rolling on something",
+   "meaning": "开始推进某事",
+   "example": "Let's get the ball rolling on the summer plan.",
+   "exampleZh": "开始推进夏季计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Offer a rebate",
+   "meaning": "提供返利",
+   "example": "We offered a rebate for volumes above 10,000.",
+   "exampleZh": "超过 1 万台我们提供返利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Check for errors",
+   "meaning": "检查错误",
+   "example": "Check for errors before sending.",
+   "exampleZh": "发出前检查错误。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's the one thing we need to fix?",
+   "meaning": "我们最需要修复的一件事是什么？",
+   "example": "What's the one thing we need to fix this quarter?",
+   "exampleZh": "本季度最需要修复的是什么？",
+   "usage": "聚焦"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "If we fix ..., everything else follows.",
+   "meaning": "如果修好……，其他都会跟上。",
+   "example": "If we fix supply, everything else follows.",
+   "exampleZh": "供应解决了，其他都会跟上。",
+   "usage": "指出关键"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "That's food for thought.",
+   "meaning": "这值得思考。",
+   "example": "Good point. That's food for thought.",
+   "exampleZh": "好观点，值得思考。",
+   "usage": "回应启发性观点"
+  }
+ ]
+}

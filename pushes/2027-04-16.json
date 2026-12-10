@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-16",
+ "generatedAt": "2026-12-10T08:25:56.515Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Respond to the review comments",
+   "meaning": "回应审阅意见",
+   "example": "We responded to the review comments on the report.",
+   "exampleZh": "我们回应了报告的审阅意见。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Prepare for the budget cycle",
+   "meaning": "为预算周期做准备",
+   "example": "We're preparing for the budget cycle in autumn.",
+   "exampleZh": "我们在为秋季预算周期做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Track profit trends",
+   "meaning": "跟踪利润趋势",
+   "example": "We track profit trends by product family.",
+   "exampleZh": "我们按产品族跟踪利润趋势。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Partner on pricing",
+   "meaning": "在定价上合作",
+   "example": "Finance and marketing partner on pricing.",
+   "exampleZh": "财务和市场在定价上合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Cut costs without hurting growth",
+   "meaning": "降本不伤增长",
+   "example": "We need to cut costs without hurting growth.",
+   "exampleZh": "我们要降本而不伤害增长。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Retain top sellers",
+   "meaning": "留住头部卖家",
+   "example": "Lower fees helped retain top sellers.",
+   "exampleZh": "更低费用帮助留住头部卖家。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Calculate the contribution per user",
+   "meaning": "计算单用户边际贡献",
+   "example": "Let's calculate the contribution per user per month.",
+   "exampleZh": "计算每用户每月的边际贡献。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Increase expansion revenue",
+   "meaning": "增加扩展收入",
+   "example": "Add-ons increased expansion revenue.",
+   "exampleZh": "附加功能增加了扩展收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Pick the right supplier",
+   "meaning": "选对供应商",
+   "example": "Picking the right supplier saves months.",
+   "exampleZh": "选对供应商能省几个月。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Offer a slimmer design",
+   "meaning": "提供更纤薄的设计",
+   "example": "The new model offers a slimmer design.",
+   "exampleZh": "新款设计更纤薄。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Get agreement on the plan",
+   "meaning": "就计划达成一致",
+   "example": "We got agreement on the plan in one meeting.",
+   "exampleZh": "我们一次会议就计划达成了一致。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Respect each other's time",
+   "meaning": "尊重彼此时间",
+   "example": "Respect each other's time: start and end on time.",
+   "exampleZh": "尊重彼此时间：准时开始、准时结束。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Look forward to the weekend",
+   "meaning": "期待周末",
+   "example": "I'm really looking forward to the weekend.",
+   "exampleZh": "我真的很期待周末。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Walk through the proposal",
+   "meaning": "讲解方案",
+   "example": "Let me walk you through our proposal.",
+   "exampleZh": "我给你讲一下我们的方案。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Avoid overcomplicating",
+   "meaning": "避免过度复杂化",
+   "example": "Avoid overcomplicating the model.",
+   "exampleZh": "避免把模型搞得太复杂。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Negotiation",
+   "pattern": "Can you walk me through your proposal?",
+   "meaning": "你能讲讲你们的方案吗？",
+   "example": "Can you walk me through your proposal?",
+   "exampleZh": "能讲讲你们的方案吗？",
+   "usage": "请对方展开"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Negotiation",
+   "pattern": "Our proposal has three parts: ...",
+   "meaning": "我们的方案分三部分：……",
+   "example": "Our proposal has three parts: price, volume and service.",
+   "exampleZh": "方案分三部分：价格、量和服务。",
+   "usage": "结构化介绍"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Okay, that's settled then.",
+   "meaning": "好，那就定了。",
+   "example": "Okay, that's settled then.",
+   "exampleZh": "好，那就这么定了。",
+   "usage": "确认决定"
+  }
+ ]
+}

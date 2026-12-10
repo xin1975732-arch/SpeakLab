@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-28",
+ "generatedAt": "2026-12-10T08:25:57.195Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Book the month-end accruals",
+   "meaning": "记月末计提",
+   "example": "Book the month-end accruals by day two.",
+   "exampleZh": "第二天前记完月末计提。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Agree the summer budget",
+   "meaning": "确定夏季预算",
+   "example": "We agreed the summer budget for marketing.",
+   "exampleZh": "我们确定了夏季营销预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Check the pricing waterfall",
+   "meaning": "检查价格瀑布",
+   "example": "Check the pricing waterfall from list to net price.",
+   "exampleZh": "检查从标价到净价的价格瀑布。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Push for clarity",
+   "meaning": "推动明确",
+   "example": "Push for clarity on who owns the number.",
+   "exampleZh": "推动明确数字由谁负责。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce cost per unit shipped",
+   "meaning": "降低每件发货成本",
+   "example": "We reduced cost per unit shipped by 10%.",
+   "exampleZh": "我们把每件发货成本降低了 10%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Grow the platform revenue",
+   "meaning": "增长平台收入",
+   "example": "We grew the platform revenue by 30%.",
+   "exampleZh": "平台收入增长了 30%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Plan for a price drop",
+   "meaning": "为降价做计划",
+   "example": "We plan for a price drop after 12 months.",
+   "exampleZh": "我们计划 12 个月后降价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Prepare the investor metrics",
+   "meaning": "准备投资者指标",
+   "example": "We prepare the investor metrics each quarter.",
+   "exampleZh": "我们每季度准备投资者指标。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run a pilot line",
+   "meaning": "运行试产线",
+   "example": "We'll run a pilot line in May.",
+   "exampleZh": "五月运行试产线。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Grow the app ecosystem",
+   "meaning": "发展应用生态",
+   "example": "We need to grow the app ecosystem.",
+   "exampleZh": "我们需要发展应用生态。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Ask for volunteers",
+   "meaning": "征求自愿者",
+   "example": "I'll ask for volunteers for the project.",
+   "exampleZh": "我会为项目征求自愿者。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Build trust across teams",
+   "meaning": "跨团队建立信任",
+   "example": "Build trust across teams by sharing data.",
+   "exampleZh": "通过共享数据跨团队建立信任。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Put the kettle on",
+   "meaning": "烧水泡茶",
+   "example": "I'll put the kettle on; tea anyone?",
+   "exampleZh": "我烧水，谁要茶？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Talk about your achievements",
+   "meaning": "谈谈你的成就",
+   "example": "Talk about your achievements with numbers.",
+   "exampleZh": "用数字谈你的成就。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Keep it simple",
+   "meaning": "保持简单",
+   "example": "Keep it simple: one model, one source.",
+   "exampleZh": "保持简单：一个模型、一个数据源。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Any volunteers?",
+   "meaning": "有自愿的吗？",
+   "example": "We need someone to lead this. Any volunteers?",
+   "exampleZh": "需要有人牵头，有自愿的吗？",
+   "usage": "征求人选"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "I'm happy to take that on.",
+   "meaning": "我很乐意接手。",
+   "example": "I'm happy to take that on.",
+   "exampleZh": "我很乐意接手。",
+   "usage": "主动承担"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Right, moving on.",
+   "meaning": "好，继续。",
+   "example": "Right, moving on.",
+   "exampleZh": "好，继续。",
+   "usage": "口语过渡"
+  }
+ ]
+}

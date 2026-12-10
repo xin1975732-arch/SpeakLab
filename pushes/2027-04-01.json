@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-01",
+ "generatedAt": "2026-12-10T08:25:55.630Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Roll forward the balances",
+   "meaning": "结转余额",
+   "example": "We roll forward the balances into the new quarter.",
+   "exampleZh": "我们把余额结转到新季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Kick off the mid-year review",
+   "meaning": "启动年中回顾",
+   "example": "We kick off the mid-year review in May.",
+   "exampleZh": "五月我们启动年中回顾。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Pull the actuals",
+   "meaning": "调取实际数",
+   "example": "I'll pull the actuals from the system this afternoon.",
+   "exampleZh": "我下午从系统里调取实际数。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Put a cap on overtime",
+   "meaning": "给加班设上限",
+   "example": "We put a cap on overtime in the warehouse.",
+   "exampleZh": "我们给仓库加班设了上限。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Match inflows and outflows",
+   "meaning": "匹配现金流入流出",
+   "example": "Try to match inflows and outflows by currency.",
+   "exampleZh": "尽量按币种匹配现金流入流出。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Detect a fall",
+   "meaning": "检测跌倒",
+   "example": "The glasses can detect a fall and call for help.",
+   "exampleZh": "眼镜能检测跌倒并呼救。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run AI on a low-power core",
+   "meaning": "在低功耗核上跑 AI",
+   "example": "Wake-word detection runs on a low-power core.",
+   "exampleZh": "唤醒词检测运行在低功耗核上。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Offer a money-back guarantee",
+   "meaning": "提供退款保证",
+   "example": "We offer a 30-day money-back guarantee.",
+   "exampleZh": "我们提供 30 天退款保证。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Lower the drop-off rate",
+   "meaning": "降低流失率（流程中）",
+   "example": "Fewer form fields lowered the drop-off rate.",
+   "exampleZh": "减少表单字段降低了流失率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Hold a launch event",
+   "meaning": "举办发布会",
+   "example": "We'll hold a launch event in London.",
+   "exampleZh": "我们将在伦敦举办发布会。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Put something on the agenda",
+   "meaning": "把某事列入议程",
+   "example": "Let's put pricing on the agenda for Monday.",
+   "exampleZh": "把定价列入周一的议程。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Lean on someone",
+   "meaning": "依靠某人",
+   "example": "We can lean on the Shenzhen team for supplier data.",
+   "exampleZh": "供应商数据我们可以依靠深圳团队。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Play it by ear",
+   "meaning": "见机行事",
+   "example": "I don't know when I'll finish, so let's play it by ear.",
+   "exampleZh": "不知道几点结束，我们见机行事。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Haggle over the price",
+   "meaning": "讨价还价",
+   "example": "We spent an hour haggling over the price.",
+   "exampleZh": "我们为价格讨价还价了一小时。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Look into the anomaly",
+   "meaning": "调查异常",
+   "example": "Can you look into the anomaly in March returns?",
+   "exampleZh": "你能调查一下三月退货的异常吗？",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "What caused ...?",
+   "meaning": "是什么导致了……？",
+   "example": "What caused the spike in returns?",
+   "exampleZh": "是什么导致了退货激增？",
+   "usage": "找原因"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "It looks like it was due to ...",
+   "meaning": "看起来是因为……",
+   "example": "It looks like it was due to a sizing issue.",
+   "exampleZh": "看起来是尺码问题导致的。",
+   "usage": "有保留地给出原因"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "I'm not sure that's the whole story.",
+   "meaning": "我不确定这是全部原因。",
+   "example": "I'm not sure that's the whole story; let's check by region.",
+   "exampleZh": "我不确定这就是全部，按区域查一下。",
+   "usage": "提出质疑"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-21",
+ "generatedAt": "2026-12-10T08:25:56.759Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Monitor compliance",
+   "meaning": "监控合规",
+   "example": "We monitor compliance with internal policies.",
+   "exampleZh": "我们监控内部政策的合规。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan the Q3 launch",
+   "meaning": "规划三季度发布",
+   "example": "We're planning the Q3 launch budget.",
+   "exampleZh": "我们在规划三季度发布预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Present the bridge",
+   "meaning": "展示差异桥",
+   "example": "Present the bridge from Q1 to Q2.",
+   "exampleZh": "展示从一季度到二季度的差异桥。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Watch the cash closely",
+   "meaning": "密切关注现金",
+   "example": "Watch the cash closely during the build.",
+   "exampleZh": "备货期间密切关注现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Simplify the supply chain",
+   "meaning": "简化供应链",
+   "example": "We simplified the supply chain to two hubs.",
+   "exampleZh": "我们把供应链简化为两个枢纽。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Enable hands-free navigation",
+   "meaning": "实现免提导航",
+   "example": "The glasses enable hands-free navigation.",
+   "exampleZh": "眼镜实现免提导航。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Improve durability",
+   "meaning": "提高耐用性",
+   "example": "A new hinge improved durability.",
+   "exampleZh": "新铰链提高了耐用性。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Track user satisfaction",
+   "meaning": "跟踪用户满意度",
+   "example": "We track user satisfaction with NPS.",
+   "exampleZh": "我们用 NPS 跟踪用户满意度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Personalize the offers",
+   "meaning": "个性化优惠",
+   "example": "We personalize the offers based on usage.",
+   "exampleZh": "我们根据使用情况个性化优惠。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Get into big-box retailers",
+   "meaning": "进入大型零售卖场",
+   "example": "We got into big-box retailers in the US.",
+   "exampleZh": "我们进入了美国大型零售卖场。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Share the deck in advance",
+   "meaning": "提前发材料",
+   "example": "Share the deck in advance so people can prepare.",
+   "exampleZh": "提前发材料让大家准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Make sure everyone is heard",
+   "meaning": "确保每个人都被听到",
+   "example": "Make sure everyone is heard in the meeting.",
+   "exampleZh": "确保会上每个人都有发言机会。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be running behind",
+   "meaning": "进度落后",
+   "example": "I'm running behind today; can we push to 3?",
+   "exampleZh": "我今天进度落后，能推到三点吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Prepare for a panel interview",
+   "meaning": "准备小组面试",
+   "example": "Prepare for a panel interview with three people.",
+   "exampleZh": "准备三人小组面试。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Build a quick prototype",
+   "meaning": "快速做原型",
+   "example": "Let's build a quick prototype of the dashboard.",
+   "exampleZh": "快速做一个仪表盘原型。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Can we push it to ...?",
+   "meaning": "能推到……吗？",
+   "example": "Can we push it to three o'clock?",
+   "exampleZh": "能推到三点吗？",
+   "usage": "改时间"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Three is fine.",
+   "meaning": "三点可以。",
+   "example": "Three is fine. See you then.",
+   "exampleZh": "三点可以，到时见。",
+   "usage": "同意"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "I'd like to try a different angle.",
+   "meaning": "我想换个角度。",
+   "example": "I'd like to try a different angle: look at it by customer.",
+   "exampleZh": "换个角度：按客户看。",
+   "usage": "换思路"
+  }
+ ]
+}

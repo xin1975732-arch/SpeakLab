@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-29",
+ "generatedAt": "2026-12-10T08:25:57.267Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the April close",
+   "meaning": "准备四月关账",
+   "example": "We're preparing the April close.",
+   "exampleZh": "我们在准备四月关账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for the second half",
+   "meaning": "规划下半年",
+   "example": "We plan for the second half in June.",
+   "exampleZh": "六月我们规划下半年。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Analyze the margin variance",
+   "meaning": "分析毛利差异",
+   "example": "Analyze the margin variance by product.",
+   "exampleZh": "按产品分析毛利差异。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Monitor payment terms",
+   "meaning": "监控付款条件",
+   "example": "We monitor payment terms with key customers.",
+   "exampleZh": "我们监控与大客户的付款条件。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Lower the BOM cost",
+   "meaning": "降低物料成本",
+   "example": "We need to lower the BOM cost by 5 dollars.",
+   "exampleZh": "我们需要把物料成本降低 5 美元。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Build brand loyalty",
+   "meaning": "建立品牌忠诚度",
+   "example": "Great service builds brand loyalty.",
+   "exampleZh": "优质服务建立品牌忠诚度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Prepare for mass production",
+   "meaning": "准备量产",
+   "example": "We're preparing for mass production in July.",
+   "exampleZh": "我们在为七月量产做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Plan the summer growth campaign",
+   "meaning": "规划夏季增长活动",
+   "example": "We're planning the summer growth campaign.",
+   "exampleZh": "我们在规划夏季增长活动。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Track subscription health",
+   "meaning": "跟踪订阅健康度",
+   "example": "We track subscription health weekly.",
+   "exampleZh": "我们每周跟踪订阅健康度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Plan the autumn launch",
+   "meaning": "规划秋季发布",
+   "example": "We're planning the autumn launch.",
+   "exampleZh": "我们在规划秋季发布。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Set the agenda for next week",
+   "meaning": "定下周议程",
+   "example": "Let's set the agenda for next week.",
+   "exampleZh": "定一下下周的议程。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Cover for each other during holidays",
+   "meaning": "假期互相顶班",
+   "example": "We cover for each other during holidays so the close never stops.",
+   "exampleZh": "假期我们互相顶班，关账从不停。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be off on Friday",
+   "meaning": "周五休假",
+   "example": "I'm off on Friday for the holiday.",
+   "exampleZh": "周五我休假。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Agree on next steps",
+   "meaning": "商定下一步",
+   "example": "We agreed on next steps with the supplier.",
+   "exampleZh": "我们和供应商商定了下一步。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Wrap up the project",
+   "meaning": "结束项目",
+   "example": "We'll wrap up the project in May.",
+   "exampleZh": "五月我们结束项目。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Are you off tomorrow?",
+   "meaning": "你明天休假吗？",
+   "example": "Are you off tomorrow for the holiday?",
+   "exampleZh": "你明天放假吗？",
+   "usage": "确认休假"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Yes, back on Monday.",
+   "meaning": "是的，周一回来。",
+   "example": "Yes, I'm back on Monday.",
+   "exampleZh": "是的，周一回来。",
+   "usage": "告知回来时间"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Enjoy the break!",
+   "meaning": "好好休息！",
+   "example": "Enjoy the break!",
+   "exampleZh": "好好休息！",
+   "usage": "祝福"
+  }
+ ]
+}

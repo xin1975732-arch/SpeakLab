@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-02",
+ "generatedAt": "2026-12-10T08:25:55.723Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Investigate the suspense account",
+   "meaning": "调查暂记账户",
+   "example": "Please investigate the suspense account before close.",
+   "exampleZh": "关账前请调查暂记账户。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Lock in the Q2 numbers",
+   "meaning": "锁定二季度数字",
+   "example": "We need to lock in the Q2 numbers by the 10th.",
+   "exampleZh": "10 号前要锁定二季度数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Calculate the margin uplift",
+   "meaning": "计算利润率提升",
+   "example": "Calculate the margin uplift from the price change.",
+   "exampleZh": "计算提价带来的利润率提升。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Hold the pen on the forecast",
+   "meaning": "主笔预测",
+   "example": "Finance holds the pen on the forecast, but sales owns the numbers.",
+   "exampleZh": "财务主笔预测，但数字由销售负责。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Cut back on travel",
+   "meaning": "减少出差",
+   "example": "We'll cut back on travel and use video calls.",
+   "exampleZh": "我们会减少出差，用视频会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Charge a subscription fee",
+   "meaning": "收取订阅费",
+   "example": "We charge a subscription fee for cloud storage.",
+   "exampleZh": "我们对云存储收订阅费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Undercut competitors",
+   "meaning": "以低价击败对手",
+   "example": "We don't want to undercut competitors and start a price war.",
+   "exampleZh": "我们不想用低价击败对手而挑起价格战。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track feature adoption",
+   "meaning": "跟踪功能采用率",
+   "example": "We track feature adoption after each release.",
+   "exampleZh": "每次发布后我们跟踪功能采用率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Fold into a slim case",
+   "meaning": "折叠放进薄盒子",
+   "example": "The glasses fold into a slim case.",
+   "exampleZh": "眼镜可以折叠进一个薄盒子。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Launch a spring sale",
+   "meaning": "推出春季促销",
+   "example": "We launched a spring sale on older models.",
+   "exampleZh": "我们对老款推出了春季促销。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep your camera on",
+   "meaning": "保持摄像头开启",
+   "example": "Please keep your camera on during the workshop.",
+   "exampleZh": "研讨会期间请开着摄像头。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Work around someone's schedule",
+   "meaning": "迁就某人日程",
+   "example": "We'll work around your schedule.",
+   "exampleZh": "我们迁就你的时间安排。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a long weekend",
+   "meaning": "过长周末",
+   "example": "Enjoy the long Easter weekend!",
+   "exampleZh": "复活节长周末愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Strike a deal",
+   "meaning": "达成交易",
+   "example": "We struck a deal with a new distributor.",
+   "exampleZh": "我们和新经销商达成了交易。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Get to grips with something",
+   "meaning": "开始理解/处理某事",
+   "example": "I'm getting to grips with the new reporting tool.",
+   "exampleZh": "我开始摸清新的报表工具了。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Are you doing anything for Easter?",
+   "meaning": "复活节有什么安排？",
+   "example": "Are you doing anything for Easter?",
+   "exampleZh": "复活节有安排吗？",
+   "usage": "节日寒暄"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "We're heading to ... for a few days.",
+   "meaning": "我们去……玩几天。",
+   "example": "We're heading to Vienna for a few days.",
+   "exampleZh": "我们去维也纳玩几天。",
+   "usage": "说计划"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "That sounds lovely.",
+   "meaning": "听起来很棒。",
+   "example": "That sounds lovely. Enjoy!",
+   "exampleZh": "听起来真好，玩得开心！",
+   "usage": "回应别人的计划"
+  }
+ ]
+}

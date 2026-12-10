@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-20",
+ "generatedAt": "2026-12-10T08:25:56.691Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the cash flow forecast",
+   "meaning": "准备现金流预测",
+   "example": "Please prepare the cash flow forecast for the bank.",
+   "exampleZh": "请为银行准备现金流预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Present the mid-year forecast",
+   "meaning": "汇报年中预测",
+   "example": "We'll present the mid-year forecast in June.",
+   "exampleZh": "六月汇报年中预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Evaluate the new channel",
+   "meaning": "评估新渠道",
+   "example": "Let's evaluate the new channel's profitability.",
+   "exampleZh": "评估新渠道的盈利能力。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Support the leadership team",
+   "meaning": "支持管理层",
+   "example": "Finance supports the leadership team with analysis.",
+   "exampleZh": "财务用分析支持管理层。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Control the marketing budget",
+   "meaning": "控制营销预算",
+   "example": "We control the marketing budget with monthly reviews.",
+   "exampleZh": "我们通过月度复盘控制营销预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Grow paying users",
+   "meaning": "增长付费用户",
+   "example": "We grew paying users by 50%.",
+   "exampleZh": "付费用户增长了 50%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Hit profitability",
+   "meaning": "实现盈利",
+   "example": "The product will hit profitability at 200,000 units.",
+   "exampleZh": "产品在 20 万台时实现盈利。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track usage per account",
+   "meaning": "跟踪每客户使用量",
+   "example": "We track usage per account to predict churn.",
+   "exampleZh": "我们跟踪每客户使用量来预测流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Certify for new markets",
+   "meaning": "为新市场认证",
+   "example": "We need to certify for new markets like Korea.",
+   "exampleZh": "我们需要为韩国等新市场认证。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Get positive press",
+   "meaning": "获得正面报道",
+   "example": "The launch got positive press.",
+   "exampleZh": "发布获得了正面报道。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep everyone engaged",
+   "meaning": "让大家保持投入",
+   "example": "Polls keep everyone engaged in long meetings.",
+   "exampleZh": "投票让大家在长会里保持投入。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Close the feedback loop",
+   "meaning": "形成反馈闭环",
+   "example": "Close the feedback loop with the customer team.",
+   "exampleZh": "与客户团队形成反馈闭环。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Sort something out",
+   "meaning": "解决某事",
+   "example": "I'll sort it out this afternoon.",
+   "exampleZh": "我下午搞定。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Make a final offer",
+   "meaning": "给最终报价",
+   "example": "We made a final offer yesterday.",
+   "exampleZh": "我们昨天给了最终报价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Identify the trade-offs",
+   "meaning": "识别权衡",
+   "example": "Identify the trade-offs before deciding.",
+   "exampleZh": "决定前识别各种权衡。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What are the trade-offs?",
+   "meaning": "有哪些取舍？",
+   "example": "What are the trade-offs between the two options?",
+   "exampleZh": "两个方案之间有哪些取舍？",
+   "usage": "分析选项"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "The main trade-off is ... versus ...",
+   "meaning": "主要取舍是……与……",
+   "example": "The main trade-off is speed versus cost.",
+   "exampleZh": "主要取舍是速度与成本。",
+   "usage": "说明取舍"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'll sort it out.",
+   "meaning": "我来搞定。",
+   "example": "Don't worry, I'll sort it out.",
+   "exampleZh": "别担心，我来搞定。",
+   "usage": "承担任务"
+  }
+ ]
+}

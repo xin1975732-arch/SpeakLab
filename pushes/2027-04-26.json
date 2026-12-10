@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-26",
+ "generatedAt": "2026-12-10T08:25:57.013Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Review the control framework",
+   "meaning": "审查内控框架",
+   "example": "We review the control framework annually.",
+   "exampleZh": "我们每年审查内控框架。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Refresh the forecast",
+   "meaning": "刷新预测",
+   "example": "We refresh the forecast every month.",
+   "exampleZh": "我们每月刷新预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Look at the margin by SKU",
+   "meaning": "按 SKU 看利润",
+   "example": "Let's look at the margin by SKU.",
+   "exampleZh": "按 SKU 看利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Influence key decisions",
+   "meaning": "影响关键决策",
+   "example": "Finance influences key decisions on pricing.",
+   "exampleZh": "财务影响定价方面的关键决策。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Track cost reduction initiatives",
+   "meaning": "跟踪降本举措",
+   "example": "We track cost reduction initiatives monthly.",
+   "exampleZh": "我们每月跟踪降本举措。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Increase customer lifetime",
+   "meaning": "延长客户生命周期",
+   "example": "Better support increases customer lifetime.",
+   "exampleZh": "更好的支持延长客户生命周期。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Earn back the subsidy",
+   "meaning": "赚回补贴",
+   "example": "We earn back the subsidy within a year of subscription.",
+   "exampleZh": "订阅一年内我们赚回补贴。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Grow the user base sustainably",
+   "meaning": "可持续地增长用户",
+   "example": "We want to grow the user base sustainably.",
+   "exampleZh": "我们希望可持续地增长用户。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Lock the design",
+   "meaning": "锁定设计",
+   "example": "We locked the design for mass production.",
+   "exampleZh": "我们为量产锁定了设计。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Raise awareness",
+   "meaning": "提高认知",
+   "example": "Ads raise awareness of AI glasses.",
+   "exampleZh": "广告提高了对 AI 眼镜的认知。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Allocate time for discussion",
+   "meaning": "为讨论分配时间",
+   "example": "Allocate time for discussion in the agenda.",
+   "exampleZh": "在议程里为讨论分配时间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Coordinate the timeline",
+   "meaning": "协调时间表",
+   "example": "We coordinate the timeline with suppliers.",
+   "exampleZh": "我们与供应商协调时间表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be back to normal",
+   "meaning": "恢复正常",
+   "example": "After the launch, things are back to normal.",
+   "exampleZh": "发布后一切恢复正常。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Agree the final price",
+   "meaning": "确定最终价格",
+   "example": "We agreed the final price this morning.",
+   "exampleZh": "我们今早确定了最终价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Evaluate the options",
+   "meaning": "评估选项",
+   "example": "Let's evaluate the options against cost and risk.",
+   "exampleZh": "按成本和风险评估选项。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Which option makes the most sense?",
+   "meaning": "哪个选项最合理？",
+   "example": "Which option makes the most sense for us?",
+   "exampleZh": "对我们来说哪个选项最合理？",
+   "usage": "比较方案"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "Option B makes more sense because ...",
+   "meaning": "B 更合理，因为……",
+   "example": "Option B makes more sense because it's cheaper to scale.",
+   "exampleZh": "B 更合理，因为扩展成本低。",
+   "usage": "给出理由"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's weigh it up.",
+   "meaning": "我们权衡一下。",
+   "example": "Both have merits. Let's weigh it up.",
+   "exampleZh": "各有优点，我们权衡一下。",
+   "usage": "权衡"
+  }
+ ]
+}
