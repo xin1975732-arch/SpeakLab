@@ -326,6 +326,113 @@ details.up-day .up-preview { overflow: hidden; text-overflow: ellipsis; white-sp
 .story-speak { background: var(--violet-soft); border-radius: 16px; padding: 14px 16px; margin: 18px 0; }
 .story-gloss { display: flex; flex-wrap: wrap; gap: 6px; }
 
+/* ================================================================
+   科技太空风（2026-12-10）：浅蓝粉彩星空 + 卡通插画 + 动画
+   只改外观，覆盖在上面的基础样式之上。
+   ================================================================ */
+:root {
+  --bg: #dbeafb;
+  --bg2: #e7f0fc;
+  --card: rgba(255, 255, 255, .78);
+  --ink: #1f3350;
+  --ink2: #4d6584;
+  --ink3: #8aa0bd;
+  --line: rgba(160, 190, 230, .45);
+  --violet: #6c7ff0;
+  --violet-soft: #e6e9ff;
+  --blue: #3d9ccc;
+  --blue-soft: #e0f1fb;
+  --shadow: 0 1px 2px rgba(40, 70, 120, .05), 0 10px 28px -14px rgba(60, 100, 170, .28);
+  --shadow-lg: 0 24px 60px -22px rgba(60, 90, 170, .45);
+}
+body { background: linear-gradient(170deg, #b9dcf8 0%, #d3e3fb 32%, #e4ddf8 62%, #f3e6f3 100%) fixed; }
+.app { position: relative; z-index: 1; }
+
+/* ---- 全局星空背景 ---- */
+.sky { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.sky::before { content: ""; position: absolute; left: 20%; top: 8%; width: 60vw; height: 40vh; background: radial-gradient(ellipse, rgba(214, 200, 255, .55), transparent 65%); filter: blur(10px); animation: nebula 18s ease-in-out infinite alternate; }
+.sky::after { content: ""; position: absolute; right: -10vw; bottom: -10vh; width: 50vw; height: 50vh; background: radial-gradient(ellipse, rgba(255, 210, 230, .5), transparent 65%); filter: blur(12px); animation: nebula 22s ease-in-out infinite alternate-reverse; }
+.star { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: #fff; box-shadow: 0 0 6px 1px rgba(255, 255, 255, .9); animation: twinkle 3s ease-in-out infinite; }
+.star.big { width: 10px; height: 10px; background: none; box-shadow: none; }
+.star.big::before, .star.big::after { content: ""; position: absolute; left: 50%; top: 50%; background: #fff; border-radius: 2px; transform: translate(-50%, -50%); box-shadow: 0 0 6px rgba(255, 255, 255, .9); }
+.star.big::before { width: 2px; height: 10px; }
+.star.big::after { width: 10px; height: 2px; }
+.orb { position: absolute; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff 0%, var(--c) 55%, var(--c) 100%); opacity: .8; box-shadow: 0 0 14px rgba(255, 255, 255, .6); animation: drift 9s ease-in-out infinite; }
+.sky-planet { position: absolute; right: 3vw; bottom: 6vh; width: 170px; opacity: .55; animation: floaty 10s ease-in-out infinite; }
+.shoot { position: absolute; width: 160px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, rgba(255, 255, 255, 0), #fff); opacity: 0; transform: rotate(-18deg); }
+.shoot::after { content: ""; position: absolute; right: -4px; top: -4px; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 10px 3px rgba(255, 255, 255, .9); }
+.sky .shoot.s1 { left: 30%; top: 12%; animation: shoot 9s ease-in 2s infinite; }
+.sky .shoot.s2 { left: 62%; top: 40%; animation: shoot 13s ease-in 6s infinite; }
+
+@keyframes twinkle { 0%, 100% { opacity: .35; transform: scale(.7); } 50% { opacity: 1; transform: scale(1.15); } }
+@keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(8px, -12px); } }
+@keyframes floaty { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-12px) rotate(3deg); } }
+@keyframes nebula { from { transform: translate(0, 0) scale(1); } to { transform: translate(4vw, 3vh) scale(1.15); } }
+@keyframes shoot { 0% { opacity: 0; translate: 0 0; } 3% { opacity: 1; } 12% { opacity: 0; translate: 260px 90px; } 100% { opacity: 0; translate: 260px 90px; } }
+@keyframes rocketUp { 0%, 100% { transform: translate(0, 0) rotate(28deg); } 50% { transform: translate(6px, -14px) rotate(28deg); } }
+@keyframes flame { 0%, 100% { transform: scaleY(1); opacity: .95; } 50% { transform: scaleY(1.35); opacity: .7; } }
+@keyframes fly { 0% { transform: translate(-40px, 10px) rotate(-12deg); } 50% { transform: translate(30px, -8px) rotate(-16deg); } 100% { transform: translate(-40px, 10px) rotate(-12deg); } }
+@keyframes spinSlow { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+@keyframes orbitSat { 0%, 100% { transform: translate(0, 0) rotate(0); } 50% { transform: translate(-16px, 8px) rotate(-6deg); } }
+@keyframes glowPulse { 0%, 100% { filter: drop-shadow(0 0 6px rgba(255, 230, 160, .5)); } 50% { filter: drop-shadow(0 0 18px rgba(255, 230, 160, .95)); } }
+
+/* ---- 侧栏 / 顶栏：半透明玻璃 ---- */
+.sidebar { background: linear-gradient(180deg, rgba(255, 255, 255, .62), rgba(236, 232, 255, .5)); backdrop-filter: blur(14px); border-right: 1px solid rgba(255, 255, 255, .7); }
+.brand-logo { background: radial-gradient(circle at 35% 30%, #fff 0%, #a9dbf5 45%, #6c7ff0 100%); box-shadow: 0 6px 18px -4px rgba(108, 127, 240, .6); position: relative; }
+.brand-logo::after { content: ""; position: absolute; inset: 12px -7px; border: 2px solid #efc46a; border-radius: 50%; transform: rotate(-20deg); animation: none; }
+.brand-logo span { background: transparent; color: #1f3350; font-size: 16px; position: relative; z-index: 1; }
+.nav a:hover { background: rgba(255, 255, 255, .6); }
+.nav a.active { background: linear-gradient(120deg, #3d8fb5, #6c7ff0); color: #fff; box-shadow: 0 8px 20px -8px rgba(61, 143, 181, .8); }
+.side-foot { border-top-color: rgba(160, 190, 230, .6); }
+.topbar { background: rgba(225, 238, 252, .6); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255, 255, 255, .7); }
+.topbar h1 { color: #1f3350; }
+
+/* ---- 卡片：毛玻璃 ---- */
+.card, .study-card, .task { background: rgba(255, 255, 255, .72); backdrop-filter: blur(10px); border-color: rgba(255, 255, 255, .85); }
+.card { transition: transform .2s, box-shadow .2s; }
+.card:hover { box-shadow: 0 2px 4px rgba(40, 70, 120, .05), 0 18px 36px -16px rgba(60, 100, 170, .4); }
+.pill { background: rgba(255, 255, 255, .8); border-color: rgba(255, 255, 255, .95); }
+.btn { border-color: rgba(255, 255, 255, .95); background: rgba(255, 255, 255, .85); }
+.btn.lime { background: linear-gradient(120deg, #3d8fb5, #5aa9d6); color: #fff; border-color: transparent; box-shadow: 0 8px 20px -8px rgba(61, 143, 181, .9); }
+.btn.lime:hover { filter: brightness(1.06); }
+.flash { background: rgba(255, 255, 255, .9); }
+
+/* ---- 首页插画横幅 ---- */
+.hero.space-hero { padding-top: 210px; background: linear-gradient(175deg, #a9d3f5 0%, #c3dbf8 40%, #ddd6f7 75%, #f1e2f2 100%); border: 1px solid rgba(255, 255, 255, .8); }
+.hero.space-hero::after { display: none; }
+.hero.space-hero h2 { font-size: 34px; color: #1f3350; position: relative; z-index: 1; }
+.hero.space-hero p { position: relative; z-index: 1; font-size: 15px; color: #3d5577; max-width: 760px; }
+.scene { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.scene > div, .scene svg { position: absolute; }
+.scene svg { width: 100%; height: auto; display: block; }
+.sc-moon { left: 4%; top: 30px; width: 74px; animation: glowPulse 5s ease-in-out infinite, floaty 9s ease-in-out infinite; }
+.sc-mini { left: 13%; top: 62px; width: 66px; animation: fly 7s ease-in-out infinite; }
+.sc-mini .flame, .sc-rocket .flame { transform-origin: 50% 0; animation: flame .35s ease-in-out infinite; }
+.sc-mini .flame { transform-origin: 100% 50%; }
+.sc-galaxy { left: 24%; top: 40px; width: 200px; transform: rotate(-12deg); animation: shimmer 6s ease-in-out infinite; }
+@keyframes shimmer { 0%, 100% { opacity: .6; } 50% { opacity: 1; } }
+.sc-galaxy svg { animation: none; }
+.scene .shoot.s1 { left: 44%; top: 30px; width: 180px; animation: shoot 6s ease-in 1s infinite; }
+.sc-saturn { right: 4%; top: 18px; width: 150px; animation: floaty 8s ease-in-out infinite; }
+.sc-sat { right: 13%; top: 140px; width: 80px; animation: orbitSat 6s ease-in-out infinite; }
+.sc-rocket { left: 58%; top: 34px; width: 56px; animation: rocketUp 3.2s ease-in-out infinite; }
+.sc-orbit { left: 0; top: 150px; width: 100% !important; height: 70px !important; }
+.scene .star { box-shadow: 0 0 6px 2px rgba(255, 255, 255, .95); }
+
+/* 小屏幕：插画缩小 */
+@media (max-width: 900px) {
+  .hero.space-hero { padding-top: 150px; }
+  .sc-galaxy, .sc-sat { display: none; }
+  .sc-saturn { width: 100px; }
+  .sc-rocket { width: 40px; }
+  .sc-orbit { top: 100px; }
+}
+
+/* 系统设置了“减少动态效果”时关闭动画 */
+@media (prefers-reduced-motion: reduce) {
+  .sky *, .sky::before, .sky::after, .scene, .scene * { animation: none !important; }
+}
+
 </style>
 </head>
 <body>
@@ -2153,6 +2260,94 @@ details.up-day .up-preview { overflow: hidden; text-overflow: ellipsis; white-sp
 
 </script>
   <script>
+/* ==== js/ui/space.js ==== */
+/* 科技太空风装饰层：全局星空背景 + 首页插画横幅。纯装饰，不影响任何数据。 */
+(function () {
+  'use strict';
+  window.SL = window.SL || {};
+
+  // 固定种子的伪随机数，保证每次打开星星位置一致
+  function rng(seed) { let s = seed; return () => { s = (s * 9301 + 49297) % 233280; return s / 233280; }; }
+
+  const MOON = `<svg viewBox="0 0 80 80"><defs><linearGradient id="sl-moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#f3cf7a"/></linearGradient></defs>
+    <path d="M52 8a32 32 0 1 0 22 50A28 28 0 0 1 52 8z" fill="url(#sl-moon)"/>
+    <circle cx="30" cy="50" r="4" fill="#efc46a" opacity=".55"/><circle cx="40" cy="64" r="2.6" fill="#efc46a" opacity=".5"/><circle cx="22" cy="36" r="2.2" fill="#efc46a" opacity=".45"/></svg>`;
+
+  const ROCKET = `<svg viewBox="0 0 80 160"><defs>
+      <linearGradient id="sl-body" x1="0" x2="1"><stop offset="0" stop-color="#e9eef6"/><stop offset=".45" stop-color="#ffffff"/><stop offset="1" stop-color="#aab6c8"/></linearGradient>
+      <linearGradient id="sl-flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></linearGradient>
+      <linearGradient id="sl-trail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+    <path d="M30 104 L50 104 L62 160 L18 160 Z" fill="url(#sl-trail)"/>
+    <path class="flame" d="M32 100 Q40 136 48 100 Z" fill="url(#sl-flame)"/>
+    <path d="M28 78 L14 98 L28 94 Z" fill="#9fb0c6"/><path d="M52 78 L66 98 L52 94 Z" fill="#9fb0c6"/>
+    <path d="M40 4 C56 22 56 70 52 98 L28 98 C24 70 24 22 40 4 Z" fill="url(#sl-body)" stroke="#c7d1df" stroke-width="1"/>
+    <circle cx="40" cy="44" r="7" fill="#5ab4dc" stroke="#e8f4fb" stroke-width="2.5"/></svg>`;
+
+  const SATURN = `<svg viewBox="0 0 160 110"><defs><radialGradient id="sl-sat" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#e9f7ff"/><stop offset="1" stop-color="#9fd4f0"/></radialGradient></defs>
+    <path d="M18 70 C4 84 40 86 80 70" fill="none" stroke="#efc46a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="80" cy="55" r="38" fill="url(#sl-sat)"/>
+    <path d="M80 70 C120 54 156 30 142 20 C132 13 110 20 98 26" fill="none" stroke="#efc46a" stroke-width="6" stroke-linecap="round"/></svg>`;
+
+  const SATELLITE = `<svg viewBox="0 0 90 40"><g transform="rotate(-14 45 20)">
+    <rect x="2" y="14" width="30" height="12" rx="2" fill="#7fb6de"/><rect x="58" y="14" width="30" height="12" rx="2" fill="#7fb6de"/>
+    <line x1="12" y1="14" x2="12" y2="26" stroke="#a9d3ef"/><line x1="22" y1="14" x2="22" y2="26" stroke="#a9d3ef"/><line x1="68" y1="14" x2="68" y2="26" stroke="#a9d3ef"/><line x1="78" y1="14" x2="78" y2="26" stroke="#a9d3ef"/>
+    <rect x="34" y="10" width="22" height="20" rx="4" fill="#fff" stroke="#c7d1df"/><circle cx="45" cy="8" r="3" fill="#f3b85a"/></g></svg>`;
+
+  const MINI_ROCKET = `<svg viewBox="0 0 70 30"><path d="M2 16 L18 14 L18 18 Z" fill="#ffd27a" class="flame"/>
+    <path d="M16 10 C30 4 52 6 66 15 C52 24 30 26 16 20 Z" fill="#fff" stroke="#c7d1df"/><circle cx="46" cy="15" r="4" fill="#5ab4dc"/>
+    <path d="M22 10 L14 3 L30 8 Z M22 20 L14 27 L30 22 Z" fill="#9fb0c6"/></svg>`;
+
+  const GALAXY = `<svg viewBox="0 0 200 70"><defs><radialGradient id="sl-gal"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#e4dcff" stop-opacity=".9"/><stop offset="1" stop-color="#c9bfff" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="100" cy="35" rx="96" ry="26" fill="url(#sl-gal)"/>
+    <ellipse cx="100" cy="35" rx="92" ry="22" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1.2"/></svg>`;
+
+  function stars(n, seed, cls) {
+    const r = rng(seed); let s = '';
+    for (let i = 0; i < n; i++) {
+      const big = r() < 0.18;
+      s += `<i class="${cls}${big ? ' big' : ''}" style="left:${(r() * 100).toFixed(2)}%;top:${(r() * 100).toFixed(2)}%;animation-delay:${(r() * 4).toFixed(2)}s;animation-duration:${(2.5 + r() * 3).toFixed(2)}s"></i>`;
+    }
+    return s;
+  }
+
+  function orbs(seed) {
+    const r = rng(seed), colors = ['#d9c8ff', '#bfe6f7', '#ffd9e6', '#f6dcc3'];
+    let s = '';
+    for (let i = 0; i < 6; i++) {
+      const sz = 10 + Math.round(r() * 18);
+      s += `<b class="orb" style="left:${(r() * 96).toFixed(1)}%;top:${(r() * 92).toFixed(1)}%;width:${sz}px;height:${sz}px;--c:${colors[i % 4]};animation-delay:${(-r() * 8).toFixed(1)}s"></b>`;
+    }
+    return s;
+  }
+
+  SL.space = {
+    // 全局背景：固定在页面最底层
+    sky() {
+      return `<div class="sky" aria-hidden="true">
+        ${stars(70, 7, 'star')}${orbs(3)}
+        <div class="shoot s1"></div><div class="shoot s2"></div>
+        <div class="sky-planet">${SATURN}</div>
+      </div>`;
+    },
+    // 首页横幅插画
+    scene() {
+      return `<div class="scene" aria-hidden="true">
+        ${stars(34, 11, 'star')}${orbs(21)}
+        <div class="sc-moon">${MOON}</div>
+        <div class="sc-mini">${MINI_ROCKET}</div>
+        <div class="sc-galaxy">${GALAXY}</div>
+        <div class="shoot s1"></div>
+        <div class="sc-saturn">${SATURN}</div>
+        <div class="sc-sat">${SATELLITE}</div>
+        <div class="sc-rocket">${ROCKET}</div>
+        <svg class="sc-orbit" viewBox="0 0 1000 100" preserveAspectRatio="none"><path d="M0 70 Q500 10 1000 60" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/></svg>
+      </div>`;
+    },
+  };
+})();
+
+</script>
+  <script>
 /* ==== js/ui/session.js ==== */
 /* SpeakLab — 主动回忆测试会话（D0 学习测试 / 到期复习 / 薄弱强化 / 累计复盘 共用）
  * 流程：中文提示 → 用户输入英文 → 展示标准答案、例句、翻译 → 用户自评 → 写入一条成绩记录。 */
@@ -2531,7 +2726,8 @@ details.up-day .up-preview { overflow: hidden; text-overflow: ellipsis; white-sp
       else todo = `今日批次已入库。复习 ${qn} 个，薄弱强化 ${q.weak.length} 个。`;
 
       el.innerHTML = `
-        <div class="hero">
+        <div class="hero space-hero">
+          ${SL.space ? SL.space.scene() : ''}
           <h2>${greet} 👋</h2>
           <p>${esc(todo)}</p>
           <div class="hero-stats">
@@ -4164,6 +4360,7 @@ details.up-day .up-preview { overflow: hidden; text-overflow: ellipsis; white-sp
   function shell() {
     document.body.innerHTML = `
       ${U.isTestClock() ? `<div class="testbanner">测试模式：日期被固定为 ${U.today()}，使用独立的测试数据库（speaklab_test），不会影响你的真实数据。</div>` : ''}
+      ${SL.space ? SL.space.sky() : ''}
       <div class="app">
         <aside class="sidebar">
           <div class="brand"><div class="brand-logo"><span>S</span></div><div><div class="brand-name">SpeakLab</div><div class="brand-ver">V${C.VERSION} · 职业英语工作台</div></div></div>
