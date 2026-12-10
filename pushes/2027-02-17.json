@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-17",
+ "generatedAt": "2026-12-10T08:17:57.114Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Report key performance indicators",
+   "meaning": "报告关键绩效指标",
+   "example": "We report key performance indicators on one page.",
+   "exampleZh": "我们用一页纸报告关键绩效指标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Update the rolling forecast",
+   "meaning": "更新滚动预测",
+   "example": "We update the rolling forecast at the end of each month.",
+   "exampleZh": "我们每月底更新滚动预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Find efficiencies",
+   "meaning": "寻找效率提升",
+   "example": "Automation helps us find efficiencies in finance.",
+   "exampleZh": "自动化帮助我们在财务中提效。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Protect the cash position",
+   "meaning": "保护现金状况",
+   "example": "Delaying the office move protects the cash position.",
+   "exampleZh": "推迟搬办公室能保护现金状况。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Earn a premium",
+   "meaning": "获得溢价",
+   "example": "Our brand lets us earn a premium over competitors.",
+   "exampleZh": "我们的品牌让我们比竞品有溢价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Optimize ad spend",
+   "meaning": "优化广告支出",
+   "example": "We optimize ad spend toward high-return channels.",
+   "exampleZh": "我们把广告支出优化到高回报渠道。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Gamify the experience",
+   "meaning": "把体验游戏化",
+   "example": "We gamified the experience with weekly streaks.",
+   "exampleZh": "我们用每周连续打卡把体验游戏化。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Model the break-even volume",
+   "meaning": "测算盈亏平衡销量",
+   "example": "Let's model the break-even volume at the new price.",
+   "exampleZh": "测算一下新价格下的盈亏平衡销量。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Release a firmware update",
+   "meaning": "发布固件更新",
+   "example": "We released a firmware update to improve audio.",
+   "exampleZh": "我们发布了固件更新改善音质。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Partner with an eyewear brand",
+   "meaning": "与眼镜品牌合作",
+   "example": "Partnering with an eyewear brand improves the design.",
+   "exampleZh": "与眼镜品牌合作提升了设计。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Ask for input",
+   "meaning": "征求意见",
+   "example": "I'd like to ask for input before we finalize.",
+   "exampleZh": "定稿前我想征求一下意见。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Respect the deadline",
+   "meaning": "遵守截止日期",
+   "example": "Please respect the deadline; the board pack is fixed.",
+   "exampleZh": "请遵守截止日期，董事会材料不能改期。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Get the gist",
+   "meaning": "抓住要点",
+   "example": "I didn't read it all, but I got the gist.",
+   "exampleZh": "我没全读，但抓到了要点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Set conditions",
+   "meaning": "设定条件",
+   "example": "We set conditions: two-year term and volume commitment.",
+   "exampleZh": "我们设了条件：两年期限和量的承诺。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Negotiate a start date",
+   "meaning": "商定入职日期",
+   "example": "You can negotiate a start date that works for both sides.",
+   "exampleZh": "可以商定双方都合适的入职日期。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "When would you be able to start?",
+   "meaning": "你什么时候可以入职？",
+   "example": "If we made an offer, when would you be able to start?",
+   "exampleZh": "如果发 offer，你什么时候能入职？",
+   "usage": "面试常问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "I'd need to give ... notice.",
+   "meaning": "我需要提前……通知（离职）",
+   "example": "I'd need to give two months' notice.",
+   "exampleZh": "我需要提前两个月提离职。",
+   "usage": "回答入职时间"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "Let me put it another way.",
+   "meaning": "我换个说法。",
+   "example": "Let me put it another way: we lose money above 20% discount.",
+   "exampleZh": "换个说法：折扣超过 20% 我们就亏钱。",
+   "usage": "重新解释"
+  }
+ ]
+}

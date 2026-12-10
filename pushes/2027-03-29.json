@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-29",
+ "generatedAt": "2026-12-10T08:21:20.893Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Run the Q1 close",
+   "meaning": "执行一季度关账",
+   "example": "We run the Q1 close from April 1.",
+   "exampleZh": "4 月 1 日起执行一季度关账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Hold the forecast",
+   "meaning": "维持预测不变",
+   "example": "We'll hold the forecast until April data.",
+   "exampleZh": "在四月数据出来前维持预测不变。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Report the quarter-end cash",
+   "meaning": "报告季末现金",
+   "example": "We report the quarter-end cash on day two.",
+   "exampleZh": "第二天我们报告季末现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Discuss the drivers with sales",
+   "meaning": "与销售讨论驱动因素",
+   "example": "Discuss the drivers with sales before writing commentary.",
+   "exampleZh": "写说明前先和销售讨论驱动因素。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Hit the savings target",
+   "meaning": "达成节约目标",
+   "example": "We hit the savings target for Q1.",
+   "exampleZh": "我们达成了一季度的节约目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Grow sales after launch",
+   "meaning": "发布后增长销量",
+   "example": "Sales grew steadily after launch.",
+   "exampleZh": "发布后销量稳步增长。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Expand partnerships",
+   "meaning": "扩大合作",
+   "example": "We expanded partnerships with app developers.",
+   "exampleZh": "我们扩大了与应用开发者的合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Introduce a quarterly plan",
+   "meaning": "推出季度套餐",
+   "example": "We introduced a quarterly plan as a middle option.",
+   "exampleZh": "我们推出季度套餐作为中间选项。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Secure component supply",
+   "meaning": "确保元器件供应",
+   "example": "We secured component supply for the summer build.",
+   "exampleZh": "我们确保了夏季备货的元器件供应。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Prepare the summer lineup",
+   "meaning": "准备夏季产品阵容",
+   "example": "We're preparing the summer lineup.",
+   "exampleZh": "我们在准备夏季产品阵容。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Re-schedule the meeting",
+   "meaning": "改期会议",
+   "example": "Can we re-schedule the meeting to Thursday?",
+   "exampleZh": "会议能改到周四吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Share the workload fairly",
+   "meaning": "公平分配工作",
+   "example": "Let's share the workload fairly during the close.",
+   "exampleZh": "关账期间公平分配工作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Welcome back",
+   "meaning": "欢迎回来",
+   "example": "Welcome back! How was your holiday?",
+   "exampleZh": "欢迎回来！假期怎么样？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Draft the terms",
+   "meaning": "起草条款",
+   "example": "We'll draft the terms and send them tomorrow.",
+   "exampleZh": "我们起草条款明天发出。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Check the source data",
+   "meaning": "检查源数据",
+   "example": "Always check the source data first.",
+   "exampleZh": "总是先检查源数据。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Can we reschedule?",
+   "meaning": "我们能改期吗？",
+   "example": "Something came up. Can we reschedule?",
+   "exampleZh": "临时有事，能改期吗？",
+   "usage": "请求改期"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Sure, how about ...?",
+   "meaning": "当然，……怎么样？",
+   "example": "Sure, how about Thursday at ten?",
+   "exampleZh": "当然，周四十点怎么样？",
+   "usage": "提出新时间"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Thanks for understanding.",
+   "meaning": "谢谢理解。",
+   "example": "Thanks for understanding.",
+   "exampleZh": "谢谢理解。",
+   "usage": "表达感谢"
+  }
+ ]
+}

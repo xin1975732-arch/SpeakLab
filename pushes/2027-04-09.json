@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-09",
+ "generatedAt": "2026-12-10T08:25:56.131Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Disclose the risk factors",
+   "meaning": "披露风险因素",
+   "example": "We disclose the risk factors in the annual report.",
+   "exampleZh": "我们在年报中披露风险因素。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Forecast with confidence intervals",
+   "meaning": "用置信区间预测",
+   "example": "We forecast with confidence intervals, not single numbers.",
+   "exampleZh": "我们用置信区间而不是单一数字预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Share the variance summary",
+   "meaning": "分享差异汇总",
+   "example": "I'll share the variance summary with the team.",
+   "exampleZh": "我把差异汇总发给团队。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Improve the cash forecast accuracy",
+   "meaning": "提高现金预测准确率",
+   "example": "We improved the cash forecast accuracy to 95%.",
+   "exampleZh": "我们把现金预测准确率提高到 95%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Phase out a product",
+   "meaning": "逐步淘汰产品",
+   "example": "We'll phase out the old earbuds by June.",
+   "exampleZh": "六月前逐步淘汰老款耳机。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Drive organic growth",
+   "meaning": "推动自然增长",
+   "example": "Great products drive organic growth.",
+   "exampleZh": "好产品推动自然增长。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Raise subscription prices",
+   "meaning": "提高订阅价格",
+   "example": "We raised subscription prices by 1 euro.",
+   "exampleZh": "我们把订阅价格提高了 1 欧元。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Plan the next chip",
+   "meaning": "规划下一代芯片",
+   "example": "We're planning the next chip with our partner.",
+   "exampleZh": "我们和合作伙伴在规划下一代芯片。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Gain market momentum",
+   "meaning": "获得市场势头",
+   "example": "The product is gaining market momentum.",
+   "exampleZh": "产品正获得市场势头。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Showcase use cases",
+   "meaning": "展示使用场景",
+   "example": "The ad showcases use cases like cooking.",
+   "exampleZh": "广告展示了做饭等使用场景。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Run through the slides",
+   "meaning": "过一遍幻灯片",
+   "example": "Let me run through the slides quickly.",
+   "exampleZh": "我快速过一遍幻灯片。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Work on a tight deadline",
+   "meaning": "在紧迫期限内工作",
+   "example": "We're working on a tight deadline for the board pack.",
+   "exampleZh": "我们在紧迫期限内准备董事会材料。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Switch off for the weekend",
+   "meaning": "周末彻底放空",
+   "example": "Try to switch off for the weekend; no emails!",
+   "exampleZh": "周末试着彻底放空，别看邮件！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Seek a compromise",
+   "meaning": "寻求妥协",
+   "example": "Both sides are seeking a compromise.",
+   "exampleZh": "双方都在寻求妥协。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Explain your notice period",
+   "meaning": "说明离职通知期",
+   "example": "Explain your notice period clearly to recruiters.",
+   "exampleZh": "向招聘者清楚说明你的通知期。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "What's your notice period?",
+   "meaning": "你的离职通知期多长？",
+   "example": "What's your notice period at your current company?",
+   "exampleZh": "你在现公司的通知期多长？",
+   "usage": "招聘常问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "It's ... months, but it may be negotiable.",
+   "meaning": "……个月，但可以商量。",
+   "example": "It's two months, but it may be negotiable.",
+   "exampleZh": "两个月，但可以商量。",
+   "usage": "回答通知期"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "That covers everything.",
+   "meaning": "都讲到了。",
+   "example": "I think that covers everything. Thanks!",
+   "exampleZh": "我想都讲到了，谢谢！",
+   "usage": "结束"
+  }
+ ]
+}

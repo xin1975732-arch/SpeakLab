@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-20",
+ "generatedAt": "2026-12-10T08:14:44.038Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Report under IFRS",
+   "meaning": "按 IFRS 报告",
+   "example": "The group reports under IFRS, but the US entity also files US GAAP.",
+   "exampleZh": "集团按 IFRS 报告，但美国子公司还要报 US GAAP。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Reforecast the year",
+   "meaning": "重新预测全年",
+   "example": "After January sales, we'll reforecast the year.",
+   "exampleZh": "一月销售后我们会重新预测全年。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Spot the outliers",
+   "meaning": "找出异常值",
+   "example": "The dashboard helps us spot the outliers quickly.",
+   "exampleZh": "仪表盘帮我们迅速找出异常值。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Review profitability by customer",
+   "meaning": "按客户分析盈利",
+   "example": "When we review profitability by customer, two big accounts lose money.",
+   "exampleZh": "按客户分析盈利时，发现两个大客户是亏的。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Collect deposits upfront",
+   "meaning": "预先收订金",
+   "example": "For custom orders, we collect deposits upfront.",
+   "exampleZh": "定制订单我们会预收订金。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Offer a try-on experience",
+   "meaning": "提供试戴体验",
+   "example": "Stores offer a try-on experience to boost conversion.",
+   "exampleZh": "门店提供试戴体验来提升转化。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Design for manufacturability",
+   "meaning": "面向可制造性设计",
+   "example": "Designing for manufacturability cut assembly time by 20%.",
+   "exampleZh": "面向可制造性的设计让组装时间缩短 20%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Run targeted ads",
+   "meaning": "投放定向广告",
+   "example": "We run targeted ads to people who visited the product page.",
+   "exampleZh": "我们向访问过产品页的人投放定向广告。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Model the unit economics",
+   "meaning": "测算单位经济模型",
+   "example": "Let's model the unit economics before setting the price.",
+   "exampleZh": "定价前先测算单位经济模型。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Increase the share of wallet",
+   "meaning": "提高钱包份额",
+   "example": "Bundles increase the share of wallet among loyal users.",
+   "exampleZh": "套餐能提高忠实用户的钱包份额。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep the minutes",
+   "meaning": "做会议记录",
+   "example": "Who'll keep the minutes today?",
+   "exampleZh": "今天谁做会议记录？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Reach a deadlock",
+   "meaning": "陷入僵局",
+   "example": "Talks reached a deadlock over exclusivity.",
+   "exampleZh": "谈判在排他条款上陷入僵局。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Take a rain check",
+   "meaning": "改天吧",
+   "example": "Can I take a rain check on lunch? I'm buried in work.",
+   "exampleZh": "午饭改天吧？我工作堆成山了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Go back to the drawing board",
+   "meaning": "从头再来",
+   "example": "The test failed, so we're going back to the drawing board.",
+   "exampleZh": "测试失败了，我们得从头再来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Work across time zones",
+   "meaning": "跨时区工作",
+   "example": "Working across time zones means some late calls.",
+   "exampleZh": "跨时区工作意味着有些晚上的会。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Would it be possible to ...?",
+   "meaning": "有没有可能……？",
+   "example": "Would it be possible to move the call to Thursday?",
+   "exampleZh": "有没有可能把电话会挪到周四？",
+   "usage": "礼貌请求"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Let me check and get back to you.",
+   "meaning": "我查一下再回复你。",
+   "example": "Let me check my calendar and get back to you.",
+   "exampleZh": "我查下日历再回复你。",
+   "usage": "不当场答应"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "What strikes me is ...",
+   "meaning": "让我印象深的是……",
+   "example": "What strikes me is how fast returns are rising.",
+   "exampleZh": "让我在意的是退货增长得这么快。",
+   "usage": "指出重点"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Long story short, ...",
+   "meaning": "长话短说，……",
+   "example": "Long story short, we need another week.",
+   "exampleZh": "长话短说，我们还需要一周。",
+   "usage": "口语总结"
+  }
+ ]
+}

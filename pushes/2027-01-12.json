@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-12",
+ "generatedAt": "2026-12-10T08:14:43.715Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Present the results to management",
+   "meaning": "向管理层汇报业绩",
+   "example": "I'll present the results to management on Thursday.",
+   "exampleZh": "周四我向管理层汇报业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Submit the budget template",
+   "meaning": "提交预算模板",
+   "example": "Each cost center must submit the budget template by the 20th.",
+   "exampleZh": "各成本中心必须在 20 号前提交预算模板。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Squeeze the margin",
+   "meaning": "压缩利润空间",
+   "example": "Higher memory prices are squeezing the margin on our entry model.",
+   "exampleZh": "内存涨价在挤压入门机型的利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Release trapped cash",
+   "meaning": "释放被困住的现金",
+   "example": "Selling the old stock would release trapped cash of two million.",
+   "exampleZh": "卖掉旧库存能释放 200 万被困住的现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Consolidate vendors",
+   "meaning": "合并供应商",
+   "example": "If we consolidate vendors, we'll get better volume discounts.",
+   "exampleZh": "合并供应商后我们能拿到更好的批量折扣。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Drive repeat purchases",
+   "meaning": "带动复购",
+   "example": "Loyalty points help drive repeat purchases of accessories.",
+   "exampleZh": "积分有助于带动配件复购。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Hit the target margin",
+   "meaning": "达到目标毛利率",
+   "example": "We can only hit the target margin if the BOM drops below 120 dollars.",
+   "exampleZh": "BOM 降到 120 美元以下我们才能达到目标毛利。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Report net new ARR",
+   "meaning": "报告净新增 ARR",
+   "example": "Sales reports net new ARR every Monday.",
+   "exampleZh": "销售每周一报告净新增 ARR。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Run all-day on a single charge",
+   "meaning": "一次充电用一整天",
+   "example": "Users expect the glasses to run all day on a single charge.",
+   "exampleZh": "用户期望眼镜一次充电能用一整天。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Clear customs",
+   "meaning": "清关",
+   "example": "The shipment is stuck because it hasn't cleared customs yet.",
+   "exampleZh": "这批货卡住了，因为还没清关。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Stick to the agenda",
+   "meaning": "按议程进行",
+   "example": "To finish on time, let's stick to the agenda.",
+   "exampleZh": "为了按时结束，我们按议程走。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Name your price",
+   "meaning": "开个价",
+   "example": "We're interested; just name your price and we'll see.",
+   "exampleZh": "我们有兴趣，你开个价看看。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Bear with me",
+   "meaning": "请稍等/请耐心一点",
+   "example": "Bear with me while I share my screen.",
+   "exampleZh": "稍等一下，我在共享屏幕。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Pinpoint the issue",
+   "meaning": "准确定位问题",
+   "example": "The logs helped us pinpoint the issue in the billing system.",
+   "exampleZh": "日志帮我们准确定位了计费系统的问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Sync up with someone",
+   "meaning": "和某人同步一下",
+   "example": "Let's sync up with marketing before we change the forecast.",
+   "exampleZh": "改预测之前我们先和市场部同步一下。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Is it worth ...?",
+   "meaning": "值得……吗？",
+   "example": "Is it worth renegotiating the contract for a 2% saving?",
+   "exampleZh": "为了省 2% 值得重新谈合同吗？",
+   "usage": "讨论投入产出时用"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "Good point, I hadn't thought of that.",
+   "meaning": "说得好，我没想到这一点。",
+   "example": "Good point, I hadn't thought of the FX impact.",
+   "exampleZh": "好观点，我没考虑到汇率影响。",
+   "usage": "大方承认对方补充有价值"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Daily Communication",
+   "pattern": "Just to double-check, ...",
+   "meaning": "再确认一下，……",
+   "example": "Just to double-check, the meeting is at 3 Budapest time?",
+   "exampleZh": "再确认一下，会议是布达佩斯时间三点？",
+   "usage": "确认细节，避免时区等误会"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Where we landed is ...",
+   "meaning": "我们最后的结论是……",
+   "example": "Where we landed is a 3% price increase in March.",
+   "exampleZh": "我们最后定的是三月提价 3%。",
+   "usage": "会后复述决定，口语常用"
+  }
+ ]
+}

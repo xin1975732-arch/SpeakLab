@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-15",
+ "generatedAt": "2026-12-10T08:18:02.028Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the year-end pack",
+   "meaning": "准备年终报告包",
+   "example": "We prepare the year-end pack for the group.",
+   "exampleZh": "我们为集团准备年终报告包。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Approve the capital budget",
+   "meaning": "批准资本预算",
+   "example": "The board approved the capital budget for the new line.",
+   "exampleZh": "董事会批准了新产线的资本预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Investigate the gap",
+   "meaning": "调查差距",
+   "example": "Let's investigate the gap between orders and revenue.",
+   "exampleZh": "调查一下订单和收入之间的差距。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Manage cash tightly",
+   "meaning": "严控现金",
+   "example": "Until the launch, we manage cash tightly.",
+   "exampleZh": "发布前我们严控现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce rework",
+   "meaning": "减少返工",
+   "example": "Clear specifications reduce rework in production.",
+   "exampleZh": "清晰的规格能减少生产返工。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Respond to feedback from beta testers",
+   "meaning": "回应内测用户反馈",
+   "example": "We changed the hinge after feedback from beta testers.",
+   "exampleZh": "根据内测反馈我们改了铰链。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Monetize the free tier",
+   "meaning": "让免费层变现",
+   "example": "Ads help us monetize the free tier.",
+   "exampleZh": "广告帮我们让免费层变现。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Improve the payback on hardware",
+   "meaning": "缩短硬件回本期",
+   "example": "Subscriptions improve the payback on hardware.",
+   "exampleZh": "订阅缩短了硬件的回本期。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Adopt a new process node",
+   "meaning": "采用新制程",
+   "example": "Adopting a new process node will cut power use.",
+   "exampleZh": "采用新制程会降低功耗。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Target lookalike audiences",
+   "meaning": "定向相似人群",
+   "example": "We target lookalike audiences of our best customers.",
+   "exampleZh": "我们定向投放与最佳客户相似的人群。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Hold a kickoff meeting",
+   "meaning": "召开启动会",
+   "example": "We'll hold a kickoff meeting for the project on Monday.",
+   "exampleZh": "周一我们开项目启动会。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Value different perspectives",
+   "meaning": "重视不同视角",
+   "example": "Value different perspectives from engineering and sales.",
+   "exampleZh": "重视工程和销售的不同视角。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Back to the grind",
+   "meaning": "回归日常工作",
+   "example": "Back to the grind after the weekend!",
+   "exampleZh": "周末结束，回归日常！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Make a firm offer",
+   "meaning": "给出正式报价",
+   "example": "We'll make a firm offer by Wednesday.",
+   "exampleZh": "我们周三前给出正式报价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Research the interviewers",
+   "meaning": "了解面试官",
+   "example": "Research the interviewers on LinkedIn.",
+   "exampleZh": "在领英上了解面试官。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Where do you stand on ...?",
+   "meaning": "你对……持什么立场？",
+   "example": "Where do you stand on the new pricing?",
+   "exampleZh": "你对新定价什么立场？",
+   "usage": "征求明确立场"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Honestly, I think ...",
+   "meaning": "说实话，我觉得……",
+   "example": "Honestly, I think it's a bit aggressive.",
+   "exampleZh": "说实话，我觉得有点激进。",
+   "usage": "坦率表达"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's switch gears.",
+   "meaning": "我们换个话题。",
+   "example": "Let's switch gears and talk about hiring.",
+   "exampleZh": "我们换个话题，谈谈招聘。",
+   "usage": "自然转换"
+  }
+ ]
+}

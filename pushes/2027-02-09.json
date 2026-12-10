@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-09",
+ "generatedAt": "2026-12-10T08:17:56.727Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Adopt a new accounting standard",
+   "meaning": "采用新会计准则",
+   "example": "We'll adopt the new accounting standard from January.",
+   "exampleZh": "我们从一月起采用新会计准则。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Align headcount with the plan",
+   "meaning": "使人员编制与计划一致",
+   "example": "We need to align headcount with the plan by Q2.",
+   "exampleZh": "二季度前要使编制与计划一致。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Trim marketing spend",
+   "meaning": "削减营销开支",
+   "example": "We'll trim marketing spend in low-return channels.",
+   "exampleZh": "我们会削减低回报渠道的营销开支。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Improve gross margin by ...",
+   "meaning": "毛利率提升……",
+   "example": "We improved gross margin by three points year on year.",
+   "exampleZh": "毛利率同比提升了三个百分点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Separate controllable and non-controllable",
+   "meaning": "区分可控与不可控",
+   "example": "Separate controllable and non-controllable variances.",
+   "exampleZh": "把差异分成可控和不可控两类。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Shorten the development cycle",
+   "meaning": "缩短开发周期",
+   "example": "AI tools could shorten the development cycle.",
+   "exampleZh": "AI 工具可以缩短开发周期。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Monetize data responsibly",
+   "meaning": "负责任地利用数据变现",
+   "example": "We must monetize data responsibly and follow GDPR.",
+   "exampleZh": "我们必须负责任地变现数据并遵守 GDPR。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Pass on savings to customers",
+   "meaning": "把节省让利给客户",
+   "example": "We passed on savings to customers through a lower price.",
+   "exampleZh": "我们通过降价把节省让利给客户。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Reduce the weight",
+   "meaning": "减轻重量",
+   "example": "Reducing the weight by 10 grams improved comfort.",
+   "exampleZh": "减轻 10 克让佩戴更舒适。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Expand to new demographics",
+   "meaning": "扩展到新人群",
+   "example": "We want to expand to new demographics like older users.",
+   "exampleZh": "我们想扩展到老年用户等新人群。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Introduce yourself briefly",
+   "meaning": "简单自我介绍",
+   "example": "Let's go around and introduce ourselves briefly.",
+   "exampleZh": "大家轮流简单自我介绍。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Work hand in hand",
+   "meaning": "密切配合",
+   "example": "Finance works hand in hand with supply chain on costs.",
+   "exampleZh": "财务在成本上与供应链密切配合。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Run an errand",
+   "meaning": "办点事",
+   "example": "I'm just running an errand; I'll be back in 20 minutes.",
+   "exampleZh": "我去办点事，20 分钟回来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Talk about leadership experience",
+   "meaning": "谈领导经验",
+   "example": "Talk about leadership experience even without a manager title.",
+   "exampleZh": "即使没有经理头衔也要谈领导经验。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Address the underlying issue",
+   "meaning": "解决深层问题",
+   "example": "Discounts don't address the underlying issue: poor fit.",
+   "exampleZh": "折扣解决不了深层问题：产品不对路。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "How would you describe the team culture?",
+   "meaning": "你会怎样描述团队文化？",
+   "example": "How would you describe the team culture here?",
+   "exampleZh": "您会怎么描述这里的团队文化？",
+   "usage": "面试反问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "I'd describe myself as ...",
+   "meaning": "我会这样描述自己……",
+   "example": "I'd describe myself as curious and structured.",
+   "exampleZh": "我会说自己好奇且有条理。",
+   "usage": "自我描述"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "I'm not entirely convinced.",
+   "meaning": "我还不完全信服。",
+   "example": "I'm not entirely convinced the demand is there.",
+   "exampleZh": "我不完全相信真有这个需求。",
+   "usage": "表达保留"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Negotiation",
+   "pattern": "What exactly are you proposing?",
+   "meaning": "你具体提议什么？",
+   "example": "What exactly are you proposing on price?",
+   "exampleZh": "在价格上你具体提议什么？",
+   "usage": "让对方说清楚"
+  }
+ ]
+}

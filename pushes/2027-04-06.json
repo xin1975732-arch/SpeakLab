@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-06",
+ "generatedAt": "2026-12-10T08:25:55.889Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Present the quarterly results",
+   "meaning": "汇报季度业绩",
+   "example": "The CFO presents the quarterly results next week.",
+   "exampleZh": "CFO 下周汇报季度业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Re-run the model",
+   "meaning": "重新跑模型",
+   "example": "Let's re-run the model with the new assumptions.",
+   "exampleZh": "用新假设重新跑一下模型。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Quantify the margin impact",
+   "meaning": "量化对利润的影响",
+   "example": "Quantify the margin impact of the tariff.",
+   "exampleZh": "量化关税对利润的影响。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Provide timely insights",
+   "meaning": "提供及时的洞察",
+   "example": "Timely insights matter more than perfect reports.",
+   "exampleZh": "及时的洞察比完美的报告更重要。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Set spending limits",
+   "meaning": "设定支出限额",
+   "example": "We set spending limits for each manager.",
+   "exampleZh": "我们为每位经理设定支出限额。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Run a loyalty campaign",
+   "meaning": "开展会员活动",
+   "example": "We ran a loyalty campaign for existing users.",
+   "exampleZh": "我们为老用户开展了会员活动。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Spread the fixed cost",
+   "meaning": "分摊固定成本",
+   "example": "More volume spreads the fixed cost over more units.",
+   "exampleZh": "更大的量把固定成本分摊到更多单位上。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Grow the mid-market segment",
+   "meaning": "发展中型客户市场",
+   "example": "We want to grow the mid-market segment.",
+   "exampleZh": "我们想发展中型客户市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Pass EMC testing",
+   "meaning": "通过电磁兼容测试",
+   "example": "The device passed EMC testing last week.",
+   "exampleZh": "设备上周通过了电磁兼容测试。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Win a retail partnership",
+   "meaning": "赢得零售合作",
+   "example": "We won a retail partnership with a national chain.",
+   "exampleZh": "我们赢得了与全国连锁的零售合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Make time for questions",
+   "meaning": "留出提问时间",
+   "example": "Make time for questions at the end.",
+   "exampleZh": "最后留出提问时间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Get everyone aligned",
+   "meaning": "让大家对齐",
+   "example": "We need to get everyone aligned on the launch date.",
+   "exampleZh": "我们要让大家在发布日期上对齐。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be in the office",
+   "meaning": "在办公室",
+   "example": "I'll be in the office on Tuesday and Thursday.",
+   "exampleZh": "周二和周四我在办公室。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Accept the terms",
+   "meaning": "接受条款",
+   "example": "We accepted the terms after small changes.",
+   "exampleZh": "小改后我们接受了条款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Track the progress",
+   "meaning": "跟踪进展",
+   "example": "Track the progress weekly in the tracker.",
+   "exampleZh": "在跟踪表里每周跟踪进展。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "When are you in the office?",
+   "meaning": "你哪天在办公室？",
+   "example": "When are you in the office this week?",
+   "exampleZh": "你这周哪天在办公室？",
+   "usage": "约见面"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'm in on ... and ...",
+   "meaning": "我……和……在",
+   "example": "I'm in on Tuesday and Thursday.",
+   "exampleZh": "我周二和周四在。",
+   "usage": "回答（in = in the office）"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "That's a good way of putting it.",
+   "meaning": "这个说法很好。",
+   "example": "That's a good way of putting it.",
+   "exampleZh": "这么说很到位。",
+   "usage": "认可表达"
+  }
+ ]
+}

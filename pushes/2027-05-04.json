@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-04",
+ "generatedAt": "2026-12-10T08:25:57.529Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the Q2 accrual review",
+   "meaning": "准备二季度计提复核",
+   "example": "We'll prepare the Q2 accrual review in June.",
+   "exampleZh": "六月准备二季度计提复核。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Present the summer plan",
+   "meaning": "汇报夏季计划",
+   "example": "I'll present the summer plan to leadership.",
+   "exampleZh": "我向管理层汇报夏季计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Review the promo profitability",
+   "meaning": "复盘促销盈利",
+   "example": "Let's review the promo profitability after Easter.",
+   "exampleZh": "复活节后复盘促销盈利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Bring clarity to decisions",
+   "meaning": "让决策更清晰",
+   "example": "Finance brings clarity to decisions with numbers.",
+   "exampleZh": "财务用数字让决策更清晰。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Lock in summer freight",
+   "meaning": "锁定夏季运费",
+   "example": "We locked in summer freight rates.",
+   "exampleZh": "我们锁定了夏季运费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Grow the marketplace",
+   "meaning": "发展平台市场",
+   "example": "We want to grow the marketplace in Europe.",
+   "exampleZh": "我们想在欧洲发展平台市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Model the summer pricing",
+   "meaning": "测算夏季定价",
+   "example": "Let's model the summer pricing scenarios.",
+   "exampleZh": "测算夏季定价情景。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track the trial pipeline",
+   "meaning": "跟踪试用管线",
+   "example": "We track the trial pipeline weekly.",
+   "exampleZh": "我们每周跟踪试用管线。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Assess yield risk",
+   "meaning": "评估良率风险",
+   "example": "We assess yield risk before mass production.",
+   "exampleZh": "量产前我们评估良率风险。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Collect feedback from stores",
+   "meaning": "收集门店反馈",
+   "example": "We collect feedback from stores every week.",
+   "exampleZh": "我们每周收集门店反馈。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Present the options",
+   "meaning": "展示选项",
+   "example": "I'll present the options and a recommendation.",
+   "exampleZh": "我展示选项和建议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Agree the summer timeline",
+   "meaning": "商定夏季时间表",
+   "example": "We agreed the summer timeline with suppliers.",
+   "exampleZh": "我们和供应商商定了夏季时间表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Grab a coffee",
+   "meaning": "喝杯咖啡",
+   "example": "Let's grab a coffee and catch up.",
+   "exampleZh": "喝杯咖啡聊聊近况。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Prepare your references",
+   "meaning": "准备推荐人",
+   "example": "Prepare your references before the final round.",
+   "exampleZh": "终面前准备好推荐人。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Plan ahead",
+   "meaning": "提前规划",
+   "example": "Plan ahead for summer holidays.",
+   "exampleZh": "为暑假提前规划。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Could you provide references?",
+   "meaning": "你能提供推荐人吗？",
+   "example": "Could you provide two references?",
+   "exampleZh": "你能提供两位推荐人吗？",
+   "usage": "招聘终面"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "Of course, I can share them by ...",
+   "meaning": "当然，我……前提供",
+   "example": "Of course, I can share them by Friday.",
+   "exampleZh": "当然，周五前提供。",
+   "usage": "回答"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Let's catch up soon.",
+   "meaning": "我们尽快聊聊。",
+   "example": "It's been a while; let's catch up soon.",
+   "exampleZh": "好久不见，尽快聊聊。",
+   "usage": "社交"
+  }
+ ]
+}

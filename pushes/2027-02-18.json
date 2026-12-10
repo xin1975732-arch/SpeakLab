@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-18",
+ "generatedAt": "2026-12-10T08:17:57.172Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Agree the audit adjustments",
+   "meaning": "确认审计调整",
+   "example": "We agreed the audit adjustments with the auditors.",
+   "exampleZh": "我们和审计师确认了审计调整。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Forecast by channel",
+   "meaning": "按渠道预测",
+   "example": "We forecast by channel: online, retail and carriers.",
+   "exampleZh": "我们按渠道预测：线上、零售和运营商。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Comment on the trend",
+   "meaning": "对趋势做评论",
+   "example": "Don't just list numbers; comment on the trend.",
+   "exampleZh": "不要只罗列数字，要评论趋势。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Build the case for investment",
+   "meaning": "论证投资理由",
+   "example": "I helped build the case for investment in AI features.",
+   "exampleZh": "我帮忙论证了投资 AI 功能的理由。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Review discretionary spend",
+   "meaning": "审查可自由支配支出",
+   "example": "We review discretionary spend monthly.",
+   "exampleZh": "我们每月审查可自由支配支出。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Pass drop tests",
+   "meaning": "通过跌落测试",
+   "example": "The frame must pass drop tests from 1.5 meters.",
+   "exampleZh": "镜框必须通过 1.5 米跌落测试。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track the sales pipeline",
+   "meaning": "跟踪销售管线",
+   "example": "We track the sales pipeline weekly for the enterprise plan.",
+   "exampleZh": "我们每周跟踪企业版的销售管线。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Add a family sharing option",
+   "meaning": "增加家庭共享选项",
+   "example": "Adding a family sharing option reduced churn.",
+   "exampleZh": "增加家庭共享降低了流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Run a pilot in one market",
+   "meaning": "在一个市场试点",
+   "example": "We'll run a pilot in one market before scaling.",
+   "exampleZh": "扩大前先在一个市场试点。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Benefit from a replacement wave",
+   "meaning": "受益于换机潮",
+   "example": "We'll benefit from a replacement wave of old headphones.",
+   "exampleZh": "我们会受益于老耳机的换机潮。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Make the most of the time",
+   "meaning": "充分利用时间",
+   "example": "Let's make the most of the time we have.",
+   "exampleZh": "我们充分利用现有时间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Agree on a timeline",
+   "meaning": "商定时间表",
+   "example": "Let's agree on a timeline with clear milestones.",
+   "exampleZh": "商定一个带明确里程碑的时间表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Give someone a call",
+   "meaning": "给某人打电话",
+   "example": "I'll give you a call after lunch.",
+   "exampleZh": "午饭后给你打电话。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Avoid the same mistake",
+   "meaning": "避免重蹈覆辙",
+   "example": "A checklist will help us avoid the same mistake.",
+   "exampleZh": "一份清单能帮我们避免重蹈覆辙。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Reject an offer",
+   "meaning": "拒绝报价",
+   "example": "We rejected the offer because the terms were too short.",
+   "exampleZh": "我们拒绝了报价，因为账期太短。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Negotiation",
+   "pattern": "Is that your best offer?",
+   "meaning": "这是你们最好的报价吗？",
+   "example": "Is that your best offer, or is there some room?",
+   "exampleZh": "这是最好的报价吗，还有空间吗？",
+   "usage": "探底价"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Negotiation",
+   "pattern": "That's as low as we can go.",
+   "meaning": "这是我们能给的最低了。",
+   "example": "I'm sorry, that's as low as we can go.",
+   "exampleZh": "抱歉，这是我们能给的最低价了。",
+   "usage": "表明底线"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "I take your point.",
+   "meaning": "我明白你的意思。",
+   "example": "I take your point, but timing is critical.",
+   "exampleZh": "我明白你的意思，但时间很关键。",
+   "usage": "承认对方观点"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Just to recap, ...",
+   "meaning": "简单回顾一下，……",
+   "example": "Just to recap, we'll launch in two markets first.",
+   "exampleZh": "简单回顾：先在两个市场发布。",
+   "usage": "总结要点"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-12",
+ "generatedAt": "2026-12-10T08:17:56.922Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Finalize the notes to the accounts",
+   "meaning": "完成报表附注",
+   "example": "We'll finalize the notes to the accounts next week.",
+   "exampleZh": "下周我们完成报表附注。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Make the forecast more accurate",
+   "meaning": "让预测更准确",
+   "example": "Using weekly data made the forecast more accurate.",
+   "exampleZh": "用周数据让预测更准了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Report contribution by product",
+   "meaning": "按产品报告边际贡献",
+   "example": "We report contribution by product to the leadership team.",
+   "exampleZh": "我们按产品向管理层报告边际贡献。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Support pricing decisions",
+   "meaning": "支持定价决策",
+   "example": "Finance supports pricing decisions with elasticity analysis.",
+   "exampleZh": "财务用弹性分析支持定价决策。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Optimize logistics routes",
+   "meaning": "优化物流线路",
+   "example": "Optimizing logistics routes cut freight costs by 8%.",
+   "exampleZh": "优化物流线路让运费降了 8%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Use a custom chip",
+   "meaning": "使用定制芯片",
+   "example": "Using a custom chip gives us better battery life.",
+   "exampleZh": "用定制芯片让我们续航更好。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Launch a premium tier",
+   "meaning": "推出高级档",
+   "example": "We'll launch a premium tier with unlimited AI queries.",
+   "exampleZh": "我们会推出不限 AI 查询的高级档。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Report bookings and billings",
+   "meaning": "报告订单额和开票额",
+   "example": "We report bookings and billings separately.",
+   "exampleZh": "我们分别报告订单额和开票额。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Win shelf space",
+   "meaning": "争取货架位置",
+   "example": "We need to win shelf space at major retailers.",
+   "exampleZh": "我们需要在大零售商那里争取货架位置。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Celebrate a milestone",
+   "meaning": "庆祝里程碑",
+   "example": "We celebrated a milestone of 100,000 users.",
+   "exampleZh": "我们庆祝了 10 万用户的里程碑。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Plan the offsite",
+   "meaning": "筹划团建/外部会议",
+   "example": "We're planning the offsite for March.",
+   "exampleZh": "我们在筹划三月的外部会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Keep each other informed",
+   "meaning": "互通信息",
+   "example": "Let's keep each other informed on any changes.",
+   "exampleZh": "有变化我们互相通报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a good long weekend",
+   "meaning": "长周末愉快",
+   "example": "Enjoy the long weekend!",
+   "exampleZh": "长周末愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Win concessions",
+   "meaning": "争取到让步",
+   "example": "We won concessions on shipping costs.",
+   "exampleZh": "我们在运费上争取到了让步。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Clarify the problem first",
+   "meaning": "先把问题弄清楚",
+   "example": "Before solving it, let's clarify the problem first.",
+   "exampleZh": "解决之前先把问题弄清楚。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Is everyone okay with that?",
+   "meaning": "大家都同意吗？",
+   "example": "We'll move the deadline to Friday. Is everyone okay with that?",
+   "exampleZh": "截止改到周五，大家都同意吗？",
+   "usage": "确认共识"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Works for me.",
+   "meaning": "我没问题。",
+   "example": "Friday? Works for me.",
+   "exampleZh": "周五？我可以。",
+   "usage": "简短同意"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Thanks for the heads-up.",
+   "meaning": "谢谢提前告知。",
+   "example": "Thanks for the heads-up about the delay.",
+   "exampleZh": "谢谢你提前告诉我延迟的事。",
+   "usage": "感谢提醒"
+  }
+ ]
+}

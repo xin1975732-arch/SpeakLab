@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-18",
+ "generatedAt": "2026-12-10T08:21:20.386Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the variance commentary",
+   "meaning": "准备差异说明",
+   "example": "Please prepare the variance commentary by Monday.",
+   "exampleZh": "请周一前准备差异说明。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Validate the forecast with data",
+   "meaning": "用数据验证预测",
+   "example": "We validate the forecast with booking data.",
+   "exampleZh": "我们用订单数据验证预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Calculate breakeven price",
+   "meaning": "计算保本价格",
+   "example": "Let's calculate the breakeven price for the new model.",
+   "exampleZh": "算一下新机型的保本价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Make finance accessible",
+   "meaning": "让财务易于理解",
+   "example": "Make finance accessible with simple visuals.",
+   "exampleZh": "用简单图表让财务易懂。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce the number of suppliers",
+   "meaning": "减少供应商数量",
+   "example": "We reduced the number of suppliers to improve terms.",
+   "exampleZh": "我们减少了供应商数量以改善条件。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Launch a campaign",
+   "meaning": "发起活动",
+   "example": "We launched a campaign for spring.",
+   "exampleZh": "我们发起了春季活动。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Model price elasticity",
+   "meaning": "测算价格弹性",
+   "example": "We model price elasticity before changing prices.",
+   "exampleZh": "调价前我们测算价格弹性。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Increase upsell rate",
+   "meaning": "提高追加销售率",
+   "example": "In-app offers increased the upsell rate.",
+   "exampleZh": "应用内优惠提高了追加销售率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Optimize the antenna",
+   "meaning": "优化天线",
+   "example": "We optimized the antenna for better signal.",
+   "exampleZh": "我们优化天线以获得更好信号。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Stock up for Easter",
+   "meaning": "为复活节备货",
+   "example": "Retailers are stocking up for Easter.",
+   "exampleZh": "零售商在为复活节备货。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Answer questions afterward",
+   "meaning": "会后回答问题",
+   "example": "I'll answer questions afterward.",
+   "exampleZh": "会后我回答问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Respect other teams' priorities",
+   "meaning": "尊重其他团队的优先级",
+   "example": "Respect other teams' priorities when asking for help.",
+   "exampleZh": "请人帮忙时尊重其他团队的优先级。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Hang in there",
+   "meaning": "坚持住",
+   "example": "Hang in there, the close is almost done.",
+   "exampleZh": "坚持住，关账快完了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Ask for feedback",
+   "meaning": "请求反馈",
+   "example": "After a rejection, ask for feedback.",
+   "exampleZh": "被拒后要请求反馈。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Look for patterns",
+   "meaning": "寻找规律",
+   "example": "Look for patterns in the returns data.",
+   "exampleZh": "在退货数据里寻找规律。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Is there anything else you'd like to know?",
+   "meaning": "你还想了解什么吗？",
+   "example": "Is there anything else you'd like to know about me?",
+   "exampleZh": "关于我您还想了解什么？",
+   "usage": "面试结尾"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "I think we've covered everything, thank you.",
+   "meaning": "我想都谈到了，谢谢。",
+   "example": "I think we've covered everything, thank you for your time.",
+   "exampleZh": "我想都谈到了，感谢您的时间。",
+   "usage": "礼貌结束"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Hang in there!",
+   "meaning": "坚持住！",
+   "example": "Two more days of close. — Hang in there!",
+   "exampleZh": "还有两天关账。——坚持住！",
+   "usage": "鼓励"
+  }
+ ]
+}

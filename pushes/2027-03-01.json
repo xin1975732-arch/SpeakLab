@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-01",
+ "generatedAt": "2026-12-10T08:21:19.341Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Publish the annual results",
+   "meaning": "发布年度业绩",
+   "example": "We publish the annual results on March 10.",
+   "exampleZh": "我们 3 月 10 日发布年度业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Open the Q2 forecast cycle",
+   "meaning": "启动二季度预测周期",
+   "example": "We open the Q2 forecast cycle this week.",
+   "exampleZh": "本周启动二季度预测周期。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Highlight the top three drivers",
+   "meaning": "突出前三大驱动因素",
+   "example": "Highlight the top three drivers of the variance.",
+   "exampleZh": "突出差异的前三大驱动因素。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Tackle the cost base",
+   "meaning": "处理成本结构",
+   "example": "We need to tackle the cost base before prices fall further.",
+   "exampleZh": "价格进一步下跌前我们得处理成本结构。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan the funding round",
+   "meaning": "规划融资轮",
+   "example": "The CFO is planning the funding round for summer.",
+   "exampleZh": "CFO 在规划夏季的融资轮。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Launch at a trade show",
+   "meaning": "在展会上发布",
+   "example": "We launched the new glasses at a trade show in Barcelona.",
+   "exampleZh": "我们在巴塞罗那展会上发布了新眼镜。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Add 5G connectivity",
+   "meaning": "加入 5G 连接",
+   "example": "Adding 5G connectivity raises cost but enables streaming.",
+   "exampleZh": "加入 5G 增加成本但能实现流媒体。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Introduce a business plan",
+   "meaning": "推出企业套餐",
+   "example": "We'll introduce a business plan for field workers.",
+   "exampleZh": "我们会为外勤人员推出企业套餐。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Boost sign-ups",
+   "meaning": "提升注册量",
+   "example": "The free month boosted sign-ups by 40%.",
+   "exampleZh": "免费一个月让注册量提升了 40%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Generate pre-orders",
+   "meaning": "获得预订",
+   "example": "The launch generated 30,000 pre-orders in a week.",
+   "exampleZh": "发布一周获得 3 万预订。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Start on time",
+   "meaning": "准时开始",
+   "example": "Let's start on time out of respect for everyone.",
+   "exampleZh": "为了尊重大家，我们准时开始。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Get input from stakeholders",
+   "meaning": "征求相关方意见",
+   "example": "Get input from stakeholders before finalizing.",
+   "exampleZh": "定稿前征求相关方意见。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a busy week ahead",
+   "meaning": "接下来一周很忙",
+   "example": "I have a busy week ahead with the results.",
+   "exampleZh": "接下来一周因为业绩会很忙。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Open negotiations",
+   "meaning": "开启谈判",
+   "example": "We'll open negotiations with the new supplier.",
+   "exampleZh": "我们将与新供应商开启谈判。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Diagnose the problem",
+   "meaning": "诊断问题",
+   "example": "First diagnose the problem, then fix it.",
+   "exampleZh": "先诊断问题，再解决。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's on the agenda today?",
+   "meaning": "今天议程有什么？",
+   "example": "What's on the agenda today?",
+   "exampleZh": "今天议程有什么？",
+   "usage": "会前确认"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "We've got three items: ...",
+   "meaning": "我们有三项：……",
+   "example": "We've got three items: results, forecast and hiring.",
+   "exampleZh": "三项：业绩、预测和招聘。",
+   "usage": "列出议程"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Something doesn't add up.",
+   "meaning": "有些地方对不上。",
+   "example": "Something doesn't add up; sales rose but cash fell.",
+   "exampleZh": "有点对不上：销售涨了现金却少了。",
+   "usage": "发现异常"
+  }
+ ]
+}

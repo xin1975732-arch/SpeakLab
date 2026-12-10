@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-08",
+ "generatedAt": "2026-12-10T08:17:56.667Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Book a reclassification",
+   "meaning": "做一笔重分类",
+   "example": "We booked a reclassification from marketing to sales expenses.",
+   "exampleZh": "我们把一笔费用从市场重分类到销售。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Build in a margin of safety",
+   "meaning": "留出安全边际",
+   "example": "Build in a margin of safety for supply delays.",
+   "exampleZh": "为供应延迟留出安全边际。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Review the volume variance",
+   "meaning": "审查量差",
+   "example": "The volume variance is mostly due to a late launch.",
+   "exampleZh": "量差主要是由于发布晚了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Ask the right questions",
+   "meaning": "提出正确的问题",
+   "example": "A strong BP knows how to ask the right questions.",
+   "exampleZh": "好的 BP 懂得提出正确的问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Improve DSO",
+   "meaning": "改善应收周转天数",
+   "example": "Stricter terms helped improve DSO by five days.",
+   "exampleZh": "更严格的条款让应收天数改善了五天。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Increase average revenue per user",
+   "meaning": "提高每用户平均收入（ARPU）",
+   "example": "Premium tiers increase average revenue per user.",
+   "exampleZh": "高级套餐提高了 ARPU。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Offer a lifetime plan",
+   "meaning": "提供终身套餐",
+   "example": "Some companies offer a lifetime plan to raise cash quickly.",
+   "exampleZh": "一些公司提供终身套餐来快速回笼现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Launch a developer program",
+   "meaning": "启动开发者计划",
+   "example": "We'll launch a developer program to grow the app store.",
+   "exampleZh": "我们会启动开发者计划来扩充应用商店。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Spread through referrals",
+   "meaning": "通过推荐传播",
+   "example": "Our product spreads through referrals from happy customers.",
+   "exampleZh": "我们的产品通过满意用户推荐传播。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Build in a premium chip",
+   "meaning": "采用高端芯片",
+   "example": "We build in a premium chip to justify the price.",
+   "exampleZh": "我们用高端芯片来支撑价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Agree on the agenda",
+   "meaning": "确定议程",
+   "example": "First, let's agree on the agenda.",
+   "exampleZh": "首先，确定议程。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Be a team player",
+   "meaning": "有团队精神",
+   "example": "Be a team player: help others during the close.",
+   "exampleZh": "要有团队精神：关账时帮帮别人。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be under the weather",
+   "meaning": "身体不舒服",
+   "example": "I'm a bit under the weather today, so I'll work from home.",
+   "exampleZh": "我今天有点不舒服，在家办公。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Find middle ground",
+   "meaning": "找到折中点",
+   "example": "We found middle ground on the delivery schedule.",
+   "exampleZh": "我们在交付时间上找到了折中点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Solve it step by step",
+   "meaning": "一步步解决",
+   "example": "Let's solve it step by step, starting with the data.",
+   "exampleZh": "我们一步步解决，先从数据开始。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Who else should be involved?",
+   "meaning": "还应该让谁参与？",
+   "example": "Who else should be involved in this decision?",
+   "exampleZh": "这个决定还应该让谁参与？",
+   "usage": "确保相关人都在"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'd bring in ...",
+   "meaning": "我会把……拉进来",
+   "example": "I'd bring in someone from legal.",
+   "exampleZh": "我会把法务的人拉进来。",
+   "usage": "建议人选"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Hope you feel better soon.",
+   "meaning": "希望你早日康复。",
+   "example": "Take care, hope you feel better soon.",
+   "exampleZh": "保重，早日康复。",
+   "usage": "回应别人生病"
+  }
+ ]
+}

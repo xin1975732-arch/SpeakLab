@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-30",
+ "generatedAt": "2026-12-10T08:21:20.962Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Post the quarter-end entries",
+   "meaning": "过季末分录",
+   "example": "Post the quarter-end entries by day three.",
+   "exampleZh": "第三天前过完季末分录。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Prepare the Q2 budget review",
+   "meaning": "准备二季度预算复盘",
+   "example": "We're preparing the Q2 budget review.",
+   "exampleZh": "我们在准备二季度预算复盘。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Analyze discounts by customer",
+   "meaning": "按客户分析折扣",
+   "example": "We analyze discounts by customer each quarter.",
+   "exampleZh": "我们每季度按客户分析折扣。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Plan for next quarter",
+   "meaning": "规划下季度",
+   "example": "Let's plan for next quarter now.",
+   "exampleZh": "现在就规划下季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Lock in freight rates",
+   "meaning": "锁定运费",
+   "example": "We locked in freight rates for Q2.",
+   "exampleZh": "我们锁定了二季度运费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Track the referral rate",
+   "meaning": "跟踪推荐率",
+   "example": "We track the referral rate monthly.",
+   "exampleZh": "我们每月跟踪推荐率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Review the price list",
+   "meaning": "审视价目表",
+   "example": "We review the price list twice a year.",
+   "exampleZh": "我们一年两次审视价目表。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Improve net retention",
+   "meaning": "改善净留存",
+   "example": "Upsells improved net retention.",
+   "exampleZh": "追加销售改善了净留存。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run reliability tests",
+   "meaning": "做可靠性测试",
+   "example": "We run reliability tests for 1,000 hours.",
+   "exampleZh": "我们做 1000 小时的可靠性测试。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Win back market share",
+   "meaning": "夺回市场份额",
+   "example": "We won back market share in France.",
+   "exampleZh": "我们在法国夺回了份额。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Wrap up the quarter",
+   "meaning": "结束本季度",
+   "example": "Let's wrap up the quarter with lessons learned.",
+   "exampleZh": "用经验总结结束本季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Plan the handover",
+   "meaning": "规划交接",
+   "example": "Plan the handover before your leave.",
+   "exampleZh": "休假前规划交接。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Look forward to working with you",
+   "meaning": "期待与你合作",
+   "example": "I look forward to working with you on the project.",
+   "exampleZh": "期待与你在项目上合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Sign the agreement",
+   "meaning": "签署协议",
+   "example": "We'll sign the agreement on Friday.",
+   "exampleZh": "我们周五签署协议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Record the lessons learned",
+   "meaning": "记录经验教训",
+   "example": "Record the lessons learned for next time.",
+   "exampleZh": "记录经验教训供下次参考。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Who will cover while you're away?",
+   "meaning": "你不在时谁负责？",
+   "example": "Who will cover while you're away?",
+   "exampleZh": "你休假时谁顶上？",
+   "usage": "确认交接"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "... will be covering for me.",
+   "meaning": "……会替我负责。",
+   "example": "Peter will be covering for me.",
+   "exampleZh": "Peter 会替我顶上。",
+   "usage": "说明交接人"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Looking ahead, ...",
+   "meaning": "展望未来，……",
+   "example": "Looking ahead, Q2 will be tougher.",
+   "exampleZh": "展望未来，二季度会更难。",
+   "usage": "前瞻"
+  }
+ ]
+}

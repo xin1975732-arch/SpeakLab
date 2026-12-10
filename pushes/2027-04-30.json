@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-30",
+ "generatedAt": "2026-12-10T08:25:57.354Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Sweep the ledger for errors",
+   "meaning": "全面排查总账错误",
+   "example": "Before we close April, sweep the ledger for errors.",
+   "exampleZh": "关四月账之前，全面排查一遍总账错误。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Flex the forecast",
+   "meaning": "弹性调整预测",
+   "example": "If volume drops, we flex the forecast and the cost base with it.",
+   "exampleZh": "如果销量下滑，我们会弹性调整预测和成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Leak margin through discounts",
+   "meaning": "因折扣流失利润",
+   "example": "We leak margin through unapproved discounts in retail.",
+   "exampleZh": "零售渠道未经批准的折扣让我们流失利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Speak truth to power",
+   "meaning": "敢于对上直言",
+   "example": "A good BP is willing to speak truth to power.",
+   "exampleZh": "好的 BP 敢于对上直言。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Strip out unnecessary costs",
+   "meaning": "剔除不必要的成本",
+   "example": "We stripped out unnecessary costs from the launch budget.",
+   "exampleZh": "我们从发布预算中剔除了不必要的成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Lock in users with an ecosystem",
+   "meaning": "用生态锁住用户",
+   "example": "Once photos sync to our cloud, the ecosystem locks in users.",
+   "exampleZh": "照片同步到我们的云之后，生态就锁住了用户。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Command a price premium",
+   "meaning": "获得价格溢价",
+   "example": "Titanium frames command a price premium of 30%.",
+   "exampleZh": "钛合金镜框能获得 30% 的溢价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Land and expand",
+   "meaning": "先落地再扩张（先小单再追加）",
+   "example": "Our enterprise strategy is land and expand: start with one team.",
+   "exampleZh": "我们的企业策略是先落地再扩张：从一个团队开始。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Hit a supply bottleneck",
+   "meaning": "遇到供应瓶颈",
+   "example": "We hit a supply bottleneck on micro-displays.",
+   "exampleZh": "我们在微型显示屏上遇到了供应瓶颈。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Blend into everyday eyewear",
+   "meaning": "融入日常眼镜",
+   "example": "The goal is glasses that blend into everyday eyewear.",
+   "exampleZh": "目标是做出和普通眼镜看不出区别的产品。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "End on a positive note",
+   "meaning": "积极收尾",
+   "example": "Let's end on a positive note.",
+   "exampleZh": "我们积极地收尾吧。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Give a shout-out to someone",
+   "meaning": "公开点名表扬某人",
+   "example": "I want to give a shout-out to the ops team for the fast close.",
+   "exampleZh": "我要特别表扬运营团队关账这么快。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a great holiday",
+   "meaning": "假期愉快",
+   "example": "Have a great holiday weekend!",
+   "exampleZh": "假期周末愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Leave on good terms",
+   "meaning": "好聚好散",
+   "example": "Even if we don't sign, let's leave on good terms.",
+   "exampleZh": "即使没签成，也要好聚好散。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Document the fix",
+   "meaning": "记录修复方法",
+   "example": "Document the fix so the next person doesn't start from zero.",
+   "exampleZh": "把修复方法记下来，下一个人就不用从零开始。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What went well this month?",
+   "meaning": "这个月什么做得好？",
+   "example": "What went well this month?",
+   "exampleZh": "这个月什么做得好？",
+   "usage": "月度复盘"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "What went well was ...",
+   "meaning": "做得好的是……",
+   "example": "What went well was the close; it was faster.",
+   "exampleZh": "做得好的是关账，更快了。",
+   "usage": "回答复盘"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "On that positive note, ...",
+   "meaning": "在这个积极的氛围中，……",
+   "example": "On that positive note, let's finish.",
+   "exampleZh": "就在这个积极的气氛中结束吧。",
+   "usage": "收尾"
+  }
+ ]
+}

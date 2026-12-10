@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-03",
+ "generatedAt": "2026-12-10T08:21:19.512Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Present the full-year results",
+   "meaning": "汇报全年业绩",
+   "example": "The CEO will present the full-year results to staff.",
+   "exampleZh": "CEO 会向员工汇报全年业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Assume flat pricing",
+   "meaning": "假设价格持平",
+   "example": "We assume flat pricing in the base case.",
+   "exampleZh": "基准情景假设价格持平。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Settle the invoice",
+   "meaning": "结清发票",
+   "example": "Please settle the invoice within 30 days.",
+   "exampleZh": "请在 30 天内结清发票。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Comment on the cost overruns",
+   "meaning": "说明成本超支",
+   "example": "The project team will comment on the cost overruns.",
+   "exampleZh": "项目团队会说明成本超支。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Lower the overhead rate",
+   "meaning": "降低间接费用率",
+   "example": "Growing revenue lowers the overhead rate.",
+   "exampleZh": "收入增长会降低间接费用率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Increase the RAM",
+   "meaning": "增加内存",
+   "example": "Increasing the RAM allows bigger AI models.",
+   "exampleZh": "增加内存可以跑更大的 AI 模型。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Upgrade users automatically",
+   "meaning": "自动为用户升级",
+   "example": "We don't upgrade users automatically without consent.",
+   "exampleZh": "未经同意我们不会自动给用户升级。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Drive app downloads",
+   "meaning": "带动 App 下载",
+   "example": "QR codes on the box drive app downloads.",
+   "exampleZh": "包装上的二维码带动了 App 下载。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Build trust with users",
+   "meaning": "与用户建立信任",
+   "example": "Clear privacy settings build trust with users.",
+   "exampleZh": "清晰的隐私设置能建立用户信任。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Open a flagship store",
+   "meaning": "开旗舰店",
+   "example": "We'll open a flagship store in Berlin.",
+   "exampleZh": "我们会在柏林开旗舰店。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Postpone the decision",
+   "meaning": "推迟决定",
+   "example": "Let's postpone the decision until we have the data.",
+   "exampleZh": "有数据之前先推迟决定。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Join the call",
+   "meaning": "加入电话会",
+   "example": "Can you join the call at three?",
+   "exampleZh": "三点你能加入电话会吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Leave early",
+   "meaning": "早退",
+   "example": "I need to leave early today for a doctor's appointment.",
+   "exampleZh": "我今天要早点走去看医生。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Prevent a repeat",
+   "meaning": "防止再次发生",
+   "example": "New controls will prevent a repeat.",
+   "exampleZh": "新的控制措施会防止再次发生。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Reach an understanding",
+   "meaning": "达成共识",
+   "example": "We reached an understanding on payment terms.",
+   "exampleZh": "我们在付款条件上达成了共识。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Do you mind if I ...?",
+   "meaning": "你介意我……吗？",
+   "example": "Do you mind if I leave a bit early?",
+   "exampleZh": "你介意我早点走吗？",
+   "usage": "礼貌请求"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Not at all.",
+   "meaning": "一点也不（介意）。",
+   "example": "Do you mind if I join? — Not at all.",
+   "exampleZh": "我加入你介意吗？——不介意。",
+   "usage": "注意：回答 do you mind 时 Not at all 表示同意"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Next, I'd like to look at ...",
+   "meaning": "接下来我想看看……",
+   "example": "Next, I'd like to look at the cash flow.",
+   "exampleZh": "接下来我想看看现金流。",
+   "usage": "汇报过渡"
+  }
+ ]
+}

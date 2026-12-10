@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-11",
+ "generatedAt": "2026-12-10T08:14:43.641Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Book a provision",
+   "meaning": "计提一笔准备金",
+   "example": "We booked a provision for the warranty claims on the first batch of glasses.",
+   "exampleZh": "我们为第一批眼镜的保修索赔计提了一笔准备金。",
+   "chinglish": "不要说 prepare some money for it；会计上用 book a provision"
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Set the planning calendar",
+   "meaning": "制定计划日程表",
+   "example": "Let's set the planning calendar so every team knows when inputs are due.",
+   "exampleZh": "我们把计划日程定下来，让每个团队知道什么时候交数据。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Account for the shortfall",
+   "meaning": "解释差额的原因",
+   "example": "Lower ASPs in Germany account for most of the shortfall.",
+   "exampleZh": "德国平均售价下降解释了大部分差额。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Keep a lid on costs",
+   "meaning": "控制住成本",
+   "example": "We need to keep a lid on costs until the new product starts shipping.",
+   "exampleZh": "新品出货之前我们得控制住成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Get ahead of the questions",
+   "meaning": "提前预判问题",
+   "example": "Send the CFO the bridge early so we get ahead of the questions.",
+   "exampleZh": "提前把差异桥发给 CFO，抢在他提问之前。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Fit prescription lenses",
+   "meaning": "适配处方镜片",
+   "example": "About a third of buyers need us to fit prescription lenses.",
+   "exampleZh": "大约三分之一的买家需要我们配处方镜片。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Tape out a chip",
+   "meaning": "芯片流片",
+   "example": "The team plans to tape out the next AI chip in March.",
+   "exampleZh": "团队计划三月让下一代 AI 芯片流片。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Hit the shelves",
+   "meaning": "上市、上架",
+   "example": "The new earbuds hit the shelves in Europe next Monday.",
+   "exampleZh": "新耳机下周一在欧洲上架。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Pause a subscription",
+   "meaning": "暂停订阅",
+   "example": "Letting users pause a subscription cut cancellations by 15%.",
+   "exampleZh": "允许用户暂停订阅后，取消率下降了 15%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Seed the market",
+   "meaning": "培育市场、先铺种子用户",
+   "example": "We gave units to creators to seed the market before launch.",
+   "exampleZh": "发布前我们给创作者送设备来培育市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Open the floor",
+   "meaning": "开放讨论/提问",
+   "example": "I'll open the floor for questions after the first slide.",
+   "exampleZh": "第一页讲完我开放提问。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Set up a working group",
+   "meaning": "成立工作小组",
+   "example": "Let's set up a working group with sales, ops and finance.",
+   "exampleZh": "我们和销售、运营、财务成立一个工作小组。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Get settled in",
+   "meaning": "安顿下来、适应",
+   "example": "Welcome back! Have you got settled in after the holidays?",
+   "exampleZh": "欢迎回来！假期后适应过来了吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Get to the root of the problem",
+   "meaning": "找到问题的根源",
+   "example": "Adding more people won't help unless we get to the root of the problem.",
+   "exampleZh": "不找到问题根源，加人也没用。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Prepare a 30-60-90 day plan",
+   "meaning": "准备入职 30/60/90 天计划",
+   "example": "For senior roles, prepare a 30-60-90 day plan to show how you'd start.",
+   "exampleZh": "应聘高级岗位时，准备一份 30-60-90 天计划，展示你会如何开局。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's the plan for ...?",
+   "meaning": "……的计划是什么？",
+   "example": "What's the plan for the Q1 marketing budget?",
+   "exampleZh": "一季度营销预算的计划是什么？",
+   "usage": "简单直接的开放式提问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "We're planning to ..., assuming ...",
+   "meaning": "我们计划……，前提是……",
+   "example": "We're planning to launch in April, assuming the chip arrives on time.",
+   "exampleZh": "我们计划四月发布，前提是芯片按时到货。",
+   "usage": "回答计划时把前提条件说出来，显得严谨"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let me see if I've got this right.",
+   "meaning": "我看看我理解对没有。",
+   "example": "Let me see if I've got this right: costs went up but volume stayed flat?",
+   "exampleZh": "我看看理解得对不对：成本涨了但销量没变？",
+   "usage": "边整理思路边确认"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Turning to ...",
+   "meaning": "转到……",
+   "example": "Turning to cash, we ended the year above plan.",
+   "exampleZh": "转到现金方面，我们年底高于计划。",
+   "usage": "汇报中切换板块"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-22",
+ "generatedAt": "2026-12-10T08:25:56.848Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Close the books faster",
+   "meaning": "更快关账",
+   "example": "Automation helps us close the books faster.",
+   "exampleZh": "自动化帮助我们更快关账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Track progress against plan",
+   "meaning": "对照计划跟踪进展",
+   "example": "We track progress against plan every month.",
+   "exampleZh": "我们每月对照计划跟踪进展。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Assess the business case",
+   "meaning": "评估业务方案",
+   "example": "We assess the business case for the new store.",
+   "exampleZh": "我们评估新店的业务方案。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Act as a business partner",
+   "meaning": "充当业务伙伴",
+   "example": "Finance should act as a business partner, not a gatekeeper.",
+   "exampleZh": "财务应该做业务伙伴而不是守门人。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce operating expenses",
+   "meaning": "降低运营费用",
+   "example": "We reduced operating expenses by 6%.",
+   "exampleZh": "我们把运营费用降低了 6%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Launch in new cities",
+   "meaning": "在新城市上线",
+   "example": "We'll launch in new cities in June.",
+   "exampleZh": "六月我们在新城市上线。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Price the new model",
+   "meaning": "给新机型定价",
+   "example": "We'll price the new model at 399.",
+   "exampleZh": "新机型定价 399。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Measure product engagement",
+   "meaning": "衡量产品参与度",
+   "example": "We measure product engagement weekly.",
+   "exampleZh": "我们每周衡量产品参与度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Validate the supplier",
+   "meaning": "验证供应商",
+   "example": "We validated the supplier with a factory audit.",
+   "exampleZh": "我们通过工厂审核验证了供应商。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Improve speech recognition",
+   "meaning": "改进语音识别",
+   "example": "AI improved speech recognition in noisy places.",
+   "exampleZh": "AI 改进了嘈杂环境的语音识别。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep the momentum",
+   "meaning": "保持势头",
+   "example": "Let's keep the momentum after a strong Q1.",
+   "exampleZh": "一季度强劲之后保持势头。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Clarify expectations",
+   "meaning": "明确期望",
+   "example": "Clarify expectations at the start of a project.",
+   "exampleZh": "项目开始时明确期望。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a quick chat",
+   "meaning": "简单聊聊",
+   "example": "Can we have a quick chat after lunch?",
+   "exampleZh": "午饭后能简单聊聊吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Break the deadlock",
+   "meaning": "打破僵局",
+   "example": "A small concession broke the deadlock.",
+   "exampleZh": "一个小让步打破了僵局。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Get buy-in for the solution",
+   "meaning": "让方案获得支持",
+   "example": "Get buy-in for the solution before rollout.",
+   "exampleZh": "推广前让方案获得支持。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "What's the expectation on ...?",
+   "meaning": "对……的期望是什么？",
+   "example": "What's the expectation on turnaround time?",
+   "exampleZh": "对处理时间的期望是什么？",
+   "usage": "明确期望"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Ideally, we'd like it within ...",
+   "meaning": "理想情况下，我们希望在……内",
+   "example": "Ideally, we'd like it within two days.",
+   "exampleZh": "理想情况下希望两天内。",
+   "usage": "给出期望"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's keep the momentum going.",
+   "meaning": "保持这个势头。",
+   "example": "Great work. Let's keep the momentum going.",
+   "exampleZh": "干得好，保持势头。",
+   "usage": "鼓励"
+  }
+ ]
+}

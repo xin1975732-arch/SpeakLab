@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-26",
+ "generatedAt": "2026-12-10T08:14:44.239Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Calculate deferred revenue",
+   "meaning": "计算递延收入",
+   "example": "We calculate deferred revenue for the subscription part of the bundle.",
+   "exampleZh": "我们计算捆绑销售中订阅部分的递延收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Rebalance the budget",
+   "meaning": "重新平衡预算",
+   "example": "We rebalanced the budget toward AI projects.",
+   "exampleZh": "我们把预算向 AI 项目重新平衡。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Benchmark salaries",
+   "meaning": "对标薪资",
+   "example": "HR will benchmark salaries against the tech market.",
+   "exampleZh": "HR 会将薪资与科技行业对标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Exit unprofitable markets",
+   "meaning": "退出不盈利的市场",
+   "example": "We decided to exit unprofitable markets in Latin America.",
+   "exampleZh": "我们决定退出拉美的不盈利市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Factor receivables",
+   "meaning": "应收账款保理",
+   "example": "We factor receivables to get cash faster.",
+   "exampleZh": "我们做应收保理来更快拿到现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Build a loyalty program",
+   "meaning": "建立会员计划",
+   "example": "We'll build a loyalty program linked to the app.",
+   "exampleZh": "我们会建一个与 App 关联的会员计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Reach product-led growth",
+   "meaning": "实现产品驱动增长",
+   "example": "Good onboarding is the key to product-led growth.",
+   "exampleZh": "好的上手体验是产品驱动增长的关键。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Improve the gross margin per unit",
+   "meaning": "提高单台毛利",
+   "example": "Moving to a single chip improved the gross margin per unit.",
+   "exampleZh": "改用单芯片提高了单台毛利。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Ship on time",
+   "meaning": "按时发货",
+   "example": "Our top priority is to ship on time for the spring launch.",
+   "exampleZh": "最优先的是为春季发布按时发货。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Pair with hearing aids",
+   "meaning": "与助听器配合",
+   "example": "A future model could pair with hearing aids.",
+   "exampleZh": "未来的型号可能可以与助听器配合。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Give a status update",
+   "meaning": "汇报进展",
+   "example": "Each team gives a two-minute status update.",
+   "exampleZh": "每个团队做两分钟的进展汇报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Bundle the terms",
+   "meaning": "打包谈条件",
+   "example": "Let's bundle the terms: price, volume and warranty together.",
+   "exampleZh": "我们把条件打包谈：价格、量和保修一起。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Touch wood",
+   "meaning": "但愿好运",
+   "example": "The launch is on schedule, touch wood.",
+   "exampleZh": "发布按计划进行，但愿别出岔子。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Learn the lesson",
+   "meaning": "吸取教训",
+   "example": "We learned the lesson: always have a second supplier.",
+   "exampleZh": "我们吸取了教训：一定要有第二供应商。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Cut through the red tape",
+   "meaning": "突破繁文缛节",
+   "example": "We need to cut through the red tape to get the samples faster.",
+   "exampleZh": "我们得绕过繁琐流程，更快拿到样品。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Where do we go from here?",
+   "meaning": "接下来怎么办？",
+   "example": "The test failed. Where do we go from here?",
+   "exampleZh": "测试失败了，接下来怎么办？",
+   "usage": "讨论下一步"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "I'd suggest we start by ...",
+   "meaning": "我建议先从……开始",
+   "example": "I'd suggest we start by checking the raw data.",
+   "exampleZh": "我建议先从检查原始数据开始。",
+   "usage": "提出第一步"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "Thinking out loud, ...",
+   "meaning": "我随口想想，……",
+   "example": "Thinking out loud, could we sell refurbished units?",
+   "exampleZh": "我随便想想，我们能卖翻新机吗？",
+   "usage": "提出不成熟想法"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's park that for now.",
+   "meaning": "这个先放一放。",
+   "example": "Good question, but let's park that for now.",
+   "exampleZh": "好问题，不过先放一放。",
+   "usage": "暂缓某话题"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-11",
+ "generatedAt": "2026-12-10T08:21:20.030Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the board pack",
+   "meaning": "准备董事会材料",
+   "example": "We prepare the board pack two weeks in advance.",
+   "exampleZh": "我们提前两周准备董事会材料。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Revisit the targets",
+   "meaning": "重新审视目标",
+   "example": "We'll revisit the targets in June.",
+   "exampleZh": "六月我们会重新审视目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Forecast cash weekly",
+   "meaning": "每周预测现金",
+   "example": "We forecast cash weekly during the launch.",
+   "exampleZh": "发布期间我们每周预测现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Flag the risks and opportunities",
+   "meaning": "标出风险与机会",
+   "example": "Flag the risks and opportunities in the forecast.",
+   "exampleZh": "标出预测中的风险和机会。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Keep overheads lean",
+   "meaning": "保持精简的间接费用",
+   "example": "We keep overheads lean as we grow.",
+   "exampleZh": "成长中我们保持精简的间接费用。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Cool the chip passively",
+   "meaning": "被动散热",
+   "example": "We cool the chip passively, without a fan.",
+   "exampleZh": "我们用被动方式给芯片散热，没有风扇。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Offer a loyalty discount",
+   "meaning": "提供忠诚度折扣",
+   "example": "We offer a loyalty discount after two years.",
+   "exampleZh": "两年后我们提供忠诚度折扣。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Scale the infrastructure",
+   "meaning": "扩展基础设施",
+   "example": "We need to scale the infrastructure for AI queries.",
+   "exampleZh": "我们需要为 AI 查询扩展基础设施。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Collect usage data",
+   "meaning": "收集使用数据",
+   "example": "We collect usage data with user consent.",
+   "exampleZh": "我们在用户同意下收集使用数据。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Reduce the return rate",
+   "meaning": "降低退货率",
+   "example": "Better fitting reduced the return rate.",
+   "exampleZh": "更合适的设计降低了退货率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Review the minutes",
+   "meaning": "审阅会议纪要",
+   "example": "Please review the minutes and correct any errors.",
+   "exampleZh": "请审阅纪要并更正错误。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Keep a shared tracker",
+   "meaning": "维护共享跟踪表",
+   "example": "Let's keep a shared tracker for action items.",
+   "exampleZh": "我们维护一张行动项共享跟踪表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Give it a try",
+   "meaning": "试试看",
+   "example": "I've never used this tool, but I'll give it a try.",
+   "exampleZh": "我没用过这工具，但会试试。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Commit to volumes",
+   "meaning": "承诺采购量",
+   "example": "If we commit to volumes, we get a better price.",
+   "exampleZh": "如果承诺采购量，能拿到更好价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Rethink the approach",
+   "meaning": "重新思考方法",
+   "example": "The results are poor; let's rethink the approach.",
+   "exampleZh": "结果不好，重新思考方法。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Should we try a different approach?",
+   "meaning": "我们要不要换个方法？",
+   "example": "Should we try a different approach to pricing?",
+   "exampleZh": "定价要不要换个方法？",
+   "usage": "提议改变"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "It's worth a try.",
+   "meaning": "值得一试。",
+   "example": "Testing a lower price? It's worth a try.",
+   "exampleZh": "测试低价？值得一试。",
+   "usage": "支持尝试"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Building on that, ...",
+   "meaning": "在此基础上，……",
+   "example": "Building on that, we could also test bundles.",
+   "exampleZh": "在此基础上，我们还可以测试套餐。",
+   "usage": "顺接观点"
+  }
+ ]
+}

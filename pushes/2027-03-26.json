@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-26",
+ "generatedAt": "2026-12-10T08:21:20.825Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Review the trial balance",
+   "meaning": "审核试算平衡表",
+   "example": "Review the trial balance for unusual items.",
+   "exampleZh": "审核试算平衡表中的异常项目。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Forecast the second quarter",
+   "meaning": "预测第二季度",
+   "example": "We forecast the second quarter by product.",
+   "exampleZh": "我们按产品预测第二季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Spot unprofitable deals",
+   "meaning": "发现不赚钱的交易",
+   "example": "Deal reviews help spot unprofitable deals.",
+   "exampleZh": "交易评审帮助发现不赚钱的交易。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Celebrate the team's success",
+   "meaning": "庆祝团队成功",
+   "example": "Celebrate the team's success when targets are met.",
+   "exampleZh": "达成目标时庆祝团队成功。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Report cost savings",
+   "meaning": "报告成本节约",
+   "example": "We report cost savings monthly.",
+   "exampleZh": "我们每月报告成本节约。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Measure word-of-mouth",
+   "meaning": "衡量口碑",
+   "example": "We measure word-of-mouth with a referral survey.",
+   "exampleZh": "我们用推荐调查衡量口碑。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Increase the lifetime value",
+   "meaning": "提升生命周期价值",
+   "example": "Accessories increase the lifetime value of a customer.",
+   "exampleZh": "配件提升了客户生命周期价值。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Report quarterly metrics",
+   "meaning": "报告季度指标",
+   "example": "We report quarterly metrics to investors.",
+   "exampleZh": "我们向投资者报告季度指标。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Finalize the specifications",
+   "meaning": "确定规格",
+   "example": "We finalized the specifications for the new model.",
+   "exampleZh": "我们确定了新机型的规格。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Sell out the first batch",
+   "meaning": "第一批卖完",
+   "example": "We sold out the first batch in two days.",
+   "exampleZh": "第一批两天卖完。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Wrap up the week",
+   "meaning": "结束这一周",
+   "example": "Let's wrap up the week with a quick review.",
+   "exampleZh": "快速回顾一下结束这一周。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Thank someone for their support",
+   "meaning": "感谢支持",
+   "example": "Thank you for your support this quarter.",
+   "exampleZh": "感谢本季度的支持。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Enjoy your time off",
+   "meaning": "好好休假",
+   "example": "Enjoy your time off!",
+   "exampleZh": "好好休假！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Send a thank-you note",
+   "meaning": "发感谢信",
+   "example": "Send a thank-you note within 24 hours.",
+   "exampleZh": "24 小时内发感谢信。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Wrap up the analysis",
+   "meaning": "完成分析",
+   "example": "We'll wrap up the analysis by Monday.",
+   "exampleZh": "周一前完成分析。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Any final thoughts?",
+   "meaning": "还有最后的想法吗？",
+   "example": "Before we finish, any final thoughts?",
+   "exampleZh": "结束前，还有什么想法吗？",
+   "usage": "收尾提问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Just a quick thank-you to ...",
+   "meaning": "只想快速感谢……",
+   "example": "Just a quick thank-you to the ops team.",
+   "exampleZh": "只想快速感谢运营团队。",
+   "usage": "致谢"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "That's it for this quarter.",
+   "meaning": "本季度就到这里。",
+   "example": "That's it for this quarter. Great work!",
+   "exampleZh": "本季度就到这，干得好！",
+   "usage": "季度收尾"
+  }
+ ]
+}

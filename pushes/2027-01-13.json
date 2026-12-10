@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-13",
+ "generatedAt": "2026-12-10T08:14:43.791Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Tie out the numbers",
+   "meaning": "核对数字一致",
+   "example": "Before sending the deck, tie out the numbers to the ledger.",
+   "exampleZh": "发材料前，把数字和总账核对一致。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Build the bottom-up forecast",
+   "meaning": "做自下而上的预测",
+   "example": "Each region builds a bottom-up forecast from its customer list.",
+   "exampleZh": "各区域根据客户清单做自下而上的预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the miss",
+   "meaning": "解释未达标原因",
+   "example": "Management wants us to explain the miss in plain language.",
+   "exampleZh": "管理层要我们用大白话解释为什么没达标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Partner with the business",
+   "meaning": "与业务合作",
+   "example": "We partner with the business to decide where to invest.",
+   "exampleZh": "我们和业务合作决定往哪投资。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Speed up the order-to-cash cycle",
+   "meaning": "加快订单到收款周期",
+   "example": "Automated invoicing sped up the order-to-cash cycle by four days.",
+   "exampleZh": "自动开票让订单到收款周期缩短了四天。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Add a neural processing unit",
+   "meaning": "加入神经网络处理单元（NPU）",
+   "example": "Adding a neural processing unit raises the BOM but enables offline AI.",
+   "exampleZh": "加 NPU 会提高物料成本，但能实现离线 AI。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Grow through partnerships",
+   "meaning": "通过合作增长",
+   "example": "We grow through partnerships with eyewear retailers.",
+   "exampleZh": "我们通过与眼镜零售商合作来增长。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Reduce the cancellation rate",
+   "meaning": "降低取消率",
+   "example": "A better onboarding email reduced the cancellation rate.",
+   "exampleZh": "更好的引导邮件降低了取消率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Open up an API",
+   "meaning": "开放接口",
+   "example": "Opening up an API lets partners build on our platform.",
+   "exampleZh": "开放接口让合作伙伴能在我们平台上开发。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Run a flash sale",
+   "meaning": "做限时抢购",
+   "example": "We ran a flash sale to clear the black color variant.",
+   "exampleZh": "我们做了限时抢购来清掉黑色款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Go off on a tangent",
+   "meaning": "跑题",
+   "example": "Sorry, I went off on a tangent there. Back to the numbers.",
+   "exampleZh": "抱歉跑题了，回到数字上。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Get sign-off from legal",
+   "meaning": "获得法务批准",
+   "example": "We can't launch the promo until we get sign-off from legal.",
+   "exampleZh": "拿到法务批准之前不能上线促销。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Give me a shout",
+   "meaning": "有事叫我一声",
+   "example": "If you need anything, just give me a shout.",
+   "exampleZh": "需要什么就叫我一声。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Push for better terms",
+   "meaning": "争取更好的条件",
+   "example": "We'll push for better terms now that our volume has doubled.",
+   "exampleZh": "我们量翻倍了，要争取更好的条件。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Show genuine interest",
+   "meaning": "表现出真正的兴趣",
+   "example": "Show genuine interest by asking about the company's AI roadmap.",
+   "exampleZh": "问问公司的 AI 路线图，表现出真正的兴趣。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "What's stopping us from ...?",
+   "meaning": "是什么阻碍我们……？",
+   "example": "What's stopping us from closing the books in four days?",
+   "exampleZh": "是什么阻碍我们四天关账？",
+   "usage": "找障碍，推动改进"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "The main obstacle is ...",
+   "meaning": "主要障碍是……",
+   "example": "The main obstacle is manual reconciliations.",
+   "exampleZh": "主要障碍是手工对账。",
+   "usage": "直接回答障碍"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "I wonder if ...",
+   "meaning": "我在想是不是……",
+   "example": "I wonder if the drop is linked to the new checkout page.",
+   "exampleZh": "我在想下滑是不是和新结账页有关。",
+   "usage": "提出猜想，语气开放"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "That works for me.",
+   "meaning": "我没问题。",
+   "example": "Friday at 10? That works for me.",
+   "exampleZh": "周五十点？我没问题。",
+   "usage": "确认安排"
+  }
+ ]
+}

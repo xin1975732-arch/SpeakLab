@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-25",
+ "generatedAt": "2026-12-10T08:17:57.485Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the earnings release",
+   "meaning": "准备业绩公告",
+   "example": "We're preparing the earnings release for next week.",
+   "exampleZh": "我们在准备下周的业绩公告。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for a downturn",
+   "meaning": "为下行做准备",
+   "example": "We planned for a downturn with a lower-cost scenario.",
+   "exampleZh": "我们用低成本情景为下行做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Release working capital",
+   "meaning": "释放营运资本",
+   "example": "Better inventory planning released working capital.",
+   "exampleZh": "更好的库存计划释放了营运资本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Monitor margin erosion",
+   "meaning": "监控利润侵蚀",
+   "example": "We monitor margin erosion from discounts.",
+   "exampleZh": "我们监控折扣带来的利润侵蚀。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce cloud costs",
+   "meaning": "降低云成本",
+   "example": "Optimizing AI models reduced cloud costs by 25%.",
+   "exampleZh": "优化 AI 模型让云成本降了 25%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Shrink the chip size",
+   "meaning": "缩小芯片尺寸",
+   "example": "Shrinking the chip size cuts cost and power.",
+   "exampleZh": "缩小芯片尺寸降低成本和功耗。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Hit a sweet spot on price",
+   "meaning": "找到价格甜蜜点",
+   "example": "At 349, we hit a sweet spot on price.",
+   "exampleZh": "349 是价格的甜蜜点。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Engage the community",
+   "meaning": "与社区互动",
+   "example": "We engage the community through forums and events.",
+   "exampleZh": "我们通过论坛和活动与社区互动。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Gather competitive intelligence",
+   "meaning": "收集竞争情报",
+   "example": "At MWC we gather competitive intelligence.",
+   "exampleZh": "在 MWC 我们收集竞争情报。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Display notifications discreetly",
+   "meaning": "低调显示通知",
+   "example": "The glasses display notifications discreetly.",
+   "exampleZh": "眼镜会低调地显示通知。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep an open mind",
+   "meaning": "保持开放态度",
+   "example": "Let's keep an open mind about new channels.",
+   "exampleZh": "对新渠道我们保持开放态度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Recognize good work",
+   "meaning": "认可好的工作",
+   "example": "Recognize good work publicly.",
+   "exampleZh": "公开认可好的工作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be stuck in traffic",
+   "meaning": "堵在路上",
+   "example": "Sorry, I'm stuck in traffic; I'll be ten minutes late.",
+   "exampleZh": "抱歉堵车了，晚到十分钟。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Agree to disagree",
+   "meaning": "求同存异",
+   "example": "We agreed to disagree on the forecast.",
+   "exampleZh": "在预测上我们求同存异。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Explain your impact",
+   "meaning": "说明你的影响",
+   "example": "Explain your impact with numbers.",
+   "exampleZh": "用数字说明你的影响。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's the big takeaway?",
+   "meaning": "最大的收获是什么？",
+   "example": "What's the big takeaway from MWC?",
+   "exampleZh": "MWC 最大的收获是什么？",
+   "usage": "总结要点"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "The big takeaway for me was ...",
+   "meaning": "对我来说最大的收获是……",
+   "example": "The big takeaway for me was how many AI glasses there were.",
+   "exampleZh": "对我来说最大收获是 AI 眼镜特别多。",
+   "usage": "分享收获"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "No problem at all.",
+   "meaning": "完全没问题。",
+   "example": "Sorry I'm late. — No problem at all.",
+   "exampleZh": "抱歉迟到了。——没关系。",
+   "usage": "宽慰对方"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-10",
+ "generatedAt": "2026-12-10T08:21:19.918Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Release the results",
+   "meaning": "发布业绩",
+   "example": "We release the results at 7 a.m.",
+   "exampleZh": "我们早上七点发布业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Lower the guidance",
+   "meaning": "下调指引",
+   "example": "We may lower the guidance if demand stays weak.",
+   "exampleZh": "如果需求持续疲软，我们可能下调指引。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Understand the margin drivers",
+   "meaning": "理解利润驱动因素",
+   "example": "Let's understand the margin drivers by product.",
+   "exampleZh": "按产品理解利润驱动因素。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Prepare talking points",
+   "meaning": "准备讲话要点",
+   "example": "I prepared talking points for the CEO.",
+   "exampleZh": "我为 CEO 准备了讲话要点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Sunset legacy systems",
+   "meaning": "淘汰旧系统",
+   "example": "We'll sunset legacy systems to save on licenses.",
+   "exampleZh": "我们会淘汰旧系统以节省许可费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Improve the activation rate",
+   "meaning": "提高激活率",
+   "example": "A setup wizard improved the activation rate.",
+   "exampleZh": "设置向导提高了激活率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Reduce component count",
+   "meaning": "减少元器件数量",
+   "example": "Reducing component count lowers cost and failures.",
+   "exampleZh": "减少元器件数量降低了成本和故障。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track renewals",
+   "meaning": "跟踪续约",
+   "example": "We track renewals 90 days in advance.",
+   "exampleZh": "我们提前 90 天跟踪续约。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Launch in new markets",
+   "meaning": "在新市场发布",
+   "example": "We'll launch in new markets in Asia.",
+   "exampleZh": "我们会在亚洲新市场发布。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Beat the competition",
+   "meaning": "击败竞争对手",
+   "example": "We beat the competition on battery life.",
+   "exampleZh": "我们在续航上击败了竞争对手。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Moderate the Q&A",
+   "meaning": "主持问答环节",
+   "example": "I'll moderate the Q&A after the presentation.",
+   "exampleZh": "演示后我主持问答。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Share the results",
+   "meaning": "分享结果",
+   "example": "Share the results with all teams.",
+   "exampleZh": "与所有团队分享结果。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Do me a favor",
+   "meaning": "帮我个忙",
+   "example": "Could you do me a favor and check this table?",
+   "exampleZh": "你能帮我个忙检查下这张表吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Push back on the deadline",
+   "meaning": "对截止日期提出异议",
+   "example": "We pushed back on the deadline; it's not realistic.",
+   "exampleZh": "我们对截止日期提出了异议，不现实。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Learn from the data",
+   "meaning": "从数据中学习",
+   "example": "Let's learn from the data before deciding.",
+   "exampleZh": "决定前我们先从数据中学习。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Could you do me a favor?",
+   "meaning": "能帮我个忙吗？",
+   "example": "Could you do me a favor and send me the file?",
+   "exampleZh": "能帮个忙把文件发我吗？",
+   "usage": "请求帮助"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Sure, what do you need?",
+   "meaning": "当然，你需要什么？",
+   "example": "Sure, what do you need?",
+   "exampleZh": "当然，需要什么？",
+   "usage": "回应请求"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "To be fair, ...",
+   "meaning": "说句公道话，……",
+   "example": "To be fair, the market was tough for everyone.",
+   "exampleZh": "说句公道话，市场对谁都难。",
+   "usage": "平衡观点"
+  }
+ ]
+}

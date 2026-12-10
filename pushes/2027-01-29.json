@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-29",
+ "generatedAt": "2026-12-10T08:14:44.404Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Hand over to the auditors",
+   "meaning": "交给审计师",
+   "example": "We'll hand over the files to the auditors on Monday.",
+   "exampleZh": "周一我们把文件交给审计师。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Finalize the operating plan",
+   "meaning": "确定年度经营计划",
+   "example": "We finalized the operating plan after three rounds.",
+   "exampleZh": "三轮之后我们确定了年度经营计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Target savings of ...",
+   "meaning": "目标节约……",
+   "example": "We target savings of five million this year.",
+   "exampleZh": "我们今年的目标是节约 500 万。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Present options, not problems",
+   "meaning": "给出方案而不只是问题",
+   "example": "When costs rise, present options, not problems.",
+   "exampleZh": "成本上涨时，要拿出方案而不只是抛出问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Maintain a minimum cash balance",
+   "meaning": "保持最低现金余额",
+   "example": "We maintain a minimum cash balance of ten million.",
+   "exampleZh": "我们保持一千万的最低现金余额。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Report the magic number",
+   "meaning": "报告“魔法数字”（销售效率）",
+   "example": "The magic number shows how efficient our sales spending is.",
+   "exampleZh": "魔法数字显示我们销售投入的效率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Double the user base",
+   "meaning": "用户翻倍",
+   "example": "We want to double the user base by year-end.",
+   "exampleZh": "我们希望年底用户翻倍。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Reach mass adoption",
+   "meaning": "达到大规模普及",
+   "example": "Smart glasses may reach mass adoption within five years.",
+   "exampleZh": "智能眼镜可能五年内大规模普及。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Lead the category",
+   "meaning": "领先这个品类",
+   "example": "We want to lead the category in Europe.",
+   "exampleZh": "我们想在欧洲领跑这个品类。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Lower the take rate",
+   "meaning": "降低抽成比例",
+   "example": "Lowering the take rate attracted more sellers.",
+   "exampleZh": "降低抽成吸引了更多卖家。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Set a follow-up meeting",
+   "meaning": "约后续会议",
+   "example": "Let's set a follow-up meeting for next Friday.",
+   "exampleZh": "我们约下周五开后续会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Give constructive feedback",
+   "meaning": "给出建设性反馈",
+   "example": "Give constructive feedback, focused on the work, not the person.",
+   "exampleZh": "给建设性反馈，对事不对人。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Enjoy the weekend",
+   "meaning": "周末愉快",
+   "example": "Enjoy the weekend, see you on Monday!",
+   "exampleZh": "周末愉快，周一见！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Seal the deal",
+   "meaning": "敲定交易",
+   "example": "We sealed the deal over dinner.",
+   "exampleZh": "我们在晚餐时敲定了交易。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Take a structured approach",
+   "meaning": "采用结构化方法",
+   "example": "Take a structured approach: issue, cause, options, recommendation.",
+   "exampleZh": "采用结构化方法：问题、原因、选项、建议。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "How did we do this month?",
+   "meaning": "这个月我们做得怎样？",
+   "example": "How did we do this month against plan?",
+   "exampleZh": "这个月和计划比我们做得怎样？",
+   "usage": "月末问业绩"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "We came in slightly ahead of ...",
+   "meaning": "我们略高于……",
+   "example": "We came in slightly ahead of plan on revenue.",
+   "exampleZh": "收入略高于计划。",
+   "usage": "报告业绩"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Well done, everyone.",
+   "meaning": "大家干得好。",
+   "example": "Well done, everyone. That was a tough month.",
+   "exampleZh": "大家干得好，这个月不容易。",
+   "usage": "表扬团队"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Overall, ...",
+   "meaning": "总体来说，……",
+   "example": "Overall, January was a solid start to the year.",
+   "exampleZh": "总体来说，一月是不错的开年。",
+   "usage": "月度总结"
+  }
+ ]
+}

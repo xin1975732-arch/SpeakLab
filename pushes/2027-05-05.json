@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-05",
+ "generatedAt": "2026-12-10T08:25:57.623Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the half-year timetable",
+   "meaning": "准备半年报时间表",
+   "example": "We're preparing the half-year timetable.",
+   "exampleZh": "我们在准备半年报时间表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Re-forecast Q2",
+   "meaning": "重新预测二季度",
+   "example": "We'll re-forecast Q2 after April results.",
+   "exampleZh": "四月结果后重新预测二季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Present the April results",
+   "meaning": "汇报四月业绩",
+   "example": "I'll present the April results on Friday.",
+   "exampleZh": "我周五汇报四月业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Collect the April receivables",
+   "meaning": "收回四月应收",
+   "example": "We need to collect the April receivables.",
+   "exampleZh": "我们需要收回四月应收。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Report the savings progress",
+   "meaning": "报告节约进展",
+   "example": "We report the savings progress monthly.",
+   "exampleZh": "我们每月报告节约进展。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Train the sales staff",
+   "meaning": "培训销售人员",
+   "example": "We train the sales staff to demo the glasses.",
+   "exampleZh": "我们培训销售人员演示眼镜。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Ship the first units",
+   "meaning": "首批出货",
+   "example": "We'll ship the first units in July.",
+   "exampleZh": "七月首批出货。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Grow daily users",
+   "meaning": "增长日活",
+   "example": "We grew daily users by 20% in April.",
+   "exampleZh": "四月日活增长了 20%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Analyze summer churn",
+   "meaning": "分析夏季流失",
+   "example": "We analyze summer churn from last year.",
+   "exampleZh": "我们分析去年的夏季流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Run a summer promotion",
+   "meaning": "开展夏季促销",
+   "example": "We'll run a summer promotion in July.",
+   "exampleZh": "七月开展夏季促销。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep it to 30 minutes",
+   "meaning": "控制在 30 分钟",
+   "example": "Let's keep it to 30 minutes.",
+   "exampleZh": "控制在 30 分钟内。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Share best practices across regions",
+   "meaning": "跨区域分享最佳实践",
+   "example": "We share best practices across regions monthly.",
+   "exampleZh": "我们每月跨区域分享最佳实践。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a quick question",
+   "meaning": "有个小问题",
+   "example": "I have a quick question about the report.",
+   "exampleZh": "关于报告我有个小问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Present our position",
+   "meaning": "阐述我方立场",
+   "example": "We'll present our position clearly at the start.",
+   "exampleZh": "我们会在开始时清楚阐述立场。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Follow the data",
+   "meaning": "跟着数据走",
+   "example": "Follow the data, not opinions.",
+   "exampleZh": "跟着数据走，而不是观点。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Do you have a sec?",
+   "meaning": "你有空吗？",
+   "example": "Do you have a sec? Quick question.",
+   "exampleZh": "有空吗？问个小问题。",
+   "usage": "非常口语的打招呼"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Sure, what's up?",
+   "meaning": "当然，什么事？",
+   "example": "Sure, what's up?",
+   "exampleZh": "当然，什么事？",
+   "usage": "回应"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let's follow the data.",
+   "meaning": "我们跟着数据走。",
+   "example": "Opinions differ, so let's follow the data.",
+   "exampleZh": "意见不一，就跟着数据走。",
+   "usage": "理性决策"
+  }
+ ]
+}

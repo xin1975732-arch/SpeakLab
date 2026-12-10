@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-22",
+ "generatedAt": "2026-12-10T08:21:20.528Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the quarter-end accruals",
+   "meaning": "准备季末计提",
+   "example": "Please prepare the quarter-end accruals by Friday.",
+   "exampleZh": "请周五前准备季末计提。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Revise the H2 plan",
+   "meaning": "修订下半年计划",
+   "example": "We'll revise the H2 plan after Q1.",
+   "exampleZh": "一季度后我们修订下半年计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Rank channels by margin",
+   "meaning": "按利润率给渠道排序",
+   "example": "We ranked channels by margin to focus spending.",
+   "exampleZh": "我们按利润率给渠道排序来聚焦投入。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Help the team hit the target",
+   "meaning": "帮团队达成目标",
+   "example": "My job is to help the team hit the target.",
+   "exampleZh": "我的工作是帮团队达成目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Identify waste",
+   "meaning": "识别浪费",
+   "example": "Process mapping helped identify waste.",
+   "exampleZh": "流程梳理帮助识别了浪费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Build habit loops",
+   "meaning": "建立习惯回路",
+   "example": "Daily tips build habit loops for users.",
+   "exampleZh": "每日提示帮助用户建立使用习惯。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Drive down unit cost",
+   "meaning": "压低单位成本",
+   "example": "Scale will drive down unit cost.",
+   "exampleZh": "规模会压低单位成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Protect gross margin",
+   "meaning": "保护毛利",
+   "example": "Price increases help protect gross margin.",
+   "exampleZh": "提价有助于保护毛利。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Choose a chipset",
+   "meaning": "选择芯片组",
+   "example": "We're choosing a chipset for the next generation.",
+   "exampleZh": "我们在为下一代选择芯片组。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Test new price points",
+   "meaning": "测试新价位",
+   "example": "We'll test new price points in two markets.",
+   "exampleZh": "我们会在两个市场测试新价位。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Respect the time limit",
+   "meaning": "遵守时间限制",
+   "example": "Please respect the time limit for each speaker.",
+   "exampleZh": "请每位发言人遵守时间限制。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Provide visibility",
+   "meaning": "提供可见性",
+   "example": "The tracker provides visibility to all teams.",
+   "exampleZh": "跟踪表为所有团队提供了可见性。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Get started",
+   "meaning": "开始吧",
+   "example": "Shall we get started?",
+   "exampleZh": "我们开始吧？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Meet the deadline",
+   "meaning": "赶上截止日期",
+   "example": "We can meet the deadline if we get approval today.",
+   "exampleZh": "如果今天批准，我们能赶上截止日期。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Plan for contingencies",
+   "meaning": "为意外做计划",
+   "example": "Plan for contingencies in the launch plan.",
+   "exampleZh": "在发布计划里为意外做准备。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "What's the deadline for ...?",
+   "meaning": "……的截止时间是什么时候？",
+   "example": "What's the deadline for the Q1 accruals?",
+   "exampleZh": "一季度计提的截止时间是？",
+   "usage": "确认截止"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "It's due by ...",
+   "meaning": "……前到期",
+   "example": "It's due by Thursday noon.",
+   "exampleZh": "周四中午前交。",
+   "usage": "回答截止"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Shifting focus to ...",
+   "meaning": "把重点转到……",
+   "example": "Shifting focus to the second half, ...",
+   "exampleZh": "把重点转到下半年，……",
+   "usage": "过渡"
+  }
+ ]
+}

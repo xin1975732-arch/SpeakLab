@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-04-07",
+ "generatedAt": "2026-12-10T08:25:55.961Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Reconcile revenue to billing",
+   "meaning": "将收入与开票核对",
+   "example": "We reconcile revenue to billing every month.",
+   "exampleZh": "我们每月把收入和开票核对。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Model a supply shortage",
+   "meaning": "模拟供应短缺",
+   "example": "Let's model a supply shortage of 20%.",
+   "exampleZh": "模拟一下 20% 的供应短缺。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Defer a payment",
+   "meaning": "推迟付款",
+   "example": "We agreed with the supplier to defer a payment.",
+   "exampleZh": "我们和供应商商定推迟付款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Report the year-to-date variance",
+   "meaning": "报告年初至今差异",
+   "example": "Report the year-to-date variance as well as the month.",
+   "exampleZh": "除当月外也要报告年初至今的差异。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce the cost of sales",
+   "meaning": "降低销售成本",
+   "example": "Better sourcing reduced the cost of sales.",
+   "exampleZh": "更好的采购降低了销售成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Launch in Japan",
+   "meaning": "在日本发布",
+   "example": "We plan to launch in Japan in the autumn.",
+   "exampleZh": "我们计划秋季在日本发布。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Use recycled materials",
+   "meaning": "使用再生材料",
+   "example": "We use recycled materials in the frame.",
+   "exampleZh": "我们在镜框中使用再生材料。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Improve the app store listing",
+   "meaning": "优化应用商店页面",
+   "example": "We improved the app store listing with new screenshots.",
+   "exampleZh": "我们用新截图优化了应用商店页面。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Track the upgrade rate",
+   "meaning": "跟踪升级率",
+   "example": "We track the upgrade rate from basic to premium.",
+   "exampleZh": "我们跟踪从基础到高级的升级率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Deal with supply delays",
+   "meaning": "应对供应延迟",
+   "example": "We're dealing with supply delays from one factory.",
+   "exampleZh": "我们在应对一家工厂的供应延迟。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Start with the headline",
+   "meaning": "先说结论",
+   "example": "Start with the headline, then the details.",
+   "exampleZh": "先说结论，再讲细节。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Work closely together",
+   "meaning": "密切合作",
+   "example": "Our teams work closely together on pricing.",
+   "exampleZh": "我们团队在定价上密切合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Grab a quick bite",
+   "meaning": "简单吃点东西",
+   "example": "Let's grab a quick bite before the next meeting.",
+   "exampleZh": "下个会前简单吃点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Prepare a case study",
+   "meaning": "准备案例分析",
+   "example": "Some interviews ask you to prepare a case study.",
+   "exampleZh": "有些面试会要求你准备案例分析。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Rule out the obvious",
+   "meaning": "排除显而易见的原因",
+   "example": "First, rule out the obvious: data errors.",
+   "exampleZh": "首先排除显而易见的：数据错误。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "How would you approach ...?",
+   "meaning": "你会怎么处理……？",
+   "example": "How would you approach building a forecast from scratch?",
+   "exampleZh": "你会怎么从零开始做预测？",
+   "usage": "案例面试问法"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "I'd start by ..., then ...",
+   "meaning": "我会先……，然后……",
+   "example": "I'd start by understanding the drivers, then build the model.",
+   "exampleZh": "我会先理解驱动因素，再建模型。",
+   "usage": "结构化回答"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let's not jump to conclusions.",
+   "meaning": "别急着下结论。",
+   "example": "Let's not jump to conclusions before we check the data.",
+   "exampleZh": "查数据之前别急着下结论。",
+   "usage": "提醒谨慎"
+  }
+ ]
+}

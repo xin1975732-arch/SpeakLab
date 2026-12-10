@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-19",
+ "generatedAt": "2026-12-10T08:17:57.230Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Respond to audit findings",
+   "meaning": "回应审计发现",
+   "example": "We have two weeks to respond to audit findings.",
+   "exampleZh": "我们有两周时间回应审计发现。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Allocate resources",
+   "meaning": "分配资源",
+   "example": "We allocate resources to the highest-return projects.",
+   "exampleZh": "我们把资源分配给回报最高的项目。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan the dividend",
+   "meaning": "规划分红",
+   "example": "The board will plan the dividend after the results.",
+   "exampleZh": "董事会会在业绩后规划分红。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Drive operating leverage",
+   "meaning": "推动经营杠杆",
+   "example": "Higher sales with fixed costs drive operating leverage.",
+   "exampleZh": "固定成本不变而销售增加，产生经营杠杆。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Highlight favorable variances",
+   "meaning": "突出有利差异",
+   "example": "Also highlight favorable variances, not just bad news.",
+   "exampleZh": "也要突出有利差异，不要只报坏消息。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Add a heads-up display",
+   "meaning": "加入抬头显示",
+   "example": "The next model will add a heads-up display.",
+   "exampleZh": "下一代会加入抬头显示。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Earn recurring margin",
+   "meaning": "赚取持续性利润",
+   "example": "Services let us earn recurring margin after the sale.",
+   "exampleZh": "服务让我们在售后持续赚利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Measure viral coefficient",
+   "meaning": "衡量病毒系数",
+   "example": "Our viral coefficient is about 0.3.",
+   "exampleZh": "我们的病毒系数约 0.3。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Sign a supply agreement",
+   "meaning": "签供货协议",
+   "example": "We signed a supply agreement for the display panels.",
+   "exampleZh": "我们签了显示屏供货协议。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Compete on price",
+   "meaning": "打价格战",
+   "example": "We don't want to compete on price alone.",
+   "exampleZh": "我们不想单纯打价格战。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Run a workshop",
+   "meaning": "举办研讨会",
+   "example": "We'll run a workshop on pricing next week.",
+   "exampleZh": "下周我们举办定价研讨会。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Be transparent",
+   "meaning": "保持透明",
+   "example": "Be transparent about risks early.",
+   "exampleZh": "尽早透明地沟通风险。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a great weekend",
+   "meaning": "周末愉快",
+   "example": "Thanks, everyone. Have a great weekend!",
+   "exampleZh": "谢谢大家，周末愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Thank the interviewer",
+   "meaning": "感谢面试官",
+   "example": "Thank the interviewer for their time at the end.",
+   "exampleZh": "最后感谢面试官抽出时间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Take a fresh look",
+   "meaning": "重新审视",
+   "example": "Let's take a fresh look at the cost structure.",
+   "exampleZh": "我们重新审视一下成本结构。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What are the next steps?",
+   "meaning": "下一步是什么？",
+   "example": "Great discussion. What are the next steps?",
+   "exampleZh": "讨论很好，下一步是什么？",
+   "usage": "推动行动"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "The next step is to ...",
+   "meaning": "下一步是……",
+   "example": "The next step is to validate the numbers with sales.",
+   "exampleZh": "下一步是和销售核对数字。",
+   "usage": "明确下一步"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "You too!",
+   "meaning": "你也是！",
+   "example": "Have a great weekend! — You too!",
+   "exampleZh": "周末愉快！——你也是！",
+   "usage": "回应祝福"
+  }
+ ]
+}

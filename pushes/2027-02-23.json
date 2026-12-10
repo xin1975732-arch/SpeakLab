@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-23",
+ "generatedAt": "2026-12-10T08:18:02.084Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the investor presentation",
+   "meaning": "准备投资者演示材料",
+   "example": "We're preparing the investor presentation for March.",
+   "exampleZh": "我们在准备三月的投资者演示材料。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Agree the assumptions with sales",
+   "meaning": "与销售确认假设",
+   "example": "We agree the assumptions with sales before modeling.",
+   "exampleZh": "建模前和销售确认假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Show the variance in percentages",
+   "meaning": "用百分比展示差异",
+   "example": "Show the variance in percentages as well as amounts.",
+   "exampleZh": "差异要同时用金额和百分比展示。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Rationalize the product portfolio",
+   "meaning": "精简产品组合",
+   "example": "We'll rationalize the product portfolio from 40 to 25 SKUs.",
+   "exampleZh": "我们会把产品组合从 40 个精简到 25 个 SKU。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Optimize the payment run",
+   "meaning": "优化付款批次",
+   "example": "We optimized the payment run to twice a month.",
+   "exampleZh": "我们把付款批次优化为每月两次。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Secure a second source",
+   "meaning": "确保第二货源",
+   "example": "We secured a second source for the battery.",
+   "exampleZh": "我们确保了电池的第二货源。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Reduce the landed cost",
+   "meaning": "降低到岸成本",
+   "example": "Moving production closer reduced the landed cost.",
+   "exampleZh": "生产靠近市场降低了到岸成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Retarget visitors",
+   "meaning": "再营销访客",
+   "example": "We retarget visitors who didn't buy.",
+   "exampleZh": "我们对没购买的访客做再营销。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Support multiple languages",
+   "meaning": "支持多种语言",
+   "example": "The assistant supports multiple languages.",
+   "exampleZh": "助手支持多种语言。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Launch globally",
+   "meaning": "全球发布",
+   "example": "We'll launch globally in September.",
+   "exampleZh": "我们九月全球发布。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Call on someone",
+   "meaning": "点名请某人发言",
+   "example": "Let me call on Peter for the sales view.",
+   "exampleZh": "我请 Peter 讲讲销售的看法。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Escalate early",
+   "meaning": "尽早升级问题",
+   "example": "If you see a risk, escalate early.",
+   "exampleZh": "看到风险就尽早上报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Pick up the pace",
+   "meaning": "加快节奏",
+   "example": "After a slow week, we need to pick up the pace.",
+   "exampleZh": "慢了一周之后，我们得加快节奏。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Show some flexibility",
+   "meaning": "表现出一些灵活性",
+   "example": "We showed some flexibility on payment terms.",
+   "exampleZh": "我们在付款条件上表现出一些灵活性。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Talk about cross-functional work",
+   "meaning": "谈跨部门合作",
+   "example": "Talk about cross-functional work in your examples.",
+   "exampleZh": "在例子里谈谈跨部门合作。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Can you help me understand ...?",
+   "meaning": "你能帮我理解……吗？",
+   "example": "Can you help me understand why the cost doubled?",
+   "exampleZh": "你能帮我理解为什么成本翻倍吗？",
+   "usage": "不带指责地追问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Sure, it's mainly because ...",
+   "meaning": "当然，主要是因为……",
+   "example": "Sure, it's mainly because of the new tariffs.",
+   "exampleZh": "当然，主要是因为新关税。",
+   "usage": "解释原因"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Negotiation",
+   "pattern": "I appreciate that.",
+   "meaning": "我很感激。",
+   "example": "You moved on price; I appreciate that.",
+   "exampleZh": "你们在价格上让步了，我很感激。",
+   "usage": "表达认可"
+  }
+ ]
+}
