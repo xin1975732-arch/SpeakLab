@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-25",
+ "generatedAt": "2026-12-10T08:14:44.188Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Finalize the annual report",
+   "meaning": "定稿年报",
+   "example": "We have six weeks to finalize the annual report.",
+   "exampleZh": "我们有六周时间定稿年报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Present the scenarios",
+   "meaning": "展示各情景",
+   "example": "I'll present the scenarios and let leadership choose.",
+   "exampleZh": "我展示各情景，让管理层选择。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Trace the difference",
+   "meaning": "追查差异",
+   "example": "We traced the difference to a currency conversion error.",
+   "exampleZh": "我们查到差异是货币换算错误。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Act as a trusted advisor",
+   "meaning": "做值得信赖的顾问",
+   "example": "The goal is to act as a trusted advisor, not a scorekeeper.",
+   "exampleZh": "目标是做值得信赖的顾问，而不是记分员。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Forecast the cash runway",
+   "meaning": "预测现金跑道",
+   "example": "We forecast the cash runway at 18 months.",
+   "exampleZh": "我们预测现金跑道为 18 个月。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Detect objects in real time",
+   "meaning": "实时识别物体",
+   "example": "The glasses detect objects in real time and describe them.",
+   "exampleZh": "眼镜能实时识别并描述物体。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Launch in new colors",
+   "meaning": "推出新配色",
+   "example": "Launching in new colors gave sales a short boost.",
+   "exampleZh": "推出新配色给销量带来短期提升。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Measure net dollar retention",
+   "meaning": "衡量净收入留存（NDR）",
+   "example": "Net dollar retention above 110% means existing customers grow.",
+   "exampleZh": "NDR 超过 110% 表示老客户在增长。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Win back canceled subscribers",
+   "meaning": "赢回已取消的订阅用户",
+   "example": "A discount email helped win back canceled subscribers.",
+   "exampleZh": "折扣邮件帮助赢回了取消订阅的用户。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Lock in component prices",
+   "meaning": "锁定元器件价格",
+   "example": "We locked in component prices for six months.",
+   "exampleZh": "我们锁定了六个月的元器件价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Stay on topic",
+   "meaning": "不跑题",
+   "example": "Please stay on topic; we'll discuss hiring next week.",
+   "exampleZh": "请别跑题，招聘下周再讨论。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Share the credit",
+   "meaning": "分享功劳",
+   "example": "Share the credit with the team when the project succeeds.",
+   "exampleZh": "项目成功时要和团队分享功劳。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Run something past someone",
+   "meaning": "先给某人过目",
+   "example": "Let me run it past my manager first.",
+   "exampleZh": "我先给经理过一下目。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Solve the problem at the source",
+   "meaning": "从源头解决问题",
+   "example": "Training the warehouse team solved the problem at the source.",
+   "exampleZh": "培训仓库团队从源头解决了问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Explain why you want to switch industries",
+   "meaning": "解释为什么想转行业",
+   "example": "Explain why you want to switch industries with a clear story.",
+   "exampleZh": "用清晰的故事解释你为什么想转行。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Why are you interested in this role?",
+   "meaning": "你为什么对这个岗位感兴趣？",
+   "example": "Why are you interested in this role?",
+   "exampleZh": "你为什么对这个职位感兴趣？",
+   "usage": "面试必问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "What excites me about this role is ...",
+   "meaning": "这个岗位让我兴奋的是……",
+   "example": "What excites me about this role is working closely with product.",
+   "exampleZh": "让我兴奋的是能和产品紧密合作。",
+   "usage": "回答动机"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "No worries.",
+   "meaning": "没关系。",
+   "example": "Sorry for the late reply. — No worries.",
+   "exampleZh": "抱歉回复晚了。——没关系。",
+   "usage": "比 It doesn't matter 更自然"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Can you walk me through ...?",
+   "meaning": "你能带我过一遍……吗？",
+   "example": "Can you walk me through how you got this number?",
+   "exampleZh": "你能带我过一遍这个数是怎么来的吗？",
+   "usage": "请对方解释过程"
+  }
+ ]
+}

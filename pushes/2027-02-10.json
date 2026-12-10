@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-10",
+ "generatedAt": "2026-12-10T08:17:56.788Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Complete the lead schedules",
+   "meaning": "完成主表明细",
+   "example": "We completed the lead schedules for the audit.",
+   "exampleZh": "我们为审计完成了主表明细。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Revise the assumptions",
+   "meaning": "修订假设",
+   "example": "Given higher chip prices, we revised the assumptions.",
+   "exampleZh": "鉴于芯片涨价，我们修订了假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Negotiate early payment discounts",
+   "meaning": "谈提前付款折扣",
+   "example": "We negotiated early payment discounts of 2%.",
+   "exampleZh": "我们谈下了 2% 的提前付款折扣。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Spend time with the front line",
+   "meaning": "多和一线接触",
+   "example": "Spend time with the front line to understand the numbers.",
+   "exampleZh": "多和一线接触才能理解数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Calculate customer profitability",
+   "meaning": "计算客户盈利能力",
+   "example": "We calculate customer profitability including service costs.",
+   "exampleZh": "我们计算客户盈利能力时包含服务成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Cut the launch price",
+   "meaning": "下调首发价",
+   "example": "We cut the launch price after weak pre-orders.",
+   "exampleZh": "预订不佳后我们下调了首发价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track the expansion rate",
+   "meaning": "跟踪扩展率",
+   "example": "We track the expansion rate of existing accounts.",
+   "exampleZh": "我们跟踪现有客户的扩展率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Reduce churn with better onboarding",
+   "meaning": "用更好的引导降低流失",
+   "example": "We reduced churn with better onboarding videos.",
+   "exampleZh": "我们用更好的引导视频降低了流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Ramp up yields",
+   "meaning": "提升良率",
+   "example": "It took three months to ramp up yields.",
+   "exampleZh": "良率爬坡用了三个月。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Take calls hands-free",
+   "meaning": "免提接电话",
+   "example": "You can take calls hands-free while driving.",
+   "exampleZh": "开车时可以免提接电话。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Bring the meeting to a close",
+   "meaning": "结束会议",
+   "example": "Let me bring the meeting to a close with a summary.",
+   "exampleZh": "我总结一下结束会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Follow the process",
+   "meaning": "遵循流程",
+   "example": "Please follow the process for purchase approvals.",
+   "exampleZh": "采购审批请遵循流程。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Speak of the devil",
+   "meaning": "说曹操曹操到",
+   "example": "Speak of the devil, here's Tom now!",
+   "exampleZh": "说曹操曹操到，Tom 来了！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Hammer out the details",
+   "meaning": "敲定细节",
+   "example": "We still need to hammer out the details of the contract.",
+   "exampleZh": "合同细节还需要敲定。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Get a second opinion",
+   "meaning": "征求另一个意见",
+   "example": "Let's get a second opinion from the tax team.",
+   "exampleZh": "我们再听听税务团队的意见。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Has anyone seen this before?",
+   "meaning": "有人见过这种情况吗？",
+   "example": "Has anyone seen this error before?",
+   "exampleZh": "有人见过这个错误吗？",
+   "usage": "求助集体经验"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "Yes, it happened last year when ...",
+   "meaning": "是的，去年……时发生过",
+   "example": "Yes, it happened last year when we changed the ERP.",
+   "exampleZh": "是的，去年换 ERP 时发生过。",
+   "usage": "分享经验"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Glad to hear it.",
+   "meaning": "很高兴听到这个。",
+   "example": "The shipment arrived. — Glad to hear it.",
+   "exampleZh": "货到了。——那太好了。",
+   "usage": "回应好消息"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's leave it there.",
+   "meaning": "就先到这吧。",
+   "example": "We're out of time, so let's leave it there.",
+   "exampleZh": "时间到了，就先到这。",
+   "usage": "结束讨论"
+  }
+ ]
+}

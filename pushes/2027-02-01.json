@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-01",
+ "generatedAt": "2026-12-10T08:17:56.361Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Draft the management discussion",
+   "meaning": "起草管理层讨论与分析",
+   "example": "I'm drafting the management discussion for the annual report.",
+   "exampleZh": "我在起草年报里的管理层讨论与分析。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Kick off the Q1 forecast",
+   "meaning": "启动一季度预测",
+   "example": "We kick off the Q1 forecast with a call to all regions.",
+   "exampleZh": "我们与各区域开电话会启动一季度预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain it in one sentence",
+   "meaning": "用一句话解释",
+   "example": "If you can't explain the variance in one sentence, dig deeper.",
+   "exampleZh": "如果一句话解释不了差异，就再深挖。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Cut low-value spend",
+   "meaning": "削减低价值支出",
+   "example": "We cut low-value spend like unused software licenses.",
+   "exampleZh": "我们削减了未使用的软件许可等低价值支出。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Time the payments",
+   "meaning": "安排付款时机",
+   "example": "We time the payments to avoid a dip below our minimum cash.",
+   "exampleZh": "我们安排付款时机，避免现金低于下限。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Process speech on-device",
+   "meaning": "在设备端处理语音",
+   "example": "Processing speech on-device keeps conversations private.",
+   "exampleZh": "在设备端处理语音能保护对话隐私。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Validate the design",
+   "meaning": "验证设计",
+   "example": "We need two more weeks to validate the design.",
+   "exampleZh": "我们还需要两周验证设计。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Bill annually",
+   "meaning": "按年计费",
+   "example": "Most business customers prefer to bill annually.",
+   "exampleZh": "大多数企业客户偏好按年付费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Track week-one retention",
+   "meaning": "跟踪首周留存",
+   "example": "Week-one retention is our earliest signal of product quality.",
+   "exampleZh": "首周留存是产品质量最早的信号。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Lose money on every unit",
+   "meaning": "每台都亏钱",
+   "example": "At this price, we lose money on every unit sold.",
+   "exampleZh": "按这个价格，我们每卖一台都亏钱。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Get the meeting started",
+   "meaning": "开始会议",
+   "example": "Let's get the meeting started; others will join soon.",
+   "exampleZh": "我们开始吧，其他人马上进来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Pass on the message",
+   "meaning": "转达信息",
+   "example": "Could you pass on the message to your team?",
+   "exampleZh": "你能把这个信息转达给你的团队吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Hope you had a good weekend",
+   "meaning": "希望你周末愉快（周一寒暄）",
+   "example": "Morning! Hope you had a good weekend.",
+   "exampleZh": "早！希望你周末过得好。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Anchor the negotiation",
+   "meaning": "在谈判中先锚定",
+   "example": "We anchored the negotiation with a strong first offer.",
+   "exampleZh": "我们用一个强势的首轮报价锚定了谈判。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Isolate the variables",
+   "meaning": "隔离变量",
+   "example": "To test the price effect, isolate the variables.",
+   "exampleZh": "要测价格影响，就要隔离其他变量。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Can we start with ...?",
+   "meaning": "我们能先从……开始吗？",
+   "example": "Can we start with the numbers, then discuss actions?",
+   "exampleZh": "能先看数字，再讨论行动吗？",
+   "usage": "设定讨论顺序"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Sure, go ahead.",
+   "meaning": "当然，你请。",
+   "example": "Can I share my screen? — Sure, go ahead.",
+   "exampleZh": "我能共享屏幕吗？——当然，请。",
+   "usage": "简单同意"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "The question is whether ...",
+   "meaning": "问题在于是否……",
+   "example": "The question is whether customers will pay more for AI.",
+   "exampleZh": "问题在于用户会不会为 AI 多付钱。",
+   "usage": "点出关键问题"
+  }
+ ]
+}

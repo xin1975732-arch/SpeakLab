@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-11",
+ "generatedAt": "2026-12-10T08:17:56.843Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Report on a constant currency basis",
+   "meaning": "按固定汇率报告",
+   "example": "On a constant currency basis, sales grew 9%.",
+   "exampleZh": "按固定汇率计算，销售增长 9%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Set stretch targets",
+   "meaning": "设定挑战性目标",
+   "example": "We set stretch targets to motivate the sales team.",
+   "exampleZh": "我们设定挑战性目标激励销售团队。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the price variance",
+   "meaning": "解释价格差异",
+   "example": "Promotions explain most of the price variance.",
+   "exampleZh": "促销解释了大部分价格差异。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce warranty costs",
+   "meaning": "降低保修成本",
+   "example": "Better testing will reduce warranty costs.",
+   "exampleZh": "更好的测试会降低保修成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Fund the expansion",
+   "meaning": "为扩张提供资金",
+   "example": "We'll fund the expansion from operating cash flow.",
+   "exampleZh": "我们会用经营现金流为扩张提供资金。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Add a marketplace fee",
+   "meaning": "增加平台费",
+   "example": "We added a marketplace fee for third-party sellers.",
+   "exampleZh": "我们向第三方卖家增加了平台费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Raise the attach rate",
+   "meaning": "提高附加率",
+   "example": "Raising the attach rate of cases adds profit.",
+   "exampleZh": "提高保护壳附加率能增加利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Improve the onboarding flow",
+   "meaning": "改进新手引导流程",
+   "example": "We improved the onboarding flow and cut drop-offs.",
+   "exampleZh": "我们改进了新手引导，减少了流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Ship with a charging case",
+   "meaning": "配充电盒出货",
+   "example": "The glasses ship with a charging case for extra battery.",
+   "exampleZh": "眼镜配充电盒出货，提供额外电量。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Gain traction in Asia",
+   "meaning": "在亚洲获得增长势头",
+   "example": "The product is gaining traction in Asia.",
+   "exampleZh": "产品在亚洲势头渐起。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Speak to a slide",
+   "meaning": "讲解某页幻灯片",
+   "example": "Can you speak to slide five?",
+   "exampleZh": "你能讲一下第五页吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Hand off the project",
+   "meaning": "移交项目",
+   "example": "We'll hand off the project to ops after launch.",
+   "exampleZh": "发布后我们把项目移交给运营。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Grab lunch",
+   "meaning": "一起吃午饭",
+   "example": "Want to grab lunch after the meeting?",
+   "exampleZh": "会后一起吃午饭吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Ask for a discount",
+   "meaning": "要折扣",
+   "example": "We asked for a discount in return for prepayment.",
+   "exampleZh": "我们以预付为条件要求折扣。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Follow up on the application",
+   "meaning": "跟进申请进度",
+   "example": "It's fine to follow up on the application after a week.",
+   "exampleZh": "一周后跟进申请进度没问题。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Do you want to grab a coffee?",
+   "meaning": "要不要去喝杯咖啡？",
+   "example": "Do you want to grab a coffee and talk it through?",
+   "exampleZh": "要不要喝杯咖啡聊聊？",
+   "usage": "轻松邀约"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "I'd love to, but ...",
+   "meaning": "我很想，但……",
+   "example": "I'd love to, but I have a call at two.",
+   "exampleZh": "我很想去，但两点有个电话会。",
+   "usage": "委婉拒绝"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "It occurs to me that ...",
+   "meaning": "我突然想到……",
+   "example": "It occurs to me that we never checked returns.",
+   "exampleZh": "我突然想到我们从没查过退货。",
+   "usage": "提出新想法"
+  }
+ ]
+}

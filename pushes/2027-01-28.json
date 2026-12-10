@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-28",
+ "generatedAt": "2026-12-10T08:14:44.342Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Comply with the deadline",
+   "meaning": "遵守截止期限",
+   "example": "All subsidiaries must comply with the reporting deadline.",
+   "exampleZh": "所有子公司必须遵守报告截止期限。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Build a three-year plan",
+   "meaning": "做三年计划",
+   "example": "We build a three-year plan to support the fundraising.",
+   "exampleZh": "我们做三年计划来支持融资。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Manage FX risk",
+   "meaning": "管理汇率风险",
+   "example": "We manage FX risk by matching currency inflows and outflows.",
+   "exampleZh": "我们通过匹配外币收支来管理汇率风险。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Measure EBITDA margin",
+   "meaning": "衡量 EBITDA 利润率",
+   "example": "Investors focus on EBITDA margin for hardware companies.",
+   "exampleZh": "投资人关注硬件公司的 EBITDA 利润率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the mix effect",
+   "meaning": "解释结构影响",
+   "example": "More sales of the cheap model explain the mix effect.",
+   "exampleZh": "低价机型卖得多，解释了结构影响。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Integrate an AI assistant",
+   "meaning": "集成 AI 助手",
+   "example": "We integrate an AI assistant that answers questions about what you see.",
+   "exampleZh": "我们集成了能回答你所见内容的 AI 助手。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Track customer acquisition cost",
+   "meaning": "跟踪获客成本",
+   "example": "We track customer acquisition cost by campaign.",
+   "exampleZh": "我们按活动跟踪获客成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Shift to higher-margin products",
+   "meaning": "转向高毛利产品",
+   "example": "We're shifting to higher-margin products in 2027.",
+   "exampleZh": "2027 年我们向高毛利产品转型。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Source rare components",
+   "meaning": "采购稀缺元器件",
+   "example": "It's hard to source rare components during shortages.",
+   "exampleZh": "短缺时很难采购到稀缺元器件。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Extend the warranty",
+   "meaning": "延长保修",
+   "example": "We extend the warranty to two years in the EU.",
+   "exampleZh": "我们在欧盟把保修延长到两年。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Send out the pre-read",
+   "meaning": "发会前阅读材料",
+   "example": "I'll send out the pre-read two days before the meeting.",
+   "exampleZh": "我会在会前两天发阅读材料。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Take ownership of something",
+   "meaning": "对某事负责",
+   "example": "Please take ownership of the pricing analysis.",
+   "exampleZh": "请负责定价分析。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Ping someone",
+   "meaning": "（发消息）找某人",
+   "example": "Ping me on Teams if you need anything.",
+   "exampleZh": "有事在 Teams 上找我。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Sanity-check the numbers",
+   "meaning": "快速检查数字是否合理",
+   "example": "Can you sanity-check the numbers before I send them?",
+   "exampleZh": "我发出前你能快速检查下数字合不合理吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Ask about growth opportunities",
+   "meaning": "询问成长机会",
+   "example": "At the end, ask about growth opportunities in the role.",
+   "exampleZh": "最后问问这个岗位的成长机会。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "What does a typical day look like?",
+   "meaning": "典型的一天是怎样的？",
+   "example": "What does a typical day look like for the finance BP?",
+   "exampleZh": "财务 BP 的典型一天是怎样的？",
+   "usage": "面试反问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "A typical day involves ...",
+   "meaning": "典型的一天包括……",
+   "example": "A typical day involves meetings with product and some modeling.",
+   "exampleZh": "典型的一天包括和产品开会以及做建模。",
+   "usage": "描述日常工作"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Daily Communication",
+   "pattern": "Sorry, could you repeat that?",
+   "meaning": "抱歉，能再说一遍吗？",
+   "example": "Sorry, could you repeat that? The line was bad.",
+   "exampleZh": "抱歉，能再说一遍吗？信号不好。",
+   "usage": "没听清"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "If you ask me, ...",
+   "meaning": "要我说，……",
+   "example": "If you ask me, the price is the real problem.",
+   "exampleZh": "要我说，真正的问题是价格。",
+   "usage": "表达个人看法"
+  }
+ ]
+}

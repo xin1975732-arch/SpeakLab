@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-03",
+ "generatedAt": "2026-12-10T08:17:56.476Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Report segment results",
+   "meaning": "报告分部业绩",
+   "example": "We report segment results for hardware and services.",
+   "exampleZh": "我们分别报告硬件和服务的分部业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Factor in seasonality",
+   "meaning": "考虑季节性",
+   "example": "Factor in seasonality; Q4 is always our biggest quarter.",
+   "exampleZh": "要考虑季节性，四季度总是最大。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Avoid cost overruns",
+   "meaning": "避免成本超支",
+   "example": "Weekly tracking helps avoid cost overruns on the project.",
+   "exampleZh": "每周跟踪有助于避免项目超支。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Collect on time",
+   "meaning": "按时收款",
+   "example": "Only 70% of customers paid on time last month.",
+   "exampleZh": "上月只有 70% 的客户按时付款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Analyze the margin bridge",
+   "meaning": "分析毛利桥",
+   "example": "Let's analyze the margin bridge from last year to this year.",
+   "exampleZh": "分析一下从去年到今年的毛利桥。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Capture photos with a voice command",
+   "meaning": "用语音拍照",
+   "example": "You can capture photos with a voice command.",
+   "exampleZh": "你可以用语音指令拍照。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Price for value",
+   "meaning": "按价值定价",
+   "example": "We price for value, not cost plus.",
+   "exampleZh": "我们按价值而不是成本加成定价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Run growth experiments",
+   "meaning": "做增长实验",
+   "example": "We run three growth experiments every month.",
+   "exampleZh": "我们每月做三个增长实验。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Expand the ecosystem",
+   "meaning": "扩展生态",
+   "example": "New apps expand the ecosystem around the device.",
+   "exampleZh": "新应用扩展了设备周边的生态。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Slash prices",
+   "meaning": "大幅降价",
+   "example": "Competitors slashed prices after the holidays.",
+   "exampleZh": "节后竞争对手大幅降价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Present a recommendation",
+   "meaning": "提出建议方案",
+   "example": "I'll present a recommendation at the end.",
+   "exampleZh": "最后我会提出建议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Clear up a misunderstanding",
+   "meaning": "消除误会",
+   "example": "Let's have a quick call to clear up the misunderstanding.",
+   "exampleZh": "我们快速通个电话消除误会。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Catch someone at a bad time",
+   "meaning": "赶上别人不方便的时候",
+   "example": "Did I catch you at a bad time?",
+   "exampleZh": "我是不是打扰你了？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Test the assumption",
+   "meaning": "检验假设",
+   "example": "Before scaling, test the assumption with a small pilot.",
+   "exampleZh": "扩大之前，先用小试点检验假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Stand your ground",
+   "meaning": "坚持立场",
+   "example": "Stand your ground on quality; it's not negotiable.",
+   "exampleZh": "在质量上坚持立场，这没商量。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Is now a good time?",
+   "meaning": "现在方便吗？",
+   "example": "Hi Anna, is now a good time to talk?",
+   "exampleZh": "Anna，现在方便聊吗？",
+   "usage": "开始对话前确认"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Give me five minutes.",
+   "meaning": "给我五分钟。",
+   "example": "Give me five minutes, I'm finishing an email.",
+   "exampleZh": "给我五分钟，我在写完一封邮件。",
+   "usage": "请对方稍等"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "The way I'd approach it is ...",
+   "meaning": "我会这样处理……",
+   "example": "The way I'd approach it is to start with the biggest customers.",
+   "exampleZh": "我会从最大的客户入手。",
+   "usage": "提出方法"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "So we're agreed on ...",
+   "meaning": "那我们在……上达成一致了",
+   "example": "So we're agreed on the March launch.",
+   "exampleZh": "那我们就三月发布达成一致了。",
+   "usage": "确认共识"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-04",
+ "generatedAt": "2026-12-10T08:17:56.548Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Classify the expense",
+   "meaning": "对费用进行分类",
+   "example": "Should we classify the expense as R&D or marketing?",
+   "exampleZh": "这笔费用应该归为研发还是市场？",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Lock the budget",
+   "meaning": "锁定预算",
+   "example": "Once we lock the budget, changes need CFO approval.",
+   "exampleZh": "预算锁定后，修改需要 CFO 批准。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Present the variance waterfall",
+   "meaning": "展示差异瀑布图",
+   "example": "A variance waterfall makes the story easy to follow.",
+   "exampleZh": "差异瀑布图让逻辑一目了然。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Drive accountability",
+   "meaning": "推动问责",
+   "example": "Monthly reviews drive accountability for the targets.",
+   "exampleZh": "月度复盘推动对目标的问责。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Standardize the components",
+   "meaning": "统一元器件",
+   "example": "Standardizing the components across models cut costs.",
+   "exampleZh": "各型号统一元器件后降低了成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Ship with more memory",
+   "meaning": "配更大内存出货",
+   "example": "The pro model ships with more memory for AI tasks.",
+   "exampleZh": "专业版配更大内存出货，用于 AI 任务。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Create a bundle offer",
+   "meaning": "打造套餐优惠",
+   "example": "We created a bundle offer of glasses plus one year of service.",
+   "exampleZh": "我们推出眼镜加一年服务的套餐。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Calculate gross margin on services",
+   "meaning": "计算服务毛利",
+   "example": "Gross margin on services is above 70%.",
+   "exampleZh": "服务毛利超过 70%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Drive footfall to stores",
+   "meaning": "为门店引流",
+   "example": "The launch event drove footfall to stores.",
+   "exampleZh": "发布活动给门店带来了客流。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Increase session length",
+   "meaning": "增加使用时长",
+   "example": "New features increased session length by 20%.",
+   "exampleZh": "新功能让使用时长增加了 20%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Let someone finish",
+   "meaning": "让人说完",
+   "example": "Please let her finish, then you can respond.",
+   "exampleZh": "请让她说完，你再回应。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Get on the same page",
+   "meaning": "统一认识",
+   "example": "Let's get on the same page about what \"launch\" means.",
+   "exampleZh": "我们先统一“发布”是什么意思。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a lot going on",
+   "meaning": "事情很多",
+   "example": "I have a lot going on this week, but I'll send it Friday.",
+   "exampleZh": "我这周事很多，但周五会发给你。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Explore the alternatives",
+   "meaning": "探索替代方案",
+   "example": "Let's explore the alternatives before signing.",
+   "exampleZh": "签之前我们先看看替代方案。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Prepare questions for the interviewer",
+   "meaning": "为面试官准备问题",
+   "example": "Always prepare questions for the interviewer.",
+   "exampleZh": "一定要为面试官准备问题。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Could you elaborate on ...?",
+   "meaning": "你能详细说说……吗？",
+   "example": "Could you elaborate on the risks in the supply chain?",
+   "exampleZh": "你能详细说说供应链的风险吗？",
+   "usage": "正式场合追问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Sure. Basically, ...",
+   "meaning": "当然。基本上……",
+   "example": "Sure. Basically, we rely on one supplier for the display.",
+   "exampleZh": "当然。基本上我们显示屏只靠一家供应商。",
+   "usage": "展开解释"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Negotiation",
+   "pattern": "Let's see what we can do.",
+   "meaning": "我们看看能做些什么。",
+   "example": "I can't promise, but let's see what we can do.",
+   "exampleZh": "不能保证，但我们看看能做什么。",
+   "usage": "不拒绝也不承诺"
+  }
+ ]
+}

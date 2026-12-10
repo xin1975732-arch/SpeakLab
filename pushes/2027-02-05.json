@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-05",
+ "generatedAt": "2026-12-10T08:17:56.612Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the cash flow statement",
+   "meaning": "编制现金流量表",
+   "example": "We prepare the cash flow statement using the indirect method.",
+   "exampleZh": "我们用间接法编制现金流量表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Reflect the latest trends",
+   "meaning": "反映最新趋势",
+   "example": "The new forecast should reflect the latest trends in demand.",
+   "exampleZh": "新预测应反映最新的需求趋势。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Release a payment",
+   "meaning": "放款、批准付款",
+   "example": "I can't release the payment without a purchase order.",
+   "exampleZh": "没有采购订单我不能放款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Review the pricing strategy",
+   "meaning": "审视定价策略",
+   "example": "We review the pricing strategy every quarter.",
+   "exampleZh": "我们每季度审视定价策略。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Shift spend to variable costs",
+   "meaning": "把开支转为变动成本",
+   "example": "Using cloud services shifts spend to variable costs.",
+   "exampleZh": "用云服务把开支变成变动成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Win over early adopters",
+   "meaning": "赢得早期用户",
+   "example": "The first model won over early adopters but not the mass market.",
+   "exampleZh": "第一代赢得了早期用户，但没赢得大众市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Reduce power consumption",
+   "meaning": "降低功耗",
+   "example": "The new chip reduces power consumption by 30%.",
+   "exampleZh": "新芯片功耗降低 30%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Grow the active seller base",
+   "meaning": "扩大活跃卖家数",
+   "example": "We grew the active seller base by 25%.",
+   "exampleZh": "我们的活跃卖家数增长了 25%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Drive volume",
+   "meaning": "带动销量",
+   "example": "A lower price will drive volume but cut margin.",
+   "exampleZh": "降价会带动销量但压缩利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Expand distribution",
+   "meaning": "扩大分销",
+   "example": "We'll expand distribution to electronics chains.",
+   "exampleZh": "我们会把分销扩大到电器连锁。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep the discussion focused",
+   "meaning": "保持讨论聚焦",
+   "example": "Let's keep the discussion focused on Q1.",
+   "exampleZh": "讨论聚焦在一季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Coordinate with the regions",
+   "meaning": "与各区域协调",
+   "example": "I'll coordinate with the regions on the forecast.",
+   "exampleZh": "我来与各区域协调预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Wish someone a good trip",
+   "meaning": "祝某人旅途愉快",
+   "example": "Have a safe trip to Shenzhen!",
+   "exampleZh": "去深圳一路平安！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Draw up a proposal",
+   "meaning": "起草方案",
+   "example": "We'll draw up a proposal and send it next week.",
+   "exampleZh": "我们起草方案下周发出。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Turn the situation around",
+   "meaning": "扭转局面",
+   "example": "A new channel helped turn the situation around.",
+   "exampleZh": "新渠道帮助扭转了局面。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "How's it going with ...?",
+   "meaning": "……进展怎样？",
+   "example": "How's it going with the new hire?",
+   "exampleZh": "新同事那边怎样？",
+   "usage": "轻松问进展"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "So far so good.",
+   "meaning": "目前为止还不错。",
+   "example": "So far so good, she's learning fast.",
+   "exampleZh": "目前还不错，她学得很快。",
+   "usage": "简短积极回答"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Off the record, ...",
+   "meaning": "私下说，……",
+   "example": "Off the record, I think the target is too high.",
+   "exampleZh": "私下说，我觉得目标太高了。",
+   "usage": "非正式表达观点"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "On another note, ...",
+   "meaning": "另外，……",
+   "example": "On another note, the office will close early Friday.",
+   "exampleZh": "另外，周五办公室提前关门。",
+   "usage": "切换到无关话题"
+  }
+ ]
+}

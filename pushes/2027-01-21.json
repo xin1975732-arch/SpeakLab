@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-21",
+ "generatedAt": "2026-12-10T08:14:44.088Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Disclose a subsequent event",
+   "meaning": "披露期后事项",
+   "example": "The supplier bankruptcy is a subsequent event we must disclose.",
+   "exampleZh": "供应商破产是我们必须披露的期后事项。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Align the forecast with sales",
+   "meaning": "与销售对齐预测",
+   "example": "We align the forecast with sales every Thursday.",
+   "exampleZh": "我们每周四与销售对齐预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce scrap",
+   "meaning": "减少废料",
+   "example": "Better tooling helped reduce scrap by 30%.",
+   "exampleZh": "更好的模具让废料减少了 30%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Translate strategy into numbers",
+   "meaning": "把战略转化为数字",
+   "example": "Finance translates strategy into numbers the teams can track.",
+   "exampleZh": "财务把战略转化成团队可跟踪的数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Break out the one-off items",
+   "meaning": "单独列出一次性项目",
+   "example": "Break out the one-off items so the trend is clear.",
+   "exampleZh": "把一次性项目单列，趋势才清楚。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Launch a limited edition",
+   "meaning": "推出限量版",
+   "example": "We launched a limited edition in collaboration with a designer.",
+   "exampleZh": "我们和设计师合作推出了限量版。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Increase seats per account",
+   "meaning": "增加每个客户的席位数",
+   "example": "The team plan helped increase seats per account.",
+   "exampleZh": "团队套餐帮助增加了每个客户的席位。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Offer a student discount",
+   "meaning": "提供学生折扣",
+   "example": "We offer a student discount to grow among young users.",
+   "exampleZh": "我们提供学生折扣来扩大年轻用户群。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Overlay information on the real world",
+   "meaning": "在现实画面上叠加信息",
+   "example": "AR glasses overlay information on the real world.",
+   "exampleZh": "AR 眼镜在现实世界上叠加信息。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Reduce acquisition cost through SEO",
+   "meaning": "通过 SEO 降低获客成本",
+   "example": "Good content reduced our acquisition cost through SEO.",
+   "exampleZh": "好的内容让我们通过 SEO 降低了获客成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Make a decision on the spot",
+   "meaning": "当场决定",
+   "example": "We don't need to make a decision on the spot.",
+   "exampleZh": "我们不必当场决定。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Lend a hand",
+   "meaning": "帮一把",
+   "example": "Ops lent a hand with the inventory count.",
+   "exampleZh": "运营部帮忙一起盘了库存。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a quick word",
+   "meaning": "简单说两句",
+   "example": "Can I have a quick word with you after the meeting?",
+   "exampleZh": "会后能和你简单说两句吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Call someone's bluff",
+   "meaning": "揭穿对方虚张声势",
+   "example": "They threatened to switch suppliers, so we called their bluff.",
+   "exampleZh": "他们威胁换供应商，我们就看他们敢不敢。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Talk about your weaknesses",
+   "meaning": "谈谈你的弱点",
+   "example": "When you talk about your weaknesses, show how you're improving.",
+   "exampleZh": "谈弱点时要说明你怎么在改进。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "How does this affect ...?",
+   "meaning": "这对……有什么影响？",
+   "example": "How does this affect our Q2 forecast?",
+   "exampleZh": "这对二季度预测有什么影响？",
+   "usage": "追问影响"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "The impact on ... is limited because ...",
+   "meaning": "对……的影响有限，因为……",
+   "example": "The impact on margin is limited because it's a small SKU.",
+   "exampleZh": "对毛利影响有限，因为是个小 SKU。",
+   "usage": "解释影响"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Negotiation",
+   "pattern": "I'm afraid that won't work for us.",
+   "meaning": "恐怕这对我们不行。",
+   "example": "I'm afraid that won't work for us; our budget is fixed.",
+   "exampleZh": "恐怕不行，我们预算是固定的。",
+   "usage": "礼貌拒绝"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Coming back to ...",
+   "meaning": "回到……",
+   "example": "Coming back to the pricing question, what's our position?",
+   "exampleZh": "回到定价问题，我们的立场是什么？",
+   "usage": "把讨论拉回"
+  }
+ ]
+}

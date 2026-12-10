@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-14",
+ "generatedAt": "2026-12-10T08:14:43.846Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Restate prior periods",
+   "meaning": "重述以前期间",
+   "example": "After the policy change, we had to restate prior periods for comparability.",
+   "exampleZh": "政策变更后，为了可比性我们重述了以前期间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Agree top-down targets",
+   "meaning": "确定自上而下的目标",
+   "example": "The board agreed top-down targets before regions submitted their plans.",
+   "exampleZh": "在各区域提交计划前，董事会先定了自上而下的目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Compare against last forecast",
+   "meaning": "与上一版预测比较",
+   "example": "Compared against last forecast, revenue is up 2%.",
+   "exampleZh": "和上一版预测比，收入高 2%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Calculate the payback",
+   "meaning": "计算回收期",
+   "example": "Let's calculate the payback on the new production line.",
+   "exampleZh": "算一下新产线的回收期。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Freeze hiring",
+   "meaning": "冻结招聘",
+   "example": "We'll freeze hiring until the Q1 numbers are in.",
+   "exampleZh": "一季度数字出来前冻结招聘。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Show turn-by-turn directions",
+   "meaning": "显示逐向导航",
+   "example": "The display can show turn-by-turn directions while you walk.",
+   "exampleZh": "走路时显示屏可以显示逐向导航。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Subsidize the hardware",
+   "meaning": "补贴硬件",
+   "example": "We subsidize the hardware and make money on services.",
+   "exampleZh": "我们补贴硬件，靠服务赚钱。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Lower the churn among SMB customers",
+   "meaning": "降低中小客户流失",
+   "example": "Annual contracts helped lower the churn among SMB customers.",
+   "exampleZh": "年度合同帮助降低了中小客户的流失。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Optimize the funnel",
+   "meaning": "优化转化漏斗",
+   "example": "We optimized the funnel and doubled trial sign-ups.",
+   "exampleZh": "我们优化了漏斗，试用注册翻倍。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Pass certification",
+   "meaning": "通过认证",
+   "example": "The device must pass certification before shipping to the EU.",
+   "exampleZh": "设备运往欧盟前必须通过认证。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Recap the last meeting",
+   "meaning": "回顾上次会议",
+   "example": "Let me quickly recap the last meeting before we start.",
+   "exampleZh": "开始前我简单回顾一下上次会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Reach out to someone",
+   "meaning": "联系某人",
+   "example": "I'll reach out to the tax team about the transfer pricing.",
+   "exampleZh": "我去联系税务团队问转移定价的事。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Sleep on it",
+   "meaning": "考虑一晚再决定",
+   "example": "It's a big decision; let me sleep on it.",
+   "exampleZh": "这是个大决定，让我考虑一晚。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Run the numbers",
+   "meaning": "算一算",
+   "example": "Let me run the numbers before we commit to the discount.",
+   "exampleZh": "承诺折扣前我先算一下。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Make a concession",
+   "meaning": "做出让步",
+   "example": "If we make a concession on price, we need longer commitment.",
+   "exampleZh": "如果价格上让步，我们需要更长的承诺期。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Negotiation",
+   "pattern": "What flexibility do you have on ...?",
+   "meaning": "你们在……上有多少灵活度？",
+   "example": "What flexibility do you have on delivery dates?",
+   "exampleZh": "交期上你们有多少灵活度？",
+   "usage": "探对方底线的常用问法"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Negotiation",
+   "pattern": "We could consider ... if ...",
+   "meaning": "如果……，我们可以考虑……",
+   "example": "We could consider a lower price if you commit to two years.",
+   "exampleZh": "如果承诺两年，我们可以考虑降价。",
+   "usage": "有条件的让步"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Are you saying that ...?",
+   "meaning": "你的意思是……吗？",
+   "example": "Are you saying that the launch could slip to May?",
+   "exampleZh": "你的意思是发布可能推到五月？",
+   "usage": "确认对方隐含意思"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Daily Communication",
+   "pattern": "By the way, ...",
+   "meaning": "顺便说一下，……",
+   "example": "By the way, did you see the new price list?",
+   "exampleZh": "顺便问一下，你看到新价目表了吗？",
+   "usage": "自然地换话题"
+  }
+ ]
+}

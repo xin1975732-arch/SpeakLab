@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-02",
+ "generatedAt": "2026-12-10T08:17:56.419Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the tax provision",
+   "meaning": "准备所得税计提",
+   "example": "Tax will prepare the tax provision for the year-end accounts.",
+   "exampleZh": "税务会为年报准备所得税计提。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Use last year as a baseline",
+   "meaning": "以去年为基准",
+   "example": "We use last year as a baseline and adjust for known changes.",
+   "exampleZh": "我们以去年为基准，再按已知变化调整。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Improve return on capital",
+   "meaning": "提高资本回报率",
+   "example": "Selling the idle factory will improve return on capital.",
+   "exampleZh": "卖掉闲置工厂会提高资本回报率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Prepare the leader for the board",
+   "meaning": "帮负责人准备董事会",
+   "example": "I help the business leader prepare for the board meeting.",
+   "exampleZh": "我帮业务负责人准备董事会会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Reconcile forecast to actuals",
+   "meaning": "将预测与实际核对",
+   "example": "Reconcile forecast to actuals and note what you learned.",
+   "exampleZh": "把预测和实际核对，并记录经验。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Win a design award",
+   "meaning": "获得设计奖",
+   "example": "The headset won a design award in Germany.",
+   "exampleZh": "这款头戴设备在德国获得了设计奖。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Capture more value",
+   "meaning": "获取更多价值",
+   "example": "By selling direct, we capture more value per device.",
+   "exampleZh": "通过直销，我们每台设备能获取更多价值。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track logo churn",
+   "meaning": "跟踪客户数流失",
+   "example": "Logo churn counts customers lost, not revenue lost.",
+   "exampleZh": "客户数流失统计流失客户数而非收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Adjust to different face shapes",
+   "meaning": "适配不同脸型",
+   "example": "The frame adjusts to different face shapes.",
+   "exampleZh": "镜框能适配不同脸型。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run thermal tests",
+   "meaning": "做散热测试",
+   "example": "We run thermal tests in a 40-degree room.",
+   "exampleZh": "我们在 40 度的房间里做散热测试。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Take turns speaking",
+   "meaning": "轮流发言",
+   "example": "Let's take turns speaking so everyone gets heard.",
+   "exampleZh": "我们轮流发言，让每个人都被听到。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Bridge two teams",
+   "meaning": "在两个团队间搭桥",
+   "example": "As BP, I often bridge the product and sales teams.",
+   "exampleZh": "作为 BP，我常在产品和销售之间搭桥。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Bump into someone",
+   "meaning": "偶遇某人",
+   "example": "I bumped into the CFO in the elevator.",
+   "exampleZh": "我在电梯里碰到了 CFO。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Hold out for a better offer",
+   "meaning": "坚持等更好的报价",
+   "example": "We'll hold out for a better offer from the second supplier.",
+   "exampleZh": "我们会坚持等第二家供应商更好的报价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Use the STAR method",
+   "meaning": "用 STAR 法则回答",
+   "example": "Use the STAR method: situation, task, action, result.",
+   "exampleZh": "用 STAR 法则：情境、任务、行动、结果。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Can you give me an example of ...?",
+   "meaning": "你能举一个……的例子吗？",
+   "example": "Can you give me an example of influencing a decision?",
+   "exampleZh": "能举个你影响决策的例子吗？",
+   "usage": "行为面试问法"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "Sure. In my last role, ...",
+   "meaning": "当然。在我上一份工作中……",
+   "example": "Sure. In my last role, I convinced sales to drop a discount.",
+   "exampleZh": "当然。上一份工作里我说服销售取消了一个折扣。",
+   "usage": "开启 STAR 回答"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "That's really helpful, thanks.",
+   "meaning": "这非常有帮助，谢谢。",
+   "example": "That's really helpful, thanks for the context.",
+   "exampleZh": "很有帮助，谢谢你的背景信息。",
+   "usage": "表达感谢"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Business Meetings",
+   "pattern": "Which version are we looking at?",
+   "meaning": "我们看的是哪个版本？",
+   "example": "Sorry, which version are we looking at?",
+   "exampleZh": "抱歉，我们看的是哪个版本？",
+   "usage": "避免对着错版本讨论"
+  }
+ ]
+}

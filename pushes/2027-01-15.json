@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-15",
+ "generatedAt": "2026-12-10T08:14:43.894Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Issue the flash report",
+   "meaning": "发布快报",
+   "example": "We issue the flash report on working day three.",
+   "exampleZh": "我们在第三个工作日发布快报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Challenge the budget submissions",
+   "meaning": "质询预算申报",
+   "example": "Finance will challenge the budget submissions line by line.",
+   "exampleZh": "财务会逐行质询预算申报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Draw down the credit facility",
+   "meaning": "提用信贷额度",
+   "example": "We may need to draw down the credit facility in Q2.",
+   "exampleZh": "二季度我们可能需要提用信贷额度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Coach managers on the numbers",
+   "meaning": "辅导经理们理解数字",
+   "example": "Part of my job is to coach managers on the numbers.",
+   "exampleZh": "我的部分工作是辅导经理理解数字。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Flag a red flag early",
+   "meaning": "及早示警",
+   "example": "If sell-through slows, flag it early, not at month-end.",
+   "exampleZh": "如果动销放缓，要早点预警，不要等到月底。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Recall a product",
+   "meaning": "召回产品",
+   "example": "We had to recall a product because of a charging defect.",
+   "exampleZh": "因为充电缺陷我们不得不召回一款产品。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Charge a commission",
+   "meaning": "收取佣金",
+   "example": "The marketplace charges a commission of 12% on each sale.",
+   "exampleZh": "平台每笔交易收 12% 佣金。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Increase the price for new subscribers",
+   "meaning": "对新订阅用户提价",
+   "example": "We'll increase the price for new subscribers only.",
+   "exampleZh": "我们只对新订阅用户提价。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Improve the yield",
+   "meaning": "提高良率",
+   "example": "Improving the yield from 85% to 95% saves us a dollar per unit.",
+   "exampleZh": "良率从 85% 提到 95% 每台能省一美元。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Record a voice memo",
+   "meaning": "录制语音备忘",
+   "example": "You can record a voice memo by tapping the temple.",
+   "exampleZh": "轻点镜腿就能录语音备忘。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Wrap things up",
+   "meaning": "收尾",
+   "example": "Let's wrap things up; we have five minutes left.",
+   "exampleZh": "还剩五分钟，我们收尾吧。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Join forces",
+   "meaning": "联手",
+   "example": "Sales and finance joined forces to clean up the pipeline.",
+   "exampleZh": "销售和财务联手清理了商机池。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a good one",
+   "meaning": "祝你愉快（道别）",
+   "example": "Thanks for the help. Have a good one!",
+   "exampleZh": "谢谢帮忙，祝你愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Come to a conclusion",
+   "meaning": "得出结论",
+   "example": "We can't come to a conclusion without the cost data.",
+   "exampleZh": "没有成本数据我们得不出结论。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Explain a gap in your CV",
+   "meaning": "解释简历空档",
+   "example": "Be honest when you explain a gap in your CV.",
+   "exampleZh": "解释简历空档时要坦诚。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Any plans for the weekend?",
+   "meaning": "周末有什么安排？",
+   "example": "Any plans for the weekend?",
+   "exampleZh": "周末有什么安排吗？",
+   "usage": "周五寒暄"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Not much, probably just ...",
+   "meaning": "没什么，大概就是……",
+   "example": "Not much, probably just catching up on sleep.",
+   "exampleZh": "没什么，大概就是补觉。",
+   "usage": "回答寒暄"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "Sounds like a plan.",
+   "meaning": "听起来不错，就这么办。",
+   "example": "Draft by Monday, review on Tuesday? Sounds like a plan.",
+   "exampleZh": "周一出稿周二审？就这么办。",
+   "usage": "同意安排"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "So next steps are ...",
+   "meaning": "那下一步是……",
+   "example": "So next steps are: I'll update the model and send it Monday.",
+   "exampleZh": "下一步是：我更新模型，周一发出。",
+   "usage": "结束讨论"
+  }
+ ]
+}

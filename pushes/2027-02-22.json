@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-22",
+ "generatedAt": "2026-12-10T08:17:57.293Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Present to the audit committee",
+   "meaning": "向审计委员会汇报",
+   "example": "The CFO will present to the audit committee on Friday.",
+   "exampleZh": "CFO 周五向审计委员会汇报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Set the forecast cadence",
+   "meaning": "设定预测节奏",
+   "example": "We set the forecast cadence to monthly.",
+   "exampleZh": "我们把预测节奏定为每月。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Re-bid the contract",
+   "meaning": "重新招标",
+   "example": "We'll re-bid the logistics contract this year.",
+   "exampleZh": "今年我们会重新招标物流合同。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Join the leadership meeting",
+   "meaning": "参加管理层会议",
+   "example": "As BP, I join the leadership meeting every week.",
+   "exampleZh": "作为 BP，我每周参加管理层会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Reduce days inventory outstanding",
+   "meaning": "降低存货周转天数",
+   "example": "We reduced days inventory outstanding from 60 to 45.",
+   "exampleZh": "我们把存货周转天数从 60 降到 45。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Prepare for MWC",
+   "meaning": "为 MWC（世界移动通信大会）做准备",
+   "example": "The team is preparing for MWC in Barcelona.",
+   "exampleZh": "团队在为巴塞罗那 MWC 做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Generate media coverage",
+   "meaning": "获得媒体报道",
+   "example": "The demo generated media coverage in 20 countries.",
+   "exampleZh": "演示在 20 个国家获得了媒体报道。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track trial-to-paid conversion",
+   "meaning": "跟踪试用转付费率",
+   "example": "We track trial-to-paid conversion daily.",
+   "exampleZh": "我们每天跟踪试用转付费率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Introduce a cheaper tier",
+   "meaning": "推出更便宜的档位",
+   "example": "We introduced a cheaper tier for students.",
+   "exampleZh": "我们为学生推出了更便宜的档位。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Scale customer support",
+   "meaning": "扩大客服能力",
+   "example": "AI chat helps us scale customer support.",
+   "exampleZh": "AI 聊天帮我们扩大客服能力。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Share an update",
+   "meaning": "分享进展",
+   "example": "Let me share an update on the supplier talks.",
+   "exampleZh": "我分享一下供应商谈判的进展。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Avoid working in silos",
+   "meaning": "避免各自为政",
+   "example": "Avoid working in silos; share the forecast early.",
+   "exampleZh": "避免各自为政，尽早分享预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Touch base later",
+   "meaning": "稍后再碰一下",
+   "example": "Let's touch base later today.",
+   "exampleZh": "今天晚些时候再碰一下。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Trade off price and volume",
+   "meaning": "用价格换销量",
+   "example": "We can trade off price and volume.",
+   "exampleZh": "我们可以在价格和量之间做交换。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Brainstorm ideas",
+   "meaning": "头脑风暴",
+   "example": "Let's brainstorm ideas to cut freight costs.",
+   "exampleZh": "我们头脑风暴降运费的办法。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Does anyone have anything to add?",
+   "meaning": "还有人要补充吗？",
+   "example": "Before we close, does anyone have anything to add?",
+   "exampleZh": "结束前还有人要补充吗？",
+   "usage": "结束前征询"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Just one thing: ...",
+   "meaning": "就一点：……",
+   "example": "Just one thing: please send your numbers by Wednesday.",
+   "exampleZh": "就一点：请周三前发数字。",
+   "usage": "补充一点"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "What if we ...?",
+   "meaning": "要是我们……呢？",
+   "example": "What if we shipped by rail instead of air?",
+   "exampleZh": "要是我们用铁路代替空运呢？",
+   "usage": "提出设想"
+  }
+ ]
+}

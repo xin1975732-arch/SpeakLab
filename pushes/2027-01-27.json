@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-27",
+ "generatedAt": "2026-12-10T08:14:44.288Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Reconcile intercompany balances",
+   "meaning": "核对关联方往来",
+   "example": "Every month we reconcile intercompany balances before consolidation.",
+   "exampleZh": "每月合并前我们核对关联方往来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Commit to the forecast",
+   "meaning": "对预测做出承诺",
+   "example": "Sales must commit to the forecast by the 5th.",
+   "exampleZh": "销售须在 5 号前对预测做出承诺。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Understand the run rate",
+   "meaning": "了解当前运行速率",
+   "example": "Let's understand the run rate before projecting the full year.",
+   "exampleZh": "先了解当前运行速率，再预测全年。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Influence the roadmap",
+   "meaning": "影响产品路线图",
+   "example": "Finance input can influence the roadmap toward profitable features.",
+   "exampleZh": "财务意见可以把路线图引向能赚钱的功能。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Track spending against commitments",
+   "meaning": "按承诺跟踪支出",
+   "example": "We track spending against commitments, not just invoices.",
+   "exampleZh": "我们按承诺额而不只是发票跟踪支出。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run a pilot production",
+   "meaning": "试产",
+   "example": "We'll run a pilot production of 500 units in February.",
+   "exampleZh": "二月我们会试产 500 台。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Analyze the cohort curves",
+   "meaning": "分析批次曲线",
+   "example": "Analyzing the cohort curves shows retention is improving.",
+   "exampleZh": "分析批次曲线显示留存在改善。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Introduce usage-based pricing",
+   "meaning": "引入按用量计费",
+   "example": "We may introduce usage-based pricing for AI features.",
+   "exampleZh": "我们可能对 AI 功能引入按用量计费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Go head-to-head with competitors",
+   "meaning": "与竞品正面交锋",
+   "example": "Our new phone goes head-to-head with the market leader.",
+   "exampleZh": "我们的新手机与市场领导者正面竞争。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Retain users past day 30",
+   "meaning": "把用户留到 30 天以后",
+   "example": "Our goal is to retain 60% of users past day 30.",
+   "exampleZh": "我们的目标是 60% 的用户 30 天后仍留存。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Raise your hand",
+   "meaning": "举手（发言）",
+   "example": "If you have a question, raise your hand in the chat.",
+   "exampleZh": "有问题请在聊天框举手。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Agree on the definitions",
+   "meaning": "统一口径",
+   "example": "Before we compare reports, let's agree on the definitions.",
+   "exampleZh": "比较报表前先统一口径。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Get the hang of something",
+   "meaning": "掌握窍门",
+   "example": "I'm getting the hang of the new BI tool.",
+   "exampleZh": "我开始掌握新 BI 工具的用法了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Fix it for good",
+   "meaning": "彻底解决",
+   "example": "Let's fix it for good instead of patching it every month.",
+   "exampleZh": "我们彻底解决，别每月打补丁。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Leave the door open",
+   "meaning": "留有余地",
+   "example": "We said no for now but left the door open for next year.",
+   "exampleZh": "我们暂时拒绝了，但为明年留了余地。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "How do you define ...?",
+   "meaning": "你们怎么定义……？",
+   "example": "How do you define an active user?",
+   "exampleZh": "你们怎么定义活跃用户？",
+   "usage": "统一口径"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "We define it as ...",
+   "meaning": "我们把它定义为……",
+   "example": "We define it as someone who opens the app weekly.",
+   "exampleZh": "我们定义为每周打开 App 的用户。",
+   "usage": "解释口径"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "Fair point, but ...",
+   "meaning": "有道理，但是……",
+   "example": "Fair point, but the sample is small.",
+   "exampleZh": "有道理，但样本太小。",
+   "usage": "部分认同"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "To wrap up, ...",
+   "meaning": "最后总结一下，……",
+   "example": "To wrap up, we're on track except for margin.",
+   "exampleZh": "最后总结：除毛利外都在正轨。",
+   "usage": "结束发言"
+  }
+ ]
+}

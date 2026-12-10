@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-01-19",
+ "generatedAt": "2026-12-10T08:14:43.993Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the audit schedules",
+   "meaning": "准备审计明细表",
+   "example": "We prepare the audit schedules before the auditors arrive.",
+   "exampleZh": "审计师到之前我们准备好审计明细表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Model the impact of a price cut",
+   "meaning": "测算降价的影响",
+   "example": "Let's model the impact of a price cut on volume and margin.",
+   "exampleZh": "测算一下降价对销量和毛利的影响。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Monitor daily cash",
+   "meaning": "监控每日现金",
+   "example": "During the restructuring, we monitor daily cash.",
+   "exampleZh": "重组期间我们每天监控现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Help leaders make trade-offs",
+   "meaning": "帮助负责人做取舍",
+   "example": "Good BPs help leaders make trade-offs with clear data.",
+   "exampleZh": "好的 BP 用清晰的数据帮助负责人取舍。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Cut back on consultants",
+   "meaning": "减少顾问开支",
+   "example": "We'll cut back on consultants and build skills in-house.",
+   "exampleZh": "我们会减少顾问开支，培养内部能力。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Shrink the battery",
+   "meaning": "缩小电池",
+   "example": "We can't shrink the battery without losing two hours of use.",
+   "exampleZh": "缩小电池就会少两小时续航。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Grow the installed base",
+   "meaning": "扩大装机量",
+   "example": "Every device sold grows the installed base for our services.",
+   "exampleZh": "每卖出一台就扩大了我们服务的装机量。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Convert trials to paid",
+   "meaning": "把试用转为付费",
+   "example": "About 40% of trials convert to paid after 30 days.",
+   "exampleZh": "大约 40% 的试用在 30 天后转为付费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Get rave reviews",
+   "meaning": "获得好评如潮",
+   "example": "The headphones got rave reviews for noise cancelling.",
+   "exampleZh": "这款耳机的降噪获得一片好评。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Target a niche audience",
+   "meaning": "瞄准细分人群",
+   "example": "At first, we target a niche audience of cyclists.",
+   "exampleZh": "一开始我们瞄准骑行者这个细分人群。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Chair the meeting",
+   "meaning": "主持会议",
+   "example": "Can you chair the meeting while I'm travelling?",
+   "exampleZh": "我出差时你能主持会议吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Escalate to leadership",
+   "meaning": "上报给管理层",
+   "example": "If we can't agree, we'll escalate to leadership.",
+   "exampleZh": "如果谈不拢，就上报管理层。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Keep it brief",
+   "meaning": "简明扼要",
+   "example": "Please keep it brief; we only have ten minutes.",
+   "exampleZh": "请简短点，我们只有十分钟。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Weigh the risks",
+   "meaning": "权衡风险",
+   "example": "Let's weigh the risks before we change suppliers.",
+   "exampleZh": "换供应商前我们先权衡风险。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Describe a challenging project",
+   "meaning": "描述一个有挑战的项目",
+   "example": "Describe a challenging project and what you learned.",
+   "exampleZh": "描述一个有挑战的项目和你的收获。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "What's the biggest challenge facing the team right now?",
+   "meaning": "团队目前最大的挑战是什么？",
+   "example": "What's the biggest challenge facing the team right now?",
+   "exampleZh": "团队现在面临的最大挑战是什么？",
+   "usage": "面试反问的好问题"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "The biggest challenge I faced was ...",
+   "meaning": "我遇到的最大挑战是……",
+   "example": "The biggest challenge I faced was a forecast built on bad data.",
+   "exampleZh": "我遇到的最大挑战是一个基于错误数据的预测。",
+   "usage": "行为题开头"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'm with you on that.",
+   "meaning": "这点我同意你。",
+   "example": "I'm with you on that; the timeline is too tight.",
+   "exampleZh": "这点我同意，时间太紧了。",
+   "usage": "口语表示赞同"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Business Meetings",
+   "pattern": "What do you mean by ...?",
+   "meaning": "你说的……是什么意思？",
+   "example": "What do you mean by \"adjusted margin\"?",
+   "exampleZh": "你说的“调整后毛利”是什么意思？",
+   "usage": "问定义"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-02-16",
+ "generatedAt": "2026-12-10T08:17:57.053Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Recognize an impairment",
+   "meaning": "确认减值",
+   "example": "We recognized an impairment on the old product line.",
+   "exampleZh": "我们对旧产品线确认了减值。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Translate targets into budgets",
+   "meaning": "把目标转化为预算",
+   "example": "We translate targets into budgets for each team.",
+   "exampleZh": "我们把目标转化为每个团队的预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Assess product line profitability",
+   "meaning": "评估产品线盈利能力",
+   "example": "We assess product line profitability twice a year.",
+   "exampleZh": "我们每年评估两次产品线盈利能力。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Spot opportunities in the data",
+   "meaning": "从数据中发现机会",
+   "example": "Good BPs spot opportunities in the data, not just risks.",
+   "exampleZh": "好的 BP 能从数据里发现机会，而不只是风险。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Discuss the root causes",
+   "meaning": "讨论根本原因",
+   "example": "Let's discuss the root causes of the overspend.",
+   "exampleZh": "讨论一下超支的根本原因。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Create a halo effect",
+   "meaning": "产生光环效应",
+   "example": "The flagship creates a halo effect for the whole brand.",
+   "exampleZh": "旗舰产品给整个品牌带来光环效应。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Calculate burn multiple",
+   "meaning": "计算烧钱倍数",
+   "example": "Investors calculate the burn multiple to judge efficiency.",
+   "exampleZh": "投资人算烧钱倍数来判断效率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Convert users to annual plans",
+   "meaning": "把用户转为年付",
+   "example": "We convert users to annual plans with a 20% discount.",
+   "exampleZh": "我们用八折把用户转为年付。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Reduce latency for voice",
+   "meaning": "降低语音延迟",
+   "example": "Local processing reduced latency for voice commands.",
+   "exampleZh": "本地处理降低了语音指令延迟。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Address battery concerns",
+   "meaning": "回应续航担忧",
+   "example": "The new case addresses battery concerns.",
+   "exampleZh": "新的充电盒回应了续航担忧。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Clarify the objective",
+   "meaning": "明确目标",
+   "example": "First, let's clarify the objective of this meeting.",
+   "exampleZh": "首先明确这次会议的目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Build relationships across teams",
+   "meaning": "跨团队建立关系",
+   "example": "Build relationships across teams before you need them.",
+   "exampleZh": "在需要之前就跨团队建立关系。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Fill in for someone",
+   "meaning": "替某人顶班",
+   "example": "Can you fill in for me at the 3 o'clock meeting?",
+   "exampleZh": "三点的会你能替我参加吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Leave something on the table",
+   "meaning": "（谈判中）留下余地/吃亏",
+   "example": "Don't leave money on the table; ask for volume rebates.",
+   "exampleZh": "别白白吃亏，要争取批量返利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Prioritize by impact",
+   "meaning": "按影响排序",
+   "example": "Let's prioritize by impact and effort.",
+   "exampleZh": "按影响和投入来排优先级。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "What's the quickest way to ...?",
+   "meaning": "……最快的办法是什么？",
+   "example": "What's the quickest way to get the data?",
+   "exampleZh": "拿到数据最快的办法是什么？",
+   "usage": "找捷径"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "The easiest option would be to ...",
+   "meaning": "最简单的办法是……",
+   "example": "The easiest option would be to ask IT for an extract.",
+   "exampleZh": "最简单是让 IT 导一份数据。",
+   "usage": "给出方案"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Good to know.",
+   "meaning": "知道了，有用。",
+   "example": "The system is down Friday. — Good to know.",
+   "exampleZh": "周五系统停机。——知道了。",
+   "usage": "接收信息"
+  },
+  {
+   "type": "澄清",
+   "subcategory": "Daily Communication",
+   "pattern": "When do you need it by?",
+   "meaning": "你什么时候要？",
+   "example": "Sure, when do you need it by?",
+   "exampleZh": "好的，你什么时候要？",
+   "usage": "确认截止时间"
+  }
+ ]
+}
