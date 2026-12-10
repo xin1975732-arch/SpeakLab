@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-31",
- "generatedAt": "2026-12-10T08:21:27.258Z",
+ "generatedAt": "2026-12-10T21:25:24.951Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Plan the next generation",
-   "meaning": "规划下一代",
-   "example": "We're planning the next generation for 2028.",
-   "exampleZh": "我们在规划 2028 年的下一代。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Accrue for sales incentives",
+   "meaning": "计提销售激励",
+   "example": "Before we close Q1, make sure we accrue for sales incentives promised to the distributors.",
+   "exampleZh": "关一季度账之前，确保把答应分销商的销售激励计提进去。",
    "chinglish": ""
   },
   {

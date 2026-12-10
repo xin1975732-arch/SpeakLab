@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-04",
- "generatedAt": "2026-12-10T08:17:56.548Z",
+ "generatedAt": "2026-12-10T21:25:21.256Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Increase session length",
-   "meaning": "增加使用时长",
-   "example": "New features increased session length by 20%.",
-   "exampleZh": "新功能让使用时长增加了 20%。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Reach a consensus forecast",
+   "meaning": "达成各部门一致的需求预测",
+   "example": "Sales says 80k and supply chain says 60k; we need to reach a consensus forecast by Friday.",
+   "exampleZh": "销售说八万台，供应链说六万台，我们得在周五前达成一致的预测。",
    "chinglish": ""
   },
   {

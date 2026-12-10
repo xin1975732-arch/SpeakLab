@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-09",
- "generatedAt": "2026-12-10T08:17:56.727Z",
+ "generatedAt": "2026-12-10T21:25:56.638Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Reduce the weight",
-   "meaning": "减轻重量",
-   "example": "Reducing the weight by 10 grams improved comfort.",
-   "exampleZh": "减轻 10 克让佩戴更舒适。",
+   "subcategory": "AI Hardware",
+   "phrase": "Give suppliers a rolling forecast",
+   "meaning": "给供应商提供滚动预测",
+   "example": "We give suppliers a rolling forecast every month, but only the first eight weeks are binding.",
+   "exampleZh": "我们每月给供应商一份滚动预测，但只有前八周是有约束力的。",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-23",
- "generatedAt": "2026-12-10T08:25:56.925Z",
+ "generatedAt": "2026-12-10T21:25:26.583Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Draw crowds at the booth",
-   "meaning": "在展位吸引大批人群",
-   "example": "The live translation demo drew crowds at the booth.",
-   "exampleZh": "实时翻译演示在展位吸引了大批人群。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Walk down the price waterfall",
+   "meaning": "逐层拆解价格瀑布（从标价到实际到手价）",
+   "example": "Let's walk down the price waterfall from list price to pocket price for our top five retailers.",
+   "exampleZh": "我们把前五大零售商从标价到实际到手价的价格瀑布逐层拆一下。",
    "chinglish": ""
   },
   {

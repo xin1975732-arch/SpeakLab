@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-02",
- "generatedAt": "2026-12-10T08:21:19.422Z",
+ "generatedAt": "2026-12-10T21:25:22.993Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Pass the comfort test",
-   "meaning": "通过舒适度测试",
-   "example": "The frame passed the comfort test for eight hours of wear.",
-   "exampleZh": "镜框通过了八小时佩戴的舒适度测试。",
+   "subcategory": "Product Economics",
+   "phrase": "Model the price-down curve",
+   "meaning": "建立产品生命周期内的降价曲线模型",
+   "example": "Once we model the price-down curve, the lifetime margin is lower than the launch margin suggests.",
+   "exampleZh": "把降价曲线建进模型后，整个生命周期的毛利率比上市时看到的要低。",
    "chinglish": ""
   },
   {

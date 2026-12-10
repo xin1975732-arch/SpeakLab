@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-11",
- "generatedAt": "2026-12-10T08:21:20.030Z",
+ "generatedAt": "2026-12-10T21:25:23.652Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -60,11 +60,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Subscription Model",
-   "phrase": "Offer a loyalty discount",
-   "meaning": "提供忠诚度折扣",
-   "example": "We offer a loyalty discount after two years.",
-   "exampleZh": "两年后我们提供忠诚度折扣。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Enforce the minimum advertised price",
+   "meaning": "执行最低广告价（MAP）政策",
+   "example": "If we don't enforce the minimum advertised price, online resellers will undercut our retail partners.",
+   "exampleZh": "如果不执行最低广告价政策，线上经销商会压价抢走零售伙伴的生意。",
    "chinglish": ""
   },
   {

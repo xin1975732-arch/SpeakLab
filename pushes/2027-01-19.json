@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-19",
- "generatedAt": "2026-12-10T08:14:43.993Z",
+ "generatedAt": "2026-12-10T21:25:20.127Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -79,11 +79,11 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Get rave reviews",
-   "meaning": "获得好评如潮",
-   "example": "The headphones got rave reviews for noise cancelling.",
-   "exampleZh": "这款耳机的降噪获得一片好评。",
-   "chinglish": ""
+   "phrase": "Reconcile sell-in and sell-through",
+   "meaning": "核对渠道进货量（sell-in）和终端实际销量（sell-through）",
+   "example": "Before we celebrate the shipment number, let's reconcile sell-in and sell-through for Germany.",
+   "exampleZh": "先别急着庆祝出货数字，我们先把德国的渠道进货量和终端销量核对一下。",
+   "chinglish": "Check the shipping number and selling number"
   },
   {
    "category": "AI & Consumer Electronics",

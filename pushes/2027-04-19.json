@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-19",
- "generatedAt": "2026-12-10T08:25:56.608Z",
+ "generatedAt": "2026-12-10T21:25:26.198Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Test in real-world conditions",
-   "meaning": "在真实场景测试",
-   "example": "We test the glasses in real-world conditions.",
-   "exampleZh": "我们在真实场景测试眼镜。",
+   "subcategory": "AI Hardware",
+   "phrase": "Factor inference costs into pricing",
+   "meaning": "把 AI 推理成本计入定价",
+   "example": "If usage keeps growing, we have to factor inference costs into pricing for the AI subscription.",
+   "exampleZh": "如果使用量继续增长，AI 订阅的定价必须把推理成本考虑进去。",
    "chinglish": ""
   },
   {

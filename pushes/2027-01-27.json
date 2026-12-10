@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-27",
- "generatedAt": "2026-12-10T08:14:44.288Z",
+ "generatedAt": "2026-12-10T21:25:20.707Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -79,10 +79,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Go head-to-head with competitors",
-   "meaning": "与竞品正面交锋",
-   "example": "Our new phone goes head-to-head with the market leader.",
-   "exampleZh": "我们的新手机与市场领导者正面竞争。",
+   "phrase": "Book a return reserve",
+   "meaning": "计提退货准备",
+   "example": "Based on last year's holiday returns, we should book a return reserve of about 6% of Q4 revenue.",
+   "exampleZh": "根据去年节日季的退货情况，我们应按四季度收入的大约 6% 计提退货准备。",
    "chinglish": ""
   },
   {

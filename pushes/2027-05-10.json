@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-05-10",
- "generatedAt": "2026-12-10T08:25:57.867Z",
+ "generatedAt": "2026-12-10T21:25:27.626Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Cross the chasm",
-   "meaning": "跨越鸿沟（从早期用户到大众）",
-   "example": "The new price may help smart glasses cross the chasm.",
-   "exampleZh": "新价格也许能帮智能眼镜跨越鸿沟。",
+   "subcategory": "Product Economics",
+   "phrase": "Review profitability by product line",
+   "meaning": "按产品线复盘盈利能力",
+   "example": "Every quarter we review profitability by product line, and accessories keep subsidizing the headset.",
+   "exampleZh": "我们每季度按产品线复盘盈利能力，结果总是配件在补贴头显。",
    "chinglish": ""
   },
   {

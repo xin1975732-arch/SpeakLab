@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-12",
- "generatedAt": "2026-12-10T08:17:56.922Z",
+ "generatedAt": "2026-12-10T21:25:56.737Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Celebrate a milestone",
-   "meaning": "庆祝里程碑",
-   "example": "We celebrated a milestone of 100,000 users.",
-   "exampleZh": "我们庆祝了 10 万用户的里程碑。",
+   "subcategory": "Product Economics",
+   "phrase": "Reprice the BOM for memory inflation",
+   "meaning": "因内存涨价重新核算 BOM 成本",
+   "example": "Memory prices rose 30% this quarter, so we need to reprice the BOM before the S&OP meeting.",
+   "exampleZh": "这个季度内存涨了 30%，所以我们需要在 S&OP 会议前按涨价重新核算 BOM。",
    "chinglish": ""
   },
   {

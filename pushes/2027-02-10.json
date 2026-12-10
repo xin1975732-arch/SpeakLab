@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-10",
- "generatedAt": "2026-12-10T08:17:56.788Z",
+ "generatedAt": "2026-12-10T21:25:21.663Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Take calls hands-free",
-   "meaning": "免提接电话",
-   "example": "You can take calls hands-free while driving.",
-   "exampleZh": "开车时可以免提接电话。",
+   "subcategory": "AI Hardware",
+   "phrase": "Cancel POs within the cancellation window",
+   "meaning": "在可取消期限内取消采购订单",
+   "example": "If demand softens, we can cancel POs within the cancellation window without a penalty.",
+   "exampleZh": "如果需求走弱，我们可以在可取消期限内取消采购订单而不被罚款。",
    "chinglish": ""
   },
   {

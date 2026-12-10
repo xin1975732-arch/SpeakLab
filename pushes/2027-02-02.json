@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-02",
- "generatedAt": "2026-12-10T08:17:56.419Z",
+ "generatedAt": "2026-12-10T21:25:21.068Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Win a design award",
-   "meaning": "获得设计奖",
-   "example": "The headset won a design award in Germany.",
-   "exampleZh": "这款头戴设备在德国获得了设计奖。",
+   "subcategory": "Product Economics",
+   "phrase": "Write down obsolete inventory",
+   "meaning": "对过时库存做减值",
+   "example": "We had to write down obsolete inventory of 1.2 million euros after the chip change.",
+   "exampleZh": "换芯片之后，我们不得不对 120 万欧元的过时库存做减值。",
    "chinglish": ""
   },
   {

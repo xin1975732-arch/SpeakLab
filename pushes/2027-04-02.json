@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-02",
- "generatedAt": "2026-12-10T08:25:55.723Z",
+ "generatedAt": "2026-12-10T21:25:25.152Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -88,10 +88,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Launch a spring sale",
-   "meaning": "推出春季促销",
-   "example": "We launched a spring sale on older models.",
-   "exampleZh": "我们对老款推出了春季促销。",
+   "phrase": "Recover value from returns",
+   "meaning": "从退货中回收价值",
+   "example": "We can recover value from returns by refurbishing them and selling through our outlet store.",
+   "exampleZh": "我们可以把退货翻新后通过奥特莱斯店卖掉，从中回收价值。",
    "chinglish": ""
   },
   {

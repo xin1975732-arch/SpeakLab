@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-05",
- "generatedAt": "2026-12-10T08:21:19.693Z",
+ "generatedAt": "2026-12-10T21:25:23.276Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Improve sound quality",
-   "meaning": "提升音质",
-   "example": "The new speakers improve sound quality.",
-   "exampleZh": "新扬声器提升了音质。",
+   "subcategory": "Product Economics",
+   "phrase": "Defer revenue for bundled software",
+   "meaning": "对捆绑的软件服务递延确认收入",
+   "example": "Because the glasses include two years of AI features, we defer revenue for bundled software.",
+   "exampleZh": "因为眼镜包含两年的 AI 功能，我们对捆绑的软件服务递延确认收入。",
    "chinglish": ""
   },
   {

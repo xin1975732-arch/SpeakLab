@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-10",
- "generatedAt": "2026-12-10T08:21:19.918Z",
+ "generatedAt": "2026-12-10T21:25:23.555Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -88,10 +88,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Beat the competition",
-   "meaning": "击败竞争对手",
-   "example": "We beat the competition on battery life.",
-   "exampleZh": "我们在续航上击败了竞争对手。",
+   "phrase": "Calculate the contribution margin by channel",
+   "meaning": "按渠道计算边际贡献",
+   "example": "When we calculate the contribution margin by channel, Amazon looks much worse after fees and returns.",
+   "exampleZh": "按渠道算边际贡献后，扣掉费用和退货，亚马逊的表现差很多。",
    "chinglish": ""
   },
   {

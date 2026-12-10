@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-24",
- "generatedAt": "2026-12-10T08:17:57.419Z",
+ "generatedAt": "2026-12-10T21:25:22.617Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -69,11 +69,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Showcase new features",
-   "meaning": "展示新功能",
-   "example": "We'll showcase new features at MWC.",
-   "exampleZh": "我们会在 MWC 展示新功能。",
+   "subcategory": "AI Hardware",
+   "phrase": "Run an NPI gate review",
+   "meaning": "召开新品导入（NPI）阶段评审",
+   "example": "At the NPI gate review, finance has to confirm the product still meets its margin target.",
+   "exampleZh": "在新品导入的阶段评审上，财务要确认产品仍能达到毛利目标。",
    "chinglish": ""
   },
   {

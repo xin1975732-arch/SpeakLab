@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-26",
- "generatedAt": "2026-12-10T08:17:57.543Z",
+ "generatedAt": "2026-12-10T21:25:56.832Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Improve app ratings",
-   "meaning": "提升应用评分",
-   "example": "Fixing bugs improved app ratings to 4.6.",
-   "exampleZh": "修复漏洞后应用评分提升到 4.6。",
+   "subcategory": "AI Hardware",
+   "phrase": "Track our liability for ODM inventory",
+   "meaning": "跟踪我们对 ODM 处备料的付款责任",
+   "example": "If we cancel the order, we still have to track our liability for ODM inventory bought on our forecast.",
+   "exampleZh": "即使取消订单，我们仍要跟踪 ODM 按我们预测备的料所对应的付款责任。",
    "chinglish": ""
   },
   {

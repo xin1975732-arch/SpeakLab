@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-16",
- "generatedAt": "2026-12-10T08:21:20.257Z",
+ "generatedAt": "2026-12-10T21:25:23.934Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Deliver a smooth experience",
-   "meaning": "提供流畅体验",
-   "example": "The new chip delivers a smooth experience.",
-   "exampleZh": "新芯片提供了流畅体验。",
+   "subcategory": "Product Economics",
+   "phrase": "Calculate inventory turns",
+   "meaning": "计算库存周转次数",
+   "example": "When you calculate inventory turns by SKU, the accessories turn only twice a year.",
+   "exampleZh": "按 SKU 算库存周转后，配件一年只周转两次。",
    "chinglish": ""
   },
   {

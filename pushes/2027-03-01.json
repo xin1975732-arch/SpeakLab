@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-01",
- "generatedAt": "2026-12-10T08:21:19.341Z",
+ "generatedAt": "2026-12-10T21:25:22.901Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Launch at a trade show",
-   "meaning": "在展会上发布",
-   "example": "We launched the new glasses at a trade show in Barcelona.",
-   "exampleZh": "我们在巴塞罗那展会上发布了新眼镜。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Defend the ASP",
+   "meaning": "守住平均售价（ASP）",
+   "example": "Retailers are pushing for discounts, but we have to defend the ASP until the summer.",
+   "exampleZh": "零售商在压折扣，但我们必须把平均售价守到夏天。",
    "chinglish": ""
   },
   {

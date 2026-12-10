@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-15",
- "generatedAt": "2026-12-10T08:21:20.172Z",
+ "generatedAt": "2026-12-10T21:25:23.836Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Run an influencer campaign",
-   "meaning": "开展网红营销",
-   "example": "We'll run an influencer campaign in May.",
-   "exampleZh": "五月我们会做网红营销。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Ship on consignment",
+   "meaning": "以寄售方式发货（卖出后才确认收入）",
+   "example": "For the airport stores we ship on consignment, so the inventory stays on our books.",
+   "exampleZh": "机场店我们是寄售发货，所以库存仍在我们账上。",
    "chinglish": ""
   },
   {

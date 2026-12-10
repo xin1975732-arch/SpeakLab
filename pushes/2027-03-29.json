@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-29",
- "generatedAt": "2026-12-10T08:21:20.893Z",
+ "generatedAt": "2026-12-10T21:25:24.760Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Grow sales after launch",
-   "meaning": "发布后增长销量",
-   "example": "Sales grew steadily after launch.",
-   "exampleZh": "发布后销量稳步增长。",
+   "subcategory": "AI Hardware",
+   "phrase": "Quantify the scrap cost",
+   "meaning": "量化报废成本",
+   "example": "Let's quantify the scrap cost of the lens coating issue before we talk to the supplier.",
+   "exampleZh": "和供应商谈之前，我们先量化一下镜片镀膜问题造成的报废成本。",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-05-04",
- "generatedAt": "2026-12-10T08:25:57.529Z",
+ "generatedAt": "2026-12-10T21:25:27.266Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Collect feedback from stores",
-   "meaning": "收集门店反馈",
-   "example": "We collect feedback from stores every week.",
-   "exampleZh": "我们每周收集门店反馈。",
+   "subcategory": "Product Economics",
+   "phrase": "Track the cost of poor quality",
+   "meaning": "跟踪质量不良成本",
+   "example": "When we tracked the cost of poor quality, rework and returns added up to 3% of revenue.",
+   "exampleZh": "跟踪质量不良成本后发现，返工和退货加起来占收入的 3%。",
    "chinglish": ""
   },
   {

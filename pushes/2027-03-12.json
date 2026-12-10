@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-12",
- "generatedAt": "2026-12-10T08:21:20.098Z",
+ "generatedAt": "2026-12-10T21:25:23.742Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Build a fan base",
-   "meaning": "建立粉丝群",
-   "example": "We're building a fan base through social media.",
-   "exampleZh": "我们通过社交媒体建立粉丝群。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Dispute retailer deductions",
+   "meaning": "对零售商的扣款提出异议",
+   "example": "We recovered 200k last year just by disputing retailer deductions that had no backup.",
+   "exampleZh": "去年仅靠对没有凭证的零售商扣款提出异议，我们就追回了 20 万。",
    "chinglish": ""
   },
   {

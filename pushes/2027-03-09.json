@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-09",
- "generatedAt": "2026-12-10T08:21:19.846Z",
+ "generatedAt": "2026-12-10T21:25:23.468Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Launch a referral bonus",
-   "meaning": "推出推荐奖励",
-   "example": "We launched a referral bonus of 20 euros.",
-   "exampleZh": "我们推出了 20 欧元的推荐奖励。",
+   "subcategory": "Product Economics",
+   "phrase": "Blend hardware and service margins",
+   "meaning": "合并计算硬件和服务的混合毛利",
+   "example": "Hardware alone runs at 18%, but once we blend hardware and service margins, we get to 31%.",
+   "exampleZh": "光看硬件只有 18%，硬件和服务合起来的混合毛利能到 31%。",
    "chinglish": ""
   },
   {

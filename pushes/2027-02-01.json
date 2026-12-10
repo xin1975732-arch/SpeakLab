@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-01",
- "generatedAt": "2026-12-10T08:17:56.361Z",
+ "generatedAt": "2026-12-10T21:25:56.543Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -60,12 +60,12 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Validate the design",
-   "meaning": "验证设计",
-   "example": "We need two more weeks to validate the design.",
-   "exampleZh": "我们还需要两周验证设计。",
-   "chinglish": ""
+   "subcategory": "Product Economics",
+   "phrase": "Review excess and obsolete inventory",
+   "meaning": "审查过剩和过时（E&O）库存",
+   "example": "With Gen 2 coming, we need to review excess and obsolete inventory before we book the Q1 provision.",
+   "exampleZh": "二代马上上市，我们需要在计提一季度准备之前审查过剩和过时库存。",
+   "chinglish": "Check the dead stock"
   },
   {
    "category": "AI & Consumer Electronics",

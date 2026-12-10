@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-14",
- "generatedAt": "2026-12-10T08:25:56.360Z",
+ "generatedAt": "2026-12-10T21:25:25.909Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Expand to Southeast Asia",
-   "meaning": "扩展到东南亚",
-   "example": "We'll expand to Southeast Asia next year.",
-   "exampleZh": "明年我们扩展到东南亚。",
+   "subcategory": "AI Hardware",
+   "phrase": "Depreciate the test equipment",
+   "meaning": "对测试设备计提折旧",
+   "example": "We depreciate the test equipment over three years, which adds about 40 cents per unit.",
+   "exampleZh": "测试设备按三年折旧，每台大约增加 0.4 欧成本。",
    "chinglish": ""
   },
   {

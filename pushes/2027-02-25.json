@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-25",
- "generatedAt": "2026-12-10T08:17:57.485Z",
+ "generatedAt": "2026-12-10T21:25:22.709Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -69,11 +69,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Engage the community",
-   "meaning": "与社区互动",
-   "example": "We engage the community through forums and events.",
-   "exampleZh": "我们通过论坛和活动与社区互动。",
+   "subcategory": "Product Economics",
+   "phrase": "Model the launch P&L",
+   "meaning": "搭建新品上市损益模型",
+   "example": "Let's model the launch P&L for three scenarios: 30k, 50k and 80k units.",
+   "exampleZh": "我们按三万、五万、八万台三种情景搭建上市损益模型。",
    "chinglish": ""
   },
   {

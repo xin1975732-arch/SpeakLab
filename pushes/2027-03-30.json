@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-30",
- "generatedAt": "2026-12-10T08:21:20.962Z",
+ "generatedAt": "2026-12-10T21:25:24.852Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Win back market share",
-   "meaning": "夺回市场份额",
-   "example": "We won back market share in France.",
-   "exampleZh": "我们在法国夺回了份额。",
+   "subcategory": "AI Hardware",
+   "phrase": "Charge back the supplier",
+   "meaning": "向供应商索赔扣款",
+   "example": "The defect was in their batteries, so we'll charge back the supplier for the rework cost.",
+   "exampleZh": "缺陷出在他们的电池上，所以返工成本我们会向供应商索赔。",
    "chinglish": ""
   },
   {

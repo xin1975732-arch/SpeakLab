@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-15",
- "generatedAt": "2026-12-10T08:18:02.028Z",
+ "generatedAt": "2026-12-10T21:25:21.937Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Target lookalike audiences",
-   "meaning": "定向相似人群",
-   "example": "We target lookalike audiences of our best customers.",
-   "exampleZh": "我们定向投放与最佳客户相似的人群。",
+   "subcategory": "Product Economics",
+   "phrase": "Roll the standard costs",
+   "meaning": "更新（滚动）标准成本",
+   "example": "We roll the standard costs every January, so PPV should reset close to zero.",
+   "exampleZh": "我们每年一月更新标准成本，所以 PPV 应该会重新接近零。",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-17",
- "generatedAt": "2026-12-10T08:21:20.321Z",
+ "generatedAt": "2026-12-10T21:25:24.023Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Work with prescription",
-   "meaning": "支持处方镜",
-   "example": "The glasses work with prescription lenses.",
-   "exampleZh": "眼镜支持处方镜片。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Set safety stock levels",
+   "meaning": "设定安全库存水平",
+   "example": "We set safety stock levels at four weeks for the hero SKU and two weeks for the rest.",
+   "exampleZh": "主力 SKU 的安全库存设为四周，其余设为两周。",
    "chinglish": ""
   },
   {

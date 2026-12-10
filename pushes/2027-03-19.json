@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-19",
- "generatedAt": "2026-12-10T08:21:20.466Z",
+ "generatedAt": "2026-12-10T21:25:24.208Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -88,10 +88,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Launch an Easter promotion",
-   "meaning": "推出复活节促销",
-   "example": "We'll launch an Easter promotion next week.",
-   "exampleZh": "下周我们推出复活节促销。",
+   "phrase": "Pull in demand",
+   "meaning": "把未来的需求提前到当期（常因促销）",
+   "example": "The Easter promotion will pull in demand from April, so don't read too much into March.",
+   "exampleZh": "复活节促销会把四月的需求提前，所以别对三月的数字解读过度。",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-06",
- "generatedAt": "2026-12-10T08:25:55.889Z",
+ "generatedAt": "2026-12-10T21:25:57.126Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Run a loyalty campaign",
-   "meaning": "开展会员活动",
-   "example": "We ran a loyalty campaign for existing users.",
-   "exampleZh": "我们为老用户开展了会员活动。",
+   "subcategory": "Product Economics",
+   "phrase": "Offer early-payment discounts",
+   "meaning": "提供提前付款折扣",
+   "example": "We offer early-payment discounts of 2% if retailers pay within ten days.",
+   "exampleZh": "如果零售商十天内付款，我们给 2% 的提前付款折扣。",
    "chinglish": ""
   },
   {

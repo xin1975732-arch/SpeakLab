@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-20",
- "generatedAt": "2026-12-10T08:14:44.038Z",
+ "generatedAt": "2026-12-10T21:25:20.223Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -69,11 +69,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Run targeted ads",
-   "meaning": "投放定向广告",
-   "example": "We run targeted ads to people who visited the product page.",
-   "exampleZh": "我们向访问过产品页的人投放定向广告。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Monitor weeks of supply in the channel",
+   "meaning": "监控渠道库存可售周数",
+   "example": "If we don't monitor weeks of supply in the channel, we'll end up funding price protection in March.",
+   "exampleZh": "如果不监控渠道库存周数，三月份我们就得掏钱做价格保护。",
    "chinglish": ""
   },
   {

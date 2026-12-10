@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-21",
- "generatedAt": "2026-12-10T08:25:56.759Z",
+ "generatedAt": "2026-12-10T21:25:26.379Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -69,11 +69,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Track user satisfaction",
-   "meaning": "跟踪用户满意度",
-   "example": "We track user satisfaction with NPS.",
-   "exampleZh": "我们用 NPS 跟踪用户满意度。",
+   "subcategory": "AI Hardware",
+   "phrase": "Approve capex for a new production line",
+   "meaning": "批准新产线的资本支出",
+   "example": "Before we approve capex for a new production line, show me utilization on the current one.",
+   "exampleZh": "在批准新产线的资本支出之前，先给我看看现有产线的利用率。",
    "chinglish": ""
   },
   {

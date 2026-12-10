@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-28",
- "generatedAt": "2026-12-10T08:14:44.342Z",
+ "generatedAt": "2026-12-10T21:25:20.793Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -78,11 +78,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Source rare components",
-   "meaning": "采购稀缺元器件",
-   "example": "It's hard to source rare components during shortages.",
-   "exampleZh": "短缺时很难采购到稀缺元器件。",
+   "subcategory": "Product Economics",
+   "phrase": "Set the warranty reserve",
+   "meaning": "设定保修准备金（按预计维修成本计提）",
+   "example": "We set the warranty reserve at 2% of revenue, but early field data suggests that's too low.",
+   "exampleZh": "我们按收入的 2% 设定保修准备金，但早期的市场返修数据显示这个比例偏低。",
    "chinglish": ""
   },
   {

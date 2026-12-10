@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-22",
- "generatedAt": "2026-12-10T08:14:44.141Z",
+ "generatedAt": "2026-12-10T21:25:20.421Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -52,10 +52,10 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Respond to customer reviews",
-   "meaning": "回应用户评价",
-   "example": "The product team responds to customer reviews every week.",
-   "exampleZh": "产品团队每周回应用户评价。",
+   "phrase": "Accrue for price protection",
+   "meaning": "计提价格保护（降价时补偿渠道库存差价）",
+   "example": "Since we're cutting the price next month, we need to accrue for price protection on units still in the channel.",
+   "exampleZh": "既然下个月要降价，我们需要对渠道里还没卖掉的货计提价格保护。",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-08",
- "generatedAt": "2026-12-10T08:25:56.048Z",
+ "generatedAt": "2026-12-10T21:25:57.219Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Appeal to younger users",
-   "meaning": "吸引年轻用户",
-   "example": "The new colors appeal to younger users.",
-   "exampleZh": "新配色吸引年轻用户。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Switch from air to ocean freight",
+   "meaning": "从空运改为海运",
+   "example": "Once the launch is over, we should switch from air to ocean freight and save about a euro per unit.",
+   "exampleZh": "上市一结束，我们就应该从空运改为海运，每台大约省一欧元。",
    "chinglish": ""
   },
   {

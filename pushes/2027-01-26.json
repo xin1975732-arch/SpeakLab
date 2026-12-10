@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-26",
- "generatedAt": "2026-12-10T08:14:44.239Z",
+ "generatedAt": "2026-12-10T21:25:20.610Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -79,11 +79,11 @@
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Ship on time",
-   "meaning": "按时发货",
-   "example": "Our top priority is to ship on time for the spring launch.",
-   "exampleZh": "最优先的是为春季发布按时发货。",
-   "chinglish": ""
+   "phrase": "Pay out volume rebates",
+   "meaning": "支付销量返利",
+   "example": "If MediaMarkt hits 50k units, we'll pay out volume rebates of 3%, so let's start accruing now.",
+   "exampleZh": "如果 MediaMarkt 达到五万台，我们要支付 3% 的销量返利，所以现在就开始计提。",
+   "chinglish": "Give back money for big sales"
   },
   {
    "category": "AI & Consumer Electronics",

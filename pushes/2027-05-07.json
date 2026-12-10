@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-05-07",
- "generatedAt": "2026-12-10T08:25:57.791Z",
+ "generatedAt": "2026-12-10T21:25:27.539Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Reach a sales milestone",
-   "meaning": "达成销售里程碑",
-   "example": "We reached a sales milestone of 100,000 units.",
-   "exampleZh": "我们达成了 10 万台的销售里程碑。",
+   "subcategory": "Product Economics",
+   "phrase": "Free up cash tied up in inventory",
+   "meaning": "释放被库存占用的现金",
+   "example": "If we cut weeks of supply from eight to five, we free up 4 million euros of cash tied up in inventory.",
+   "exampleZh": "如果把库存周数从八周降到五周，就能释放 400 万欧元被库存占用的现金。",
    "chinglish": ""
   },
   {

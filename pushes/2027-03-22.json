@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-22",
- "generatedAt": "2026-12-10T08:21:20.528Z",
+ "generatedAt": "2026-12-10T21:25:24.299Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Build habit loops",
-   "meaning": "建立习惯回路",
-   "example": "Daily tips build habit loops for users.",
-   "exampleZh": "每日提示帮助用户建立使用习惯。",
+   "subcategory": "AI Hardware",
+   "phrase": "Push out orders",
+   "meaning": "推迟订单交期",
+   "example": "Can we push out orders for the display panels by two weeks without a penalty?",
+   "exampleZh": "显示面板的订单能不能推迟两周而不被罚款？",
    "chinglish": ""
   },
   {

@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-23",
- "generatedAt": "2026-12-10T08:18:02.084Z",
+ "generatedAt": "2026-12-10T21:25:22.515Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -87,11 +87,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Launch globally",
-   "meaning": "全球发布",
-   "example": "We'll launch globally in September.",
-   "exampleZh": "我们九月全球发布。",
+   "subcategory": "Product Economics",
+   "phrase": "Amortize the NRE costs",
+   "meaning": "摊销一次性工程费用（NRE）",
+   "example": "Should we amortize the NRE costs over the first 100k units or expense them now?",
+   "exampleZh": "一次性工程费用我们是摊到前十万台里，还是现在直接费用化？",
    "chinglish": ""
   },
   {

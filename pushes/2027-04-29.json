@@ -1,7 +1,7 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-29",
- "generatedAt": "2026-12-10T08:25:57.267Z",
+ "generatedAt": "2026-12-10T21:25:26.975Z",
  "generator": "Claude（提前生成）",
  "items": [
   {
@@ -51,11 +51,11 @@
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Build brand loyalty",
-   "meaning": "建立品牌忠诚度",
-   "example": "Great service builds brand loyalty.",
-   "exampleZh": "优质服务建立品牌忠诚度。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Plan the peak-season build",
+   "meaning": "规划旺季备货生产",
+   "example": "We start to plan the peak-season build in May, because components need 16 weeks of lead time.",
+   "exampleZh": "我们五月就开始规划旺季备货，因为元器件需要 16 周的交货期。",
    "chinglish": ""
   },
   {
