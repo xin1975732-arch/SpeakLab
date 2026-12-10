@@ -6,8 +6,9 @@
   "scripts": {
     "build": "node tools/build-single.js",
     "build:recovery": "node tools/build-recovery.js",
+    "build:stories": "node tools/build-stories.js",
     "test": "node tests/unit.test.js",
-    "test:e2e": "node tests/e2e.test.js && node tests/e2e-recovery.test.js && node tests/e2e-push.test.js",
+    "test:e2e": "node tests/e2e.test.js && node tests/e2e-recovery.test.js && node tests/e2e-push.test.js && node tests/e2e-fun.test.js",
     "push": "node tools/publish-push.js"
   },
   "devDependencies": {

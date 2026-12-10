@@ -9,6 +9,8 @@
     { key: 'dashboard', label: 'Dashboard', ico: '◎' },
     { key: 'today', label: '今日学习', ico: '✦' },
     { key: 'review', label: '复习中心', ico: '↻' },
+    { key: 'games', label: '趣味练习', ico: '🎮' },
+    { key: 'story', label: '剧情故事', ico: '📖' },
     { key: 'upcoming', label: '未来课表', ico: '☷' },
     { key: 'library', label: '我的词库', ico: '▤' },
     { key: 'weak', label: '薄弱词汇', ico: '⚑' },
