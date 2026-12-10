@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-23",
+ "generatedAt": "2026-12-10T08:21:20.595Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Close the books on Q1",
+   "meaning": "结束一季度账",
+   "example": "We close the books on Q1 next week.",
+   "exampleZh": "下周我们结束一季度的账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan the summer campaign",
+   "meaning": "规划夏季活动",
+   "example": "Marketing is planning the summer campaign.",
+   "exampleZh": "市场部在规划夏季活动。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Keep a cash buffer",
+   "meaning": "保持现金缓冲",
+   "example": "We keep a cash buffer for supply shocks.",
+   "exampleZh": "我们保持现金缓冲应对供应冲击。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the gross margin change",
+   "meaning": "解释毛利变化",
+   "example": "Explain the gross margin change in two bullet points.",
+   "exampleZh": "用两点解释毛利变化。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Track savings delivered",
+   "meaning": "跟踪已实现的节约",
+   "example": "We track savings delivered against the plan.",
+   "exampleZh": "我们对照计划跟踪已实现的节约。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Improve the display brightness",
+   "meaning": "提高显示亮度",
+   "example": "We improved the display brightness for outdoor use.",
+   "exampleZh": "我们提高了显示亮度方便户外使用。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Increase conversion on mobile",
+   "meaning": "提升移动端转化",
+   "example": "A faster page increased conversion on mobile.",
+   "exampleZh": "更快的页面提升了移动端转化。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Retain users after the trial",
+   "meaning": "试用后留住用户",
+   "example": "We retain users after the trial with personalized tips.",
+   "exampleZh": "我们用个性化提示在试用后留住用户。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Test in real conditions",
+   "meaning": "在真实环境测试",
+   "example": "We test in real conditions like rain and cold.",
+   "exampleZh": "我们在雨天、寒冷等真实环境测试。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Clear the old model",
+   "meaning": "清掉老款",
+   "example": "We need to clear the old model before May.",
+   "exampleZh": "五月前要清掉老款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Share your screen",
+   "meaning": "共享屏幕",
+   "example": "Can you share your screen?",
+   "exampleZh": "你能共享屏幕吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Recognize dependencies",
+   "meaning": "认识到依赖关系",
+   "example": "Recognize dependencies on other teams early.",
+   "exampleZh": "尽早认识到对其他团队的依赖。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Work from home",
+   "meaning": "居家办公",
+   "example": "I'm working from home on Wednesday.",
+   "exampleZh": "周三我居家办公。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Show cultural fit",
+   "meaning": "展现文化契合",
+   "example": "Show cultural fit with examples of teamwork.",
+   "exampleZh": "用团队合作的例子展现文化契合。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Measure the impact",
+   "meaning": "衡量影响",
+   "example": "Measure the impact of the change after a month.",
+   "exampleZh": "一个月后衡量变化的影响。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Can everyone see my screen?",
+   "meaning": "大家能看到我的屏幕吗？",
+   "example": "Can everyone see my screen?",
+   "exampleZh": "大家能看到我的屏幕吗？",
+   "usage": "线上会议必备"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Yes, we can see it.",
+   "meaning": "能，我们看到了。",
+   "example": "Yes, we can see it now.",
+   "exampleZh": "能，现在看到了。",
+   "usage": "回应"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Sounds good.",
+   "meaning": "听起来不错。",
+   "example": "Let's meet at ten. — Sounds good.",
+   "exampleZh": "十点见。——好的。",
+   "usage": "同意"
+  }
+ ]
+}

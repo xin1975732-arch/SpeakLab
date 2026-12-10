@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-02",
+ "generatedAt": "2026-12-10T08:21:19.422Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Explain non-GAAP measures",
+   "meaning": "解释非 GAAP 指标",
+   "example": "We explain non-GAAP measures in a reconciliation table.",
+   "exampleZh": "我们用调节表解释非 GAAP 指标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Re-phase the spend",
+   "meaning": "重新安排支出节奏",
+   "example": "We re-phased the spend to the second half.",
+   "exampleZh": "我们把支出重新安排到下半年。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Calculate the incremental margin",
+   "meaning": "计算增量利润",
+   "example": "Calculate the incremental margin of the new channel.",
+   "exampleZh": "计算新渠道的增量利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Bring an external perspective",
+   "meaning": "带来外部视角",
+   "example": "Analyst reports bring an external perspective.",
+   "exampleZh": "分析师报告带来外部视角。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Monitor commodity prices",
+   "meaning": "监控大宗商品价格",
+   "example": "We monitor commodity prices like lithium.",
+   "exampleZh": "我们监控锂等大宗商品价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Track gross merchandise value",
+   "meaning": "跟踪商品交易总额（GMV）",
+   "example": "We track gross merchandise value on the marketplace.",
+   "exampleZh": "我们跟踪平台的 GMV。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Balance price and features",
+   "meaning": "平衡价格与功能",
+   "example": "We need to balance price and features in the mid-range model.",
+   "exampleZh": "中端机型要平衡价格和功能。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Grow enterprise revenue",
+   "meaning": "增长企业收入",
+   "example": "We want to grow enterprise revenue to 30% of total.",
+   "exampleZh": "我们希望企业收入占比达到 30%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Pass the comfort test",
+   "meaning": "通过舒适度测试",
+   "example": "The frame passed the comfort test for eight hours of wear.",
+   "exampleZh": "镜框通过了八小时佩戴的舒适度测试。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Win a carrier deal",
+   "meaning": "拿下运营商合作",
+   "example": "We won a carrier deal in Spain.",
+   "exampleZh": "我们在西班牙拿下了运营商合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Clarify the decision rights",
+   "meaning": "明确决策权",
+   "example": "Let's clarify the decision rights: who decides price?",
+   "exampleZh": "明确决策权：谁定价？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Collaborate on the forecast",
+   "meaning": "合作做预测",
+   "example": "Sales and finance collaborate on the forecast.",
+   "exampleZh": "销售和财务合作做预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Stay in touch",
+   "meaning": "保持联系",
+   "example": "It was great meeting you; let's stay in touch.",
+   "exampleZh": "很高兴认识你，保持联系。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Strike a balance",
+   "meaning": "取得平衡",
+   "example": "We struck a balance between price and volume.",
+   "exampleZh": "我们在价格和量之间取得了平衡。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Research the industry",
+   "meaning": "研究行业",
+   "example": "Research the industry trends before the interview.",
+   "exampleZh": "面试前研究行业趋势。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "How should we handle ...?",
+   "meaning": "我们该怎么处理……？",
+   "example": "How should we handle the returns in the forecast?",
+   "exampleZh": "预测里的退货该怎么处理？",
+   "usage": "征求处理方式"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'd suggest we ...",
+   "meaning": "我建议我们……",
+   "example": "I'd suggest we show them as a separate line.",
+   "exampleZh": "我建议单独列一行。",
+   "usage": "给出建议"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Likewise.",
+   "meaning": "我也是。",
+   "example": "Nice to meet you. — Likewise.",
+   "exampleZh": "很高兴认识你。——我也是。",
+   "usage": "回应客套"
+  }
+ ]
+}

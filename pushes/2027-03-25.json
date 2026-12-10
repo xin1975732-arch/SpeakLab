@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-25",
+ "generatedAt": "2026-12-10T08:21:20.756Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Present the Q1 flash",
+   "meaning": "汇报一季度快报",
+   "example": "I'll present the Q1 flash on April 3.",
+   "exampleZh": "我 4 月 3 日汇报一季度快报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for currency swings",
+   "meaning": "为汇率波动做计划",
+   "example": "We plan for currency swings with a sensitivity table.",
+   "exampleZh": "我们用敏感性表为汇率波动做计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Avoid late payment fees",
+   "meaning": "避免滞纳金",
+   "example": "Paying on time avoids late payment fees.",
+   "exampleZh": "按时付款避免滞纳金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Draw attention to the key issue",
+   "meaning": "提请注意关键问题",
+   "example": "Draw attention to the key issue: margin.",
+   "exampleZh": "提请注意关键问题：毛利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Analyze spend by category",
+   "meaning": "按类别分析支出",
+   "example": "We analyze spend by category to find savings.",
+   "exampleZh": "我们按类别分析支出寻找节约。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Win a tech award",
+   "meaning": "获得科技奖",
+   "example": "The glasses won a tech award in Asia.",
+   "exampleZh": "眼镜在亚洲获得了科技奖。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Build a subscription business",
+   "meaning": "打造订阅业务",
+   "example": "We're building a subscription business on top of hardware.",
+   "exampleZh": "我们在硬件之上打造订阅业务。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Bundle with the device",
+   "meaning": "与设备捆绑",
+   "example": "We bundle three months with the device.",
+   "exampleZh": "我们随设备捆绑三个月服务。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Shorten the lead time",
+   "meaning": "缩短交货期",
+   "example": "Local suppliers shorten the lead time.",
+   "exampleZh": "本地供应商缩短交货期。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Gain retail exposure",
+   "meaning": "获得零售曝光",
+   "example": "Big retailers give us retail exposure.",
+   "exampleZh": "大零售商给我们带来零售曝光。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Summarize the key points",
+   "meaning": "总结要点",
+   "example": "Let me summarize the key points.",
+   "exampleZh": "我来总结要点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Avoid duplication of effort",
+   "meaning": "避免重复劳动",
+   "example": "A shared model avoids duplication of effort.",
+   "exampleZh": "共享模型避免重复劳动。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Take your time",
+   "meaning": "慢慢来",
+   "example": "No rush, take your time.",
+   "exampleZh": "不急，慢慢来。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Ask for a trial period",
+   "meaning": "要求试用期",
+   "example": "We asked for a trial period before signing.",
+   "exampleZh": "签约前我们要求试用期。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Run a pilot",
+   "meaning": "做试点",
+   "example": "Let's run a pilot before rolling out.",
+   "exampleZh": "推广前先做试点。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Is there any rush?",
+   "meaning": "急吗？",
+   "example": "Is there any rush, or can it wait until Monday?",
+   "exampleZh": "急吗，还是能等到周一？",
+   "usage": "确认紧急程度"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "No rush, take your time.",
+   "meaning": "不急，慢慢来。",
+   "example": "No rush, take your time.",
+   "exampleZh": "不急，慢慢来。",
+   "usage": "宽慰对方"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "I'm leaning towards ...",
+   "meaning": "我倾向于……",
+   "example": "I'm leaning towards the cheaper option.",
+   "exampleZh": "我倾向于便宜的方案。",
+   "usage": "表达倾向"
+  }
+ ]
+}

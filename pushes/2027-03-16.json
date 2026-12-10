@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-16",
+ "generatedAt": "2026-12-10T08:21:20.257Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Accrue for unbilled revenue",
+   "meaning": "计提未开票收入",
+   "example": "We accrue for unbilled revenue at quarter-end.",
+   "exampleZh": "季度末我们计提未开票收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Forecast the launch volumes",
+   "meaning": "预测发布销量",
+   "example": "Forecasting the launch volumes is hard without history.",
+   "exampleZh": "没有历史数据很难预测发布销量。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Improve pricing discipline",
+   "meaning": "加强定价纪律",
+   "example": "Approval rules improved pricing discipline.",
+   "exampleZh": "审批规则加强了定价纪律。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Advise on resource allocation",
+   "meaning": "就资源分配提供建议",
+   "example": "I advise on resource allocation across projects.",
+   "exampleZh": "我就项目间的资源分配提供建议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce the number of SKUs",
+   "meaning": "减少 SKU 数量",
+   "example": "Reducing the number of SKUs lowers inventory costs.",
+   "exampleZh": "减少 SKU 数量降低了库存成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Track monthly active users",
+   "meaning": "跟踪月活",
+   "example": "We track monthly active users by country.",
+   "exampleZh": "我们按国家跟踪月活。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Recover fixed costs",
+   "meaning": "收回固定成本",
+   "example": "We recover fixed costs after 100,000 units.",
+   "exampleZh": "卖出 10 万台后收回固定成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Improve forecast of renewals",
+   "meaning": "改进续约预测",
+   "example": "We improved the forecast of renewals with usage data.",
+   "exampleZh": "我们用使用数据改进了续约预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Deliver a smooth experience",
+   "meaning": "提供流畅体验",
+   "example": "The new chip delivers a smooth experience.",
+   "exampleZh": "新芯片提供了流畅体验。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Grow online sales",
+   "meaning": "增长线上销售",
+   "example": "We grew online sales by 35%.",
+   "exampleZh": "线上销售增长了 35%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Hear from each team",
+   "meaning": "听取各团队意见",
+   "example": "Let's hear from each team in two minutes.",
+   "exampleZh": "每个团队两分钟。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Join a cross-functional team",
+   "meaning": "加入跨职能团队",
+   "example": "I joined a cross-functional team for the launch.",
+   "exampleZh": "我加入了发布的跨职能团队。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Answer a quick question",
+   "meaning": "回答个小问题",
+   "example": "Can you answer a quick question for me?",
+   "exampleZh": "能帮我回答个小问题吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Agree on milestones",
+   "meaning": "约定里程碑",
+   "example": "We agreed on milestones for payment.",
+   "exampleZh": "我们约定了付款的里程碑。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Practice your answers",
+   "meaning": "练习回答",
+   "example": "Practice your answers out loud.",
+   "exampleZh": "大声练习你的回答。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What do the numbers tell us?",
+   "meaning": "这些数字告诉我们什么？",
+   "example": "What do the numbers tell us about demand?",
+   "exampleZh": "关于需求，数字告诉我们什么？",
+   "usage": "引导解读数据"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "The numbers suggest that ...",
+   "meaning": "数字表明……",
+   "example": "The numbers suggest that demand is stronger in the south.",
+   "exampleZh": "数字表明南部需求更强。",
+   "usage": "解读数据"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Got it, thanks.",
+   "meaning": "明白了，谢谢。",
+   "example": "Got it, thanks. I'll update the file.",
+   "exampleZh": "明白了，谢谢，我更新文件。",
+   "usage": "确认收到"
+  }
+ ]
+}

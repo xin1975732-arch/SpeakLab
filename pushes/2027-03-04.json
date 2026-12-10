@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-04",
+ "generatedAt": "2026-12-10T08:21:19.607Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Reconcile the bank accounts",
+   "meaning": "对银行账",
+   "example": "We reconcile the bank accounts every week.",
+   "exampleZh": "我们每周对银行账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan marketing spend by quarter",
+   "meaning": "按季度计划营销费用",
+   "example": "We plan marketing spend by quarter around launches.",
+   "exampleZh": "我们围绕发布按季度计划营销费用。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Report profitability by region",
+   "meaning": "按区域报告盈利",
+   "example": "We report profitability by region every month.",
+   "exampleZh": "我们每月按区域报告盈利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Champion a cost-conscious culture",
+   "meaning": "倡导节约文化",
+   "example": "Finance should champion a cost-conscious culture.",
+   "exampleZh": "财务应该倡导节约文化。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Avoid surprises at month-end",
+   "meaning": "避免月底意外",
+   "example": "Weekly flash reports help avoid surprises at month-end.",
+   "exampleZh": "每周快报帮助避免月底意外。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Target business users",
+   "meaning": "瞄准商务用户",
+   "example": "The pro version targets business users.",
+   "exampleZh": "专业版瞄准商务用户。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Increase the selling price",
+   "meaning": "提高售价",
+   "example": "We'll increase the selling price by 10 euros.",
+   "exampleZh": "我们会提价 10 欧元。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Measure customer health",
+   "meaning": "衡量客户健康度",
+   "example": "We measure customer health with usage data.",
+   "exampleZh": "我们用使用数据衡量客户健康度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Develop a custom sensor",
+   "meaning": "开发定制传感器",
+   "example": "We're developing a custom sensor for eye tracking.",
+   "exampleZh": "我们在开发用于眼动追踪的定制传感器。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Lead with design",
+   "meaning": "以设计取胜",
+   "example": "Our brand leads with design, not specs.",
+   "exampleZh": "我们的品牌靠设计而不是参数取胜。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Ask a follow-up question",
+   "meaning": "追问",
+   "example": "Can I ask a follow-up question?",
+   "exampleZh": "我能追问一下吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Mediate between teams",
+   "meaning": "在团队间调解",
+   "example": "Finance often mediates between sales and ops.",
+   "exampleZh": "财务经常在销售和运营之间调解。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Keep someone company",
+   "meaning": "陪伴某人",
+   "example": "I'll keep you company while you wait.",
+   "exampleZh": "你等的时候我陪你。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Find a creative solution",
+   "meaning": "找到创造性的方案",
+   "example": "We found a creative solution: rent instead of buy.",
+   "exampleZh": "我们找到了创造性方案：租而不买。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Show your enthusiasm",
+   "meaning": "表现出热情",
+   "example": "Show your enthusiasm for the product.",
+   "exampleZh": "表现出你对产品的热情。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Can I ask a quick question?",
+   "meaning": "我能问个小问题吗？",
+   "example": "Can I ask a quick question about slide three?",
+   "exampleZh": "关于第三页我能问个小问题吗？",
+   "usage": "插话提问"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Of course, go ahead.",
+   "meaning": "当然，请说。",
+   "example": "Of course, go ahead.",
+   "exampleZh": "当然，请说。",
+   "usage": "允许提问"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "That's a relief.",
+   "meaning": "那就放心了。",
+   "example": "The supplier confirmed the date. — That's a relief.",
+   "exampleZh": "供应商确认了日期。——那就放心了。",
+   "usage": "回应好消息"
+  }
+ ]
+}

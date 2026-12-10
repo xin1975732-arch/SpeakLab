@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-19",
+ "generatedAt": "2026-12-10T08:21:20.466Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Record a correction",
+   "meaning": "记录更正",
+   "example": "We recorded a correction in March.",
+   "exampleZh": "我们在三月记录了一笔更正。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Agree on the Q2 targets",
+   "meaning": "商定二季度目标",
+   "example": "We agreed on the Q2 targets with each team.",
+   "exampleZh": "我们和各团队商定了二季度目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Collect from key accounts",
+   "meaning": "向大客户收款",
+   "example": "We collected from key accounts before quarter-end.",
+   "exampleZh": "季末前我们向大客户收了款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Show trends in a chart",
+   "meaning": "用图表展示趋势",
+   "example": "Show trends in a chart, not a table.",
+   "exampleZh": "用图表而不是表格展示趋势。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce the cost of returns",
+   "meaning": "降低退货成本",
+   "example": "Refurbishing returns reduced the cost of returns.",
+   "exampleZh": "翻新退货降低了退货成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Capture a wider market",
+   "meaning": "占领更广市场",
+   "example": "A cheaper model will capture a wider market.",
+   "exampleZh": "更便宜的机型会占领更广市场。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Expand the app store",
+   "meaning": "扩充应用商店",
+   "example": "We expanded the app store to 500 apps.",
+   "exampleZh": "我们把应用商店扩充到 500 个应用。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Offer an annual discount",
+   "meaning": "提供年付折扣",
+   "example": "We offer an annual discount of 15%.",
+   "exampleZh": "我们提供 15% 的年付折扣。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Hit the cost target",
+   "meaning": "达成成本目标",
+   "example": "Engineering hit the cost target for the new board.",
+   "exampleZh": "工程团队达成了新电路板的成本目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Launch an Easter promotion",
+   "meaning": "推出复活节促销",
+   "example": "We'll launch an Easter promotion next week.",
+   "exampleZh": "下周我们推出复活节促销。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Take notes",
+   "meaning": "做笔记",
+   "example": "Could someone take notes today?",
+   "exampleZh": "今天有人做笔记吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Communicate changes clearly",
+   "meaning": "清楚沟通变化",
+   "example": "Communicate changes clearly to all teams.",
+   "exampleZh": "向所有团队清楚沟通变化。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a lovely weekend",
+   "meaning": "周末愉快",
+   "example": "Have a lovely weekend, everyone!",
+   "exampleZh": "大家周末愉快！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Win the contract",
+   "meaning": "赢得合同",
+   "example": "We won the contract against two competitors.",
+   "exampleZh": "我们击败两家竞争对手赢得了合同。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Simplify the report",
+   "meaning": "简化报告",
+   "example": "Let's simplify the report to one page.",
+   "exampleZh": "把报告简化为一页。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "What are you up to this weekend?",
+   "meaning": "这周末你干嘛？",
+   "example": "What are you up to this weekend?",
+   "exampleZh": "这周末你有什么打算？",
+   "usage": "周五寒暄"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "I'm planning to ...",
+   "meaning": "我打算……",
+   "example": "I'm planning to visit Lake Balaton.",
+   "exampleZh": "我打算去巴拉顿湖。",
+   "usage": "回答计划"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "That's a wrap.",
+   "meaning": "就到这了。",
+   "example": "That's a wrap for this week. Thanks!",
+   "exampleZh": "这周就到这，谢谢！",
+   "usage": "轻松结束"
+  }
+ ]
+}

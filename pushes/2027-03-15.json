@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-15",
+ "generatedAt": "2026-12-10T08:21:20.172Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare Q1 close",
+   "meaning": "准备一季度关账",
+   "example": "We're preparing Q1 close with a new checklist.",
+   "exampleZh": "我们用新清单准备一季度关账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Fine-tune the forecast",
+   "meaning": "微调预测",
+   "example": "We'll fine-tune the forecast after Easter sales.",
+   "exampleZh": "复活节销售后我们会微调预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Look at the trend, not the month",
+   "meaning": "看趋势而非单月",
+   "example": "Look at the trend, not just the month.",
+   "exampleZh": "看趋势，而不只是单月。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan the tax payments",
+   "meaning": "规划税款支付",
+   "example": "We plan the tax payments in the cash forecast.",
+   "exampleZh": "我们在现金预测里规划税款支付。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Negotiate volume discounts",
+   "meaning": "谈批量折扣",
+   "example": "We negotiated volume discounts with the cloud provider.",
+   "exampleZh": "我们和云服务商谈了批量折扣。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Run an influencer campaign",
+   "meaning": "开展网红营销",
+   "example": "We'll run an influencer campaign in May.",
+   "exampleZh": "五月我们会做网红营销。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Assemble in Europe",
+   "meaning": "在欧洲组装",
+   "example": "We may assemble in Europe to reduce tariffs.",
+   "exampleZh": "我们可能在欧洲组装以减少关税。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Increase average order value",
+   "meaning": "提高客单价",
+   "example": "Bundles increased average order value by 15%.",
+   "exampleZh": "套餐让客单价提高了 15%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Reduce payment failures",
+   "meaning": "减少支付失败",
+   "example": "Retry logic reduced payment failures.",
+   "exampleZh": "重试机制减少了支付失败。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Adjust prices by market",
+   "meaning": "按市场调整价格",
+   "example": "We adjust prices by market for local purchasing power.",
+   "exampleZh": "我们按当地购买力分市场调价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Set a clear goal",
+   "meaning": "设定明确目标",
+   "example": "Set a clear goal for each meeting.",
+   "exampleZh": "每次会议设定明确目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Coordinate across regions",
+   "meaning": "跨区域协调",
+   "example": "We coordinate across regions through a weekly call.",
+   "exampleZh": "我们通过每周电话会跨区域协调。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Feel refreshed",
+   "meaning": "感觉焕然一新",
+   "example": "I feel refreshed after the weekend.",
+   "exampleZh": "周末后我感觉焕然一新。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Revisit the terms",
+   "meaning": "重新审视条款",
+   "example": "We'll revisit the terms in six months.",
+   "exampleZh": "六个月后我们会重新审视条款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Fix the process",
+   "meaning": "修正流程",
+   "example": "Don't blame people; fix the process.",
+   "exampleZh": "别怪人，改流程。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Can we align on ...?",
+   "meaning": "我们能就……对齐吗？",
+   "example": "Can we align on the numbers before Friday?",
+   "exampleZh": "周五前我们能对齐数字吗？",
+   "usage": "推动一致"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Let's set up a quick call.",
+   "meaning": "我们约个简短电话吧。",
+   "example": "Let's set up a quick call tomorrow morning.",
+   "exampleZh": "明早约个简短电话吧。",
+   "usage": "推动沟通"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let me look into it.",
+   "meaning": "我查一下。",
+   "example": "I'm not sure why; let me look into it.",
+   "exampleZh": "我不确定原因，我查一下。",
+   "usage": "承诺调查"
+  }
+ ]
+}

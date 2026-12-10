@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-31",
+ "generatedAt": "2026-12-10T08:21:27.258Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Perform a hard close",
+   "meaning": "做硬关账（季度末正式关账）",
+   "example": "At quarter-end we perform a hard close; other months are soft closes.",
+   "exampleZh": "季度末我们做硬关账，其他月份是软关账。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Celebrate hitting the target",
+   "meaning": "庆祝达成目标",
+   "example": "We celebrated hitting the Q1 target.",
+   "exampleZh": "我们庆祝达成了一季度目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "End the quarter cash-positive",
+   "meaning": "季度现金为正",
+   "example": "We ended the quarter cash-positive.",
+   "exampleZh": "我们以正现金结束本季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Wrap up the variance analysis",
+   "meaning": "完成差异分析",
+   "example": "We'll wrap up the variance analysis next week.",
+   "exampleZh": "下周完成差异分析。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Plan Q2 savings",
+   "meaning": "规划二季度节约",
+   "example": "We're planning Q2 savings with procurement.",
+   "exampleZh": "我们和采购一起规划二季度节约。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Plan the next generation",
+   "meaning": "规划下一代",
+   "example": "We're planning the next generation for 2028.",
+   "exampleZh": "我们在规划 2028 年的下一代。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Report quarterly users",
+   "meaning": "报告季度用户数",
+   "example": "We report quarterly users to the board.",
+   "exampleZh": "我们向董事会报告季度用户数。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Hit a subscription milestone",
+   "meaning": "达成订阅里程碑",
+   "example": "We hit a subscription milestone this quarter.",
+   "exampleZh": "本季度我们达成了订阅里程碑。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Freeze the design",
+   "meaning": "冻结设计",
+   "example": "We'll freeze the design in April.",
+   "exampleZh": "四月我们冻结设计。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Finish the quarter strong",
+   "meaning": "强势收官本季度",
+   "example": "Sales finished the quarter strong.",
+   "exampleZh": "销售强势收官本季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Close out the quarter",
+   "meaning": "结束本季度",
+   "example": "Let's close out the quarter with a team lunch.",
+   "exampleZh": "用团队午餐结束本季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Recognize everyone's effort",
+   "meaning": "认可大家的努力",
+   "example": "I want to recognize everyone's effort.",
+   "exampleZh": "我想认可大家的努力。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Treat yourself",
+   "meaning": "犒劳自己",
+   "example": "You worked hard; treat yourself this weekend.",
+   "exampleZh": "你辛苦了，周末犒劳一下自己。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Accept the offer",
+   "meaning": "接受 offer",
+   "example": "I'm happy to accept the offer.",
+   "exampleZh": "我很高兴接受 offer。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Set up a review",
+   "meaning": "安排复盘",
+   "example": "Set up a review in two weeks.",
+   "exampleZh": "两周后安排复盘。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Shall we celebrate?",
+   "meaning": "我们庆祝一下？",
+   "example": "We hit the target! Shall we celebrate?",
+   "exampleZh": "我们达标了！庆祝一下？",
+   "usage": "提议庆祝"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Absolutely, let's ...",
+   "meaning": "当然，我们……",
+   "example": "Absolutely, let's go for dinner.",
+   "exampleZh": "当然，一起吃晚饭吧。",
+   "usage": "热情同意"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "What a quarter!",
+   "meaning": "多精彩的一个季度！",
+   "example": "What a quarter! Thanks, everyone.",
+   "exampleZh": "多棒的季度！谢谢大家。",
+   "usage": "感慨收尾"
+  }
+ ]
+}

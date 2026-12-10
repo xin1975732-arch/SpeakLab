@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-08",
+ "generatedAt": "2026-12-10T08:21:19.770Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the quarterly review",
+   "meaning": "准备季度回顾",
+   "example": "We're preparing the quarterly review for the leadership team.",
+   "exampleZh": "我们在为管理层准备季度回顾。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Set the price assumptions",
+   "meaning": "设定价格假设",
+   "example": "Sales and finance set the price assumptions together.",
+   "exampleZh": "销售和财务一起设定价格假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Measure return on marketing",
+   "meaning": "衡量营销回报",
+   "example": "We measure return on marketing by campaign.",
+   "exampleZh": "我们按活动衡量营销回报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Shape the business plan",
+   "meaning": "塑造业务计划",
+   "example": "BPs help shape the business plan from day one.",
+   "exampleZh": "BP 从第一天就参与塑造业务计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Hold cash in euros",
+   "meaning": "以欧元持有现金",
+   "example": "We hold cash in euros to match our costs.",
+   "exampleZh": "我们以欧元持有现金来匹配成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Simplify the board design",
+   "meaning": "简化电路板设计",
+   "example": "Simplifying the board design cut assembly costs.",
+   "exampleZh": "简化电路板设计降低了组装成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Grow ARR by ...",
+   "meaning": "ARR 增长……",
+   "example": "We grew ARR by 45% last year.",
+   "exampleZh": "去年 ARR 增长了 45%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Earn margin on services",
+   "meaning": "在服务上赚利润",
+   "example": "We earn margin on services over three years.",
+   "exampleZh": "我们三年内在服务上赚利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Integrate with messaging apps",
+   "meaning": "与消息应用集成",
+   "example": "The glasses integrate with messaging apps.",
+   "exampleZh": "眼镜与消息应用集成。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Convert visitors into buyers",
+   "meaning": "把访客转化为买家",
+   "example": "Better photos convert visitors into buyers.",
+   "exampleZh": "更好的图片把访客变成买家。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Present the dashboard",
+   "meaning": "展示仪表盘",
+   "example": "I'll present the dashboard first.",
+   "exampleZh": "我先展示仪表盘。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Coordinate the launch",
+   "meaning": "协调发布",
+   "example": "Marketing will coordinate the launch across regions.",
+   "exampleZh": "市场部会跨区域协调发布。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Catch your breath",
+   "meaning": "喘口气",
+   "example": "Let's take five minutes to catch our breath.",
+   "exampleZh": "休息五分钟喘口气。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Avoid a price war",
+   "meaning": "避免价格战",
+   "example": "We want to avoid a price war with the market leader.",
+   "exampleZh": "我们想避免与市场领导者打价格战。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Root out the cause",
+   "meaning": "根除原因",
+   "example": "We need to root out the cause of the delays.",
+   "exampleZh": "我们要根除延迟的原因。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Shall we take a short break?",
+   "meaning": "我们休息一下好吗？",
+   "example": "We've been going for an hour. Shall we take a short break?",
+   "exampleZh": "开了一小时了，休息一下？",
+   "usage": "提议休息"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Good idea, let's take five.",
+   "meaning": "好主意，休息五分钟。",
+   "example": "Good idea, let's take five.",
+   "exampleZh": "好主意，休息五分钟。",
+   "usage": "同意休息"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "I have a feeling that ...",
+   "meaning": "我有种感觉……",
+   "example": "I have a feeling that the issue is in the data feed.",
+   "exampleZh": "我感觉问题出在数据源上。",
+   "usage": "表达直觉"
+  }
+ ]
+}

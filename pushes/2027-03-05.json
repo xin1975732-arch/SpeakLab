@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-05",
+ "generatedAt": "2026-12-10T08:21:19.693Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Answer analyst questions",
+   "meaning": "回答分析师提问",
+   "example": "The CFO answered analyst questions on margins.",
+   "exampleZh": "CFO 回答了分析师关于毛利的问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Account for inflation",
+   "meaning": "考虑通胀",
+   "example": "Account for inflation in the salary budget.",
+   "exampleZh": "薪酬预算里要考虑通胀。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Improve cash conversion",
+   "meaning": "提升现金转化率",
+   "example": "We improved cash conversion to 90% of EBITDA.",
+   "exampleZh": "我们把现金转化率提升到 EBITDA 的 90%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce packaging costs",
+   "meaning": "降低包装成本",
+   "example": "Simpler boxes reduced packaging costs.",
+   "exampleZh": "更简单的包装盒降低了包装成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Reconcile the forecast changes",
+   "meaning": "核对预测变动",
+   "example": "Reconcile the forecast changes from last month.",
+   "exampleZh": "核对与上月相比的预测变动。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "User Growth",
+   "phrase": "Increase daily engagement",
+   "meaning": "提高每日参与度",
+   "example": "Notifications increased daily engagement.",
+   "exampleZh": "通知提高了每日参与度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Diversify traffic sources",
+   "meaning": "分散流量来源",
+   "example": "We want to diversify traffic sources beyond Google.",
+   "exampleZh": "我们想让流量来源不止依赖 Google。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Bundle music and AI",
+   "meaning": "捆绑音乐和 AI",
+   "example": "We bundle music and AI features in one plan.",
+   "exampleZh": "我们把音乐和 AI 功能捆绑在一个套餐里。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Improve sound quality",
+   "meaning": "提升音质",
+   "example": "The new speakers improve sound quality.",
+   "exampleZh": "新扬声器提升了音质。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Ramp up marketing",
+   "meaning": "加大营销",
+   "example": "We'll ramp up marketing before Easter.",
+   "exampleZh": "复活节前我们会加大营销。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep it on schedule",
+   "meaning": "按时进行",
+   "example": "Let's keep it on schedule; we have a hard stop at five.",
+   "exampleZh": "按时进行，五点必须结束。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Clarify who does what",
+   "meaning": "明确分工",
+   "example": "Let's clarify who does what for the launch.",
+   "exampleZh": "明确发布的分工。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Wind down for the weekend",
+   "meaning": "周末前放松下来",
+   "example": "Time to wind down for the weekend!",
+   "exampleZh": "周末前可以放松了！",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Lock in a price",
+   "meaning": "锁定价格",
+   "example": "We locked in a price for six months.",
+   "exampleZh": "我们锁定了六个月的价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Escalate a blocker",
+   "meaning": "上报阻碍事项",
+   "example": "If it's a blocker, escalate it today.",
+   "exampleZh": "如果是阻碍，今天就上报。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Who's taking the lead on ...?",
+   "meaning": "……谁牵头？",
+   "example": "Who's taking the lead on the Easter promo?",
+   "exampleZh": "复活节促销谁牵头？",
+   "usage": "明确负责人"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "... is leading that.",
+   "meaning": "……在牵头。",
+   "example": "Maria is leading that.",
+   "exampleZh": "Maria 在牵头。",
+   "usage": "回答负责人"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Okay, let's call it there.",
+   "meaning": "好，就到这里。",
+   "example": "Okay, let's call it there. Thanks, everyone.",
+   "exampleZh": "好，就到这，谢谢大家。",
+   "usage": "结束会议"
+  }
+ ]
+}

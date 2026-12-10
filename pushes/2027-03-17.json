@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-17",
+ "generatedAt": "2026-12-10T08:21:20.321Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Run the close checklist",
+   "meaning": "执行关账清单",
+   "example": "We run the close checklist every quarter.",
+   "exampleZh": "每季度我们执行关账清单。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for supply constraints",
+   "meaning": "为供应紧张做计划",
+   "example": "We plan for supply constraints in Q2.",
+   "exampleZh": "我们为二季度的供应紧张做计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Avoid a cash crunch",
+   "meaning": "避免现金紧缺",
+   "example": "Careful planning helped avoid a cash crunch.",
+   "exampleZh": "精心计划帮助避免了现金紧缺。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Compare plan versus actual",
+   "meaning": "比较计划与实际",
+   "example": "Compare plan versus actual for each team.",
+   "exampleZh": "比较每个团队的计划与实际。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Hold the line on costs",
+   "meaning": "守住成本线",
+   "example": "We must hold the line on costs this year.",
+   "exampleZh": "今年必须守住成本线。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Pre-install the AI model",
+   "meaning": "预装 AI 模型",
+   "example": "We pre-install the AI model to save setup time.",
+   "exampleZh": "我们预装 AI 模型节省设置时间。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Measure subscription revenue",
+   "meaning": "衡量订阅收入",
+   "example": "We measure subscription revenue separately.",
+   "exampleZh": "我们单独衡量订阅收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Grow organic traffic",
+   "meaning": "增长自然流量",
+   "example": "Good content grew organic traffic.",
+   "exampleZh": "好内容带来自然流量增长。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Work with prescription",
+   "meaning": "支持处方镜",
+   "example": "The glasses work with prescription lenses.",
+   "exampleZh": "眼镜支持处方镜片。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Ship to 20 countries",
+   "meaning": "发往 20 个国家",
+   "example": "We now ship to 20 countries.",
+   "exampleZh": "我们现在发货到 20 个国家。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Bring someone in",
+   "meaning": "请某人参与",
+   "example": "Let's bring in legal for the next meeting.",
+   "exampleZh": "下次会议请法务参加。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Make a joint decision",
+   "meaning": "共同决定",
+   "example": "Sales and finance made a joint decision on pricing.",
+   "exampleZh": "销售和财务共同决定了定价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be in a hurry",
+   "meaning": "赶时间",
+   "example": "Sorry, I'm in a hurry; can we talk later?",
+   "exampleZh": "抱歉我赶时间，晚点聊？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Draw a conclusion",
+   "meaning": "得出结论",
+   "example": "It's too early to draw a conclusion.",
+   "exampleZh": "现在下结论还太早。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Bridge the gap",
+   "meaning": "弥合分歧",
+   "example": "A small discount bridged the gap.",
+   "exampleZh": "一点小折扣弥合了分歧。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Is it too early to tell?",
+   "meaning": "现在判断是否太早？",
+   "example": "Is it too early to tell if the promo worked?",
+   "exampleZh": "现在判断促销是否有效太早了吗？",
+   "usage": "谨慎评估"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "It's a bit early, but so far ...",
+   "meaning": "有点早，但到目前为止……",
+   "example": "It's a bit early, but so far sales are up.",
+   "exampleZh": "有点早，但目前销售在涨。",
+   "usage": "谨慎回答"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "I'd want to see more data before ...",
+   "meaning": "在……之前我想看更多数据",
+   "example": "I'd want to see more data before cutting the price.",
+   "exampleZh": "降价之前我想看更多数据。",
+   "usage": "谨慎表态"
+  }
+ ]
+}

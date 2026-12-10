@@ -1,0 +1,172 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-03-09",
+ "generatedAt": "2026-12-10T08:21:19.846Z",
+ "generator": "Claude（提前生成）",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Record the transaction",
+   "meaning": "记录交易",
+   "example": "Record the transaction in the correct period.",
+   "exampleZh": "在正确的期间记录交易。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Update the headcount plan",
+   "meaning": "更新人员计划",
+   "example": "We updated the headcount plan after the reorg.",
+   "exampleZh": "重组后我们更新了人员计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the timing difference",
+   "meaning": "解释时间性差异",
+   "example": "The timing difference will reverse in April.",
+   "exampleZh": "时间性差异会在四月转回。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce returns",
+   "meaning": "减少退货",
+   "example": "Better size guides reduced returns.",
+   "exampleZh": "更好的尺码指南减少了退货。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Raise capital",
+   "meaning": "融资",
+   "example": "We may raise capital later this year.",
+   "exampleZh": "今年晚些时候我们可能融资。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Launch a referral bonus",
+   "meaning": "推出推荐奖励",
+   "example": "We launched a referral bonus of 20 euros.",
+   "exampleZh": "我们推出了 20 欧元的推荐奖励。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Grow paid subscribers",
+   "meaning": "增长付费订阅用户",
+   "example": "We grew paid subscribers to 200,000.",
+   "exampleZh": "付费订阅用户增长到 20 万。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Respond to a competitor launch",
+   "meaning": "应对竞品发布",
+   "example": "We need to respond to a competitor launch next week.",
+   "exampleZh": "下周我们需要应对竞品发布。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Improve camera quality",
+   "meaning": "提升摄像头质量",
+   "example": "A better sensor improved camera quality in low light.",
+   "exampleZh": "更好的传感器提升了弱光下的拍照质量。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Smart Glasses",
+   "phrase": "Show live captions",
+   "meaning": "显示实时字幕",
+   "example": "The glasses can show live captions for deaf users.",
+   "exampleZh": "眼镜能为听障用户显示实时字幕。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Defer to someone",
+   "meaning": "听从某人（意见）",
+   "example": "On tax questions, I'll defer to Anna.",
+   "exampleZh": "税务问题我听 Anna 的。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Agree on a handover date",
+   "meaning": "商定交接日期",
+   "example": "Let's agree on a handover date for the project.",
+   "exampleZh": "商定项目交接日期。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be off sick",
+   "meaning": "请病假",
+   "example": "John is off sick today.",
+   "exampleZh": "John 今天请病假。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Talk about failure",
+   "meaning": "谈论失败经历",
+   "example": "When you talk about failure, focus on what you learned.",
+   "exampleZh": "谈失败时聚焦你学到了什么。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Map the dependencies",
+   "meaning": "梳理依赖关系",
+   "example": "Let's map the dependencies before planning.",
+   "exampleZh": "计划前先梳理依赖关系。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Tell me about a mistake you made.",
+   "meaning": "讲一个你犯过的错误。",
+   "example": "Tell me about a mistake you made and how you handled it.",
+   "exampleZh": "讲一个你犯过的错误以及你怎么处理的。",
+   "usage": "面试常见问题"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "Early in my career, I ...",
+   "meaning": "职业早期，我……",
+   "example": "Early in my career, I sent a forecast without checking it.",
+   "exampleZh": "职业早期，我没检查就发了预测。",
+   "usage": "讲失败经历"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Get well soon.",
+   "meaning": "早日康复。",
+   "example": "Tell him to get well soon.",
+   "exampleZh": "告诉他早日康复。",
+   "usage": "祝福病人"
+  }
+ ]
+}
