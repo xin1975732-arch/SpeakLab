@@ -9,11 +9,28 @@
   const unlocked = (ch) => U.today() >= ch.week;
   const done = () => new Set(SL.store.meta.storiesDone || []);
 
+  // 朗读统一用英式口音（雅思常见的 RP 英音）。优先挑自然度高的英国声音，找不到再退回任意 en-GB。
+  const GB_PREF = [/Sonia/i, /Libby/i, /Ryan/i, /Maisie/i, /Thomas/i, /Google UK English Female/i, /Google UK English Male/i, /Hazel/i, /George/i, /Susan/i, /Daniel/i, /Kate/i, /Serena/i];
+  let gbVoice = null, warned = false;
+  function pickGB() {
+    const vs = (global.speechSynthesis.getVoices() || []).filter((v) => /^en[-_]GB/i.test(v.lang) || /United Kingdom|British|\bUK\b/i.test(v.name));
+    if (!vs.length) return null;
+    for (const re of GB_PREF) { const hit = vs.find((v) => re.test(v.name)); if (hit) return hit; }
+    return vs.find((v) => /Natural|Online|Neural/i.test(v.name)) || vs[0];
+  }
+  if (global.speechSynthesis) {
+    gbVoice = pickGB();
+    global.speechSynthesis.addEventListener && global.speechSynthesis.addEventListener('voiceschanged', () => { gbVoice = pickGB() || gbVoice; });
+  }
+
   function speak(text) {
     if (!global.speechSynthesis) return ui.toast('这个浏览器不支持朗读', 'warn');
     global.speechSynthesis.cancel();
+    if (!gbVoice) gbVoice = pickGB();
     const u = new SpeechSynthesisUtterance(text.replace(/\{\{([^|}]+)\|[^}]+\}\}/g, '$1'));
     u.lang = 'en-GB'; u.rate = 0.95;
+    if (gbVoice) u.voice = gbVoice;
+    else if (!warned) { warned = true; ui.toast('这台电脑没有英式英语声音，建议用 Edge 打开（自带英音 Sonia / Ryan）', 'warn'); }
     global.speechSynthesis.speak(u);
   }
 
