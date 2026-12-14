@@ -1,181 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-18",
- "generatedAt": "2026-12-10T21:25:20.032Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:49.222Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Close the quarter",
-   "meaning": "关季度账",
-   "example": "We need to close the quarter by the 22nd.",
-   "exampleZh": "我们要在 22 号前关完季度账。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Budgeting & Forecasting",
-   "phrase": "Phase in the price increase",
-   "meaning": "分阶段提价",
-   "example": "We'll phase in the price increase over three months.",
-   "exampleZh": "我们会在三个月内分阶段提价。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Variance Analysis",
-   "phrase": "Walk through the variances",
-   "meaning": "逐一讲解差异",
-   "example": "Let me walk through the variances by region.",
-   "exampleZh": "我按区域逐一讲解差异。",
+   "phrase": "Hit the full-year target",
+   "meaning": "完成全年目标",
+   "example": "We're on track to hit the full-year target thanks to holiday sales.",
+   "exampleZh": "多亏节日销售，我们有望完成全年目标。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Cost Management",
-   "phrase": "Outsource non-core activities",
-   "meaning": "外包非核心业务",
-   "example": "We outsource non-core activities like payroll.",
-   "exampleZh": "我们把工资核算等非核心业务外包。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Grow the margin",
-   "meaning": "提升利润率",
-   "example": "Premium accessories helped grow the margin by two points.",
-   "exampleZh": "高端配件帮助利润率提升了两个百分点。",
+   "phrase": "Eliminate duplicate tools",
+   "meaning": "砍掉重复工具",
+   "example": "We eliminated duplicate tools and saved 200k in licenses.",
+   "exampleZh": "我们砍掉了重复的工具，省下 20 万许可费。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Prebuild ahead of Chinese New Year",
-   "meaning": "春节前提前备货（避免工厂停工期间断货）",
-   "example": "We need to prebuild ahead of Chinese New Year, so Q1 inventory will spike in January.",
-   "exampleZh": "我们需要在春节前提前备货，所以一季度库存会在一月份冲高。",
-   "chinglish": "Prepare goods before Spring Festival"
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Get hands-on with the device",
-   "meaning": "上手体验设备",
-   "example": "Journalists got hands-on with the device for the first time.",
-   "exampleZh": "记者们第一次上手体验了设备。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Measure conversion by channel",
-   "meaning": "按渠道衡量转化",
-   "example": "We measure conversion by channel to allocate ad spend.",
-   "exampleZh": "我们按渠道衡量转化来分配广告费。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Build a waitlist",
-   "meaning": "建立候补名单",
-   "example": "The demo helped us build a waitlist of 50,000 people.",
-   "exampleZh": "演示帮我们积累了 5 万人的候补名单。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Earn margin on accessories",
-   "meaning": "在配件上赚利润",
-   "example": "Like printers, we earn margin on accessories, not the device.",
-   "exampleZh": "像打印机一样，我们靠配件而不是主机赚钱。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Wrap up with action items",
-   "meaning": "以行动项收尾",
-   "example": "Let's wrap up with action items and owners.",
-   "exampleZh": "我们以行动项和负责人收尾。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Bring someone up to speed",
-   "meaning": "让某人跟上进度",
-   "example": "Can you bring the new analyst up to speed on the model?",
-   "exampleZh": "你能带新分析师熟悉一下模型吗？",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Be swamped",
-   "meaning": "忙得不可开交",
-   "example": "I'm swamped with the quarter-end close this week.",
-   "exampleZh": "这周季度关账忙得不可开交。",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Track expansion revenue",
+   "meaning": "跟踪扩展收入",
+   "example": "Expansion revenue from upgrades now covers our churn.",
+   "exampleZh": "升级带来的扩展收入已经能覆盖流失。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Problem Solving",
-   "phrase": "Find a quick fix",
-   "meaning": "找个临时解决办法",
-   "example": "We found a quick fix, but we still need a permanent solution.",
-   "exampleZh": "我们找到了临时办法，但仍需根本解决。",
+   "phrase": "Set priorities for next year",
+   "meaning": "制定明年的优先事项",
+   "example": "In January we'll set priorities for next year.",
+   "exampleZh": "一月份我们会制定明年的优先事项。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Agree on a price range",
-   "meaning": "就价格区间达成一致",
-   "example": "We agreed on a price range and will finalize next week.",
-   "exampleZh": "我们定了价格区间，下周最终确认。",
+   "subcategory": "Job Interviews",
+   "phrase": "Update your CV",
+   "meaning": "更新简历",
+   "example": "Use the holidays to update your CV with this year's achievements.",
+   "exampleZh": "利用假期把今年的成果更新到简历里。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Business Meetings",
-   "pattern": "What was the reaction to ...?",
-   "meaning": "大家对……的反应怎样？",
-   "example": "What was the reaction to the demo at CES?",
-   "exampleZh": "大家对 CES 演示反应如何？",
-   "usage": "了解反馈"
-  },
-  {
-   "type": "回答",
-   "subcategory": "Daily Communication",
-   "pattern": "Overall it was positive, although ...",
-   "meaning": "总体是正面的，不过……",
-   "example": "Overall it was positive, although some people found it heavy.",
-   "exampleZh": "总体正面，不过有人觉得偏重。",
-   "usage": "先总后分"
-  },
-  {
    "type": "思考",
-   "subcategory": "Problem Solving",
-   "pattern": "It might be worth ...",
-   "meaning": "也许值得……",
-   "example": "It might be worth testing a lower price in one market.",
-   "exampleZh": "也许值得在一个市场测试低价。",
-   "usage": "委婉提建议"
+   "subcategory": "Daily Communication",
+   "pattern": "It's been quite a year.",
+   "meaning": "这一年真不容易/真精彩。",
+   "example": "It's been quite a year, hasn't it?",
+   "exampleZh": "这一年可真不简单，对吧？",
+   "usage": "年末感慨"
   },
   {
-   "type": "过渡",
-   "subcategory": "Business Meetings",
-   "pattern": "Let's move on to the next item.",
-   "meaning": "我们进入下一项。",
-   "example": "Let's move on to the next item: hiring.",
-   "exampleZh": "进入下一项：招聘。",
-   "usage": "主持会议"
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "What are you looking forward to this year?",
+   "meaning": "你今年最期待什么？",
+   "example": "What are you looking forward to this year?",
+   "exampleZh": "你今年最期待什么？",
+   "usage": "新年话题"
   }
  ]
 }

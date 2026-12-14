@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-19",
+ "generatedAt": "2026-12-14T15:57:53.476Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Spot opportunities in the data",
+   "meaning": "从数据中发现机会",
+   "example": "Good BPs spot opportunities in the data, not just risks.",
+   "exampleZh": "好的 BP 能从数据里发现机会，而不只是风险。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Discuss the root causes",
+   "meaning": "讨论根本原因",
+   "example": "Let's discuss the root causes of the overspend.",
+   "exampleZh": "讨论一下超支的根本原因。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Grow enterprise revenue",
+   "meaning": "增长企业收入",
+   "example": "We want to grow enterprise revenue to 30% of total.",
+   "exampleZh": "我们希望企业收入占比达到 30%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Touch base later",
+   "meaning": "稍后再碰一下",
+   "example": "Let's touch base later today.",
+   "exampleZh": "今天晚些时候再碰一下。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Trade off price and volume",
+   "meaning": "用价格换销量",
+   "example": "We can trade off price and volume.",
+   "exampleZh": "我们可以在价格和量之间做交换。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Sure, what do you need?",
+   "meaning": "当然，你需要什么？",
+   "example": "Sure, what do you need?",
+   "exampleZh": "当然，需要什么？",
+   "usage": "回应请求"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "To be fair, ...",
+   "meaning": "说句公道话，……",
+   "example": "To be fair, the market was tough for everyone.",
+   "exampleZh": "说句公道话，市场对谁都难。",
+   "usage": "平衡观点"
+  }
+ ]
+}

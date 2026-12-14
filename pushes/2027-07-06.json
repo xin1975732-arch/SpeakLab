@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-06",
+ "generatedAt": "2026-12-14T15:57:55.315Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Lower the guidance",
+   "meaning": "下调指引",
+   "example": "We may lower the guidance if demand stays weak.",
+   "exampleZh": "如果需求持续疲软，我们可能下调指引。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Understand the margin drivers",
+   "meaning": "理解利润驱动因素",
+   "example": "Let's understand the margin drivers by product.",
+   "exampleZh": "按产品理解利润驱动因素。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Charge back the supplier",
+   "meaning": "向供应商索赔扣款",
+   "example": "The defect was in their batteries, so we'll charge back the supplier for the rework cost.",
+   "exampleZh": "缺陷出在他们的电池上，所以返工成本我们会向供应商索赔。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Revisit the terms",
+   "meaning": "重新审视条款",
+   "example": "We'll revisit the terms in six months.",
+   "exampleZh": "六个月后我们会重新审视条款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Fix the process",
+   "meaning": "修正流程",
+   "example": "Don't blame people; fix the process.",
+   "exampleZh": "别怪人，改流程。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What's the one thing we need to fix?",
+   "meaning": "我们最需要修复的一件事是什么？",
+   "example": "What's the one thing we need to fix this quarter?",
+   "exampleZh": "本季度最需要修复的是什么？",
+   "usage": "聚焦"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "If we fix ..., everything else follows.",
+   "meaning": "如果修好……，其他都会跟上。",
+   "example": "If we fix supply, everything else follows.",
+   "exampleZh": "供应解决了，其他都会跟上。",
+   "usage": "指出关键"
+  }
+ ]
+}

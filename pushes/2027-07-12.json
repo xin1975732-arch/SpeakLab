@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-12",
+ "generatedAt": "2026-12-14T15:57:55.568Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for growth",
+   "meaning": "为增长做计划",
+   "example": "We plan for growth of 30% this year.",
+   "exampleZh": "我们计划今年增长 30%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Review margins monthly",
+   "meaning": "每月审查利润率",
+   "example": "We review margins monthly with the product team.",
+   "exampleZh": "我们每月和产品团队审查利润率。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Charge a subscription fee",
+   "meaning": "收取订阅费",
+   "example": "We charge a subscription fee for cloud storage.",
+   "exampleZh": "我们对云存储收订阅费。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be in a hurry",
+   "meaning": "赶时间",
+   "example": "Sorry, I'm in a hurry; can we talk later?",
+   "exampleZh": "抱歉我赶时间，晚点聊？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Draw a conclusion",
+   "meaning": "得出结论",
+   "example": "It's too early to draw a conclusion.",
+   "exampleZh": "现在下结论还太早。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Over to you, ...",
+   "meaning": "交给你了，……",
+   "example": "Over to you, Maria.",
+   "exampleZh": "Maria，交给你了。",
+   "usage": "交棒"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "What does career progression look like here?",
+   "meaning": "这里的职业发展路径是怎样的？",
+   "example": "What does career progression look like here?",
+   "exampleZh": "这里的职业发展路径是怎样的？",
+   "usage": "面试反问"
+  }
+ ]
+}

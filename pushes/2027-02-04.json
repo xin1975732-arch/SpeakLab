@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-04",
- "generatedAt": "2026-12-10T21:25:21.256Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:49.726Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Classify the expense",
-   "meaning": "对费用进行分类",
-   "example": "Should we classify the expense as R&D or marketing?",
-   "exampleZh": "这笔费用应该归为研发还是市场？",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Rank products by profitability",
+   "meaning": "按盈利能力给产品排序",
+   "example": "We ranked products by profitability and found five loss-makers.",
+   "exampleZh": "我们按盈利能力给产品排序，发现五个亏损产品。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Lock the budget",
-   "meaning": "锁定预算",
-   "example": "Once we lock the budget, changes need CFO approval.",
-   "exampleZh": "预算锁定后，修改需要 CFO 批准。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Variance Analysis",
-   "phrase": "Present the variance waterfall",
-   "meaning": "展示差异瀑布图",
-   "example": "A variance waterfall makes the story easy to follow.",
-   "exampleZh": "差异瀑布图让逻辑一目了然。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Business Partnering",
-   "phrase": "Drive accountability",
-   "meaning": "推动问责",
-   "example": "Monthly reviews drive accountability for the targets.",
-   "exampleZh": "月度复盘推动对目标的问责。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Standardize the components",
-   "meaning": "统一元器件",
-   "example": "Standardizing the components across models cut costs.",
-   "exampleZh": "各型号统一元器件后降低了成本。",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan for seasonal cash needs",
+   "meaning": "为季节性资金需求做计划",
+   "example": "We plan for seasonal cash needs before the summer build.",
+   "exampleZh": "夏季备货前，我们为季节性资金需求做计划。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Ship with more memory",
-   "meaning": "配更大内存出货",
-   "example": "The pro model ships with more memory for AI tasks.",
-   "exampleZh": "专业版配更大内存出货，用于 AI 任务。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Subscription Model",
-   "phrase": "Create a bundle offer",
-   "meaning": "打造套餐优惠",
-   "example": "We created a bundle offer of glasses plus one year of service.",
-   "exampleZh": "我们推出眼镜加一年服务的套餐。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Calculate gross margin on services",
-   "meaning": "计算服务毛利",
-   "example": "Gross margin on services is above 70%.",
-   "exampleZh": "服务毛利超过 70%。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Drive footfall to stores",
-   "meaning": "为门店引流",
-   "example": "The launch event drove footfall to stores.",
-   "exampleZh": "发布活动给门店带来了客流。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Reach a consensus forecast",
-   "meaning": "达成各部门一致的需求预测",
-   "example": "Sales says 80k and supply chain says 60k; we need to reach a consensus forecast by Friday.",
-   "exampleZh": "销售说八万台，供应链说六万台，我们得在周五前达成一致的预测。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Let someone finish",
-   "meaning": "让人说完",
-   "example": "Please let her finish, then you can respond.",
-   "exampleZh": "请让她说完，你再回应。",
+   "subcategory": "Product Economics",
+   "phrase": "Improve the attach rate",
+   "meaning": "提升附加销售率",
+   "example": "Improving the attach rate of cases and warranties adds margin.",
+   "exampleZh": "提升保护壳和延保的附加率能增加利润。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Cross-functional Collaboration",
-   "phrase": "Get on the same page",
-   "meaning": "统一认识",
-   "example": "Let's get on the same page about what \"launch\" means.",
-   "exampleZh": "我们先统一“发布”是什么意思。",
+   "phrase": "Work closely with ...",
+   "meaning": "与……紧密合作",
+   "example": "I work closely with the supply chain team on cost.",
+   "exampleZh": "我在成本上与供应链团队紧密合作。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Daily Communication",
-   "phrase": "Have a lot going on",
-   "meaning": "事情很多",
-   "example": "I have a lot going on this week, but I'll send it Friday.",
-   "exampleZh": "我这周事很多，但周五会发给你。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Explore the alternatives",
-   "meaning": "探索替代方案",
-   "example": "Let's explore the alternatives before signing.",
-   "exampleZh": "签之前我们先看看替代方案。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Job Interviews",
-   "phrase": "Prepare questions for the interviewer",
-   "meaning": "为面试官准备问题",
-   "example": "Always prepare questions for the interviewer.",
-   "exampleZh": "一定要为面试官准备问题。",
+   "phrase": "Touch on a topic",
+   "meaning": "简单提及某话题",
+   "example": "In the email, I'll briefly touch on the budget.",
+   "exampleZh": "邮件里我会简单提一下预算。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Business Meetings",
-   "pattern": "Could you elaborate on ...?",
-   "meaning": "你能详细说说……吗？",
-   "example": "Could you elaborate on the risks in the supply chain?",
-   "exampleZh": "你能详细说说供应链的风险吗？",
-   "usage": "正式场合追问"
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let me see if I've got this right.",
+   "meaning": "我看看我理解对没有。",
+   "example": "Let me see if I've got this right: costs went up but volume stayed flat?",
+   "exampleZh": "我看看理解得对不对：成本涨了但销量没变？",
+   "usage": "边整理思路边确认"
   },
   {
-   "type": "回答",
+   "type": "过渡",
    "subcategory": "Business Meetings",
-   "pattern": "Sure. Basically, ...",
-   "meaning": "当然。基本上……",
-   "example": "Sure. Basically, we rely on one supplier for the display.",
-   "exampleZh": "当然。基本上我们显示屏只靠一家供应商。",
-   "usage": "展开解释"
-  },
-  {
-   "type": "回应",
-   "subcategory": "Negotiation",
-   "pattern": "Let's see what we can do.",
-   "meaning": "我们看看能做些什么。",
-   "example": "I can't promise, but let's see what we can do.",
-   "exampleZh": "不能保证，但我们看看能做什么。",
-   "usage": "不拒绝也不承诺"
+   "pattern": "Turning to ...",
+   "meaning": "转到……",
+   "example": "Turning to cash, we ended the year above plan.",
+   "exampleZh": "转到现金方面，我们年底高于计划。",
+   "usage": "汇报中切换板块"
   }
  ]
 }

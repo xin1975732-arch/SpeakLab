@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-12",
+ "generatedAt": "2026-12-14T15:57:53.205Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Support pricing decisions",
+   "meaning": "支持定价决策",
+   "example": "Finance supports pricing decisions with elasticity analysis.",
+   "exampleZh": "财务用弹性分析支持定价决策。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Optimize logistics routes",
+   "meaning": "优化物流线路",
+   "example": "Optimizing logistics routes cut freight costs by 8%.",
+   "exampleZh": "优化物流线路让运费降了 8%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Hit a sweet spot on price",
+   "meaning": "找到价格甜蜜点",
+   "example": "At 349, we hit a sweet spot on price.",
+   "exampleZh": "349 是价格的甜蜜点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Make the most of the time",
+   "meaning": "充分利用时间",
+   "example": "Let's make the most of the time we have.",
+   "exampleZh": "我们充分利用现有时间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Agree on a timeline",
+   "meaning": "商定时间表",
+   "example": "Let's agree on a timeline with clear milestones.",
+   "exampleZh": "商定一个带明确里程碑的时间表。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Who's taking the lead on ...?",
+   "meaning": "……谁牵头？",
+   "example": "Who's taking the lead on the Easter promo?",
+   "exampleZh": "复活节促销谁牵头？",
+   "usage": "明确负责人"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "... is leading that.",
+   "meaning": "……在牵头。",
+   "example": "Maria is leading that.",
+   "exampleZh": "Maria 在牵头。",
+   "usage": "回答负责人"
+  }
+ ]
+}

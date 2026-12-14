@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-02",
+ "generatedAt": "2026-12-14T15:57:53.978Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Reduce days inventory outstanding",
+   "meaning": "降低存货周转天数",
+   "example": "We reduced days inventory outstanding from 60 to 45.",
+   "exampleZh": "我们把存货周转天数从 60 降到 45。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the investor presentation",
+   "meaning": "准备投资者演示材料",
+   "example": "We're preparing the investor presentation for March.",
+   "exampleZh": "我们在准备三月的投资者演示材料。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Grow paid subscribers",
+   "meaning": "增长付费订阅用户",
+   "example": "We grew paid subscribers to 200,000.",
+   "exampleZh": "付费订阅用户增长到 20 万。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Reflect on what worked",
+   "meaning": "反思哪些有效",
+   "example": "Reflect on what worked and what didn't.",
+   "exampleZh": "反思什么有效、什么无效。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Finalize the contract",
+   "meaning": "最终确定合同",
+   "example": "We'll finalize the contract next week.",
+   "exampleZh": "下周我们最终确定合同。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "What are you up to this weekend?",
+   "meaning": "这周末你干嘛？",
+   "example": "What are you up to this weekend?",
+   "exampleZh": "这周末你有什么打算？",
+   "usage": "周五寒暄"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "I'm planning to ...",
+   "meaning": "我打算……",
+   "example": "I'm planning to visit Lake Balaton.",
+   "exampleZh": "我打算去巴拉顿湖。",
+   "usage": "回答计划"
+  }
+ ]
+}

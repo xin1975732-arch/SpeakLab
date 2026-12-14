@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-05",
+ "generatedAt": "2026-12-14T15:57:55.255Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Raise capital",
+   "meaning": "融资",
+   "example": "We may raise capital later this year.",
+   "exampleZh": "今年晚些时候我们可能融资。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Release the results",
+   "meaning": "发布业绩",
+   "example": "We release the results at 7 a.m.",
+   "exampleZh": "我们早上七点发布业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Improve net retention",
+   "meaning": "改善净留存",
+   "example": "Upsells improved net retention.",
+   "exampleZh": "追加销售改善了净留存。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Set a clear goal",
+   "meaning": "设定明确目标",
+   "example": "Set a clear goal for each meeting.",
+   "exampleZh": "每次会议设定明确目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Feel refreshed",
+   "meaning": "感觉焕然一新",
+   "example": "I feel refreshed after the weekend.",
+   "exampleZh": "周末后我感觉焕然一新。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "It's ... months, but it may be negotiable.",
+   "meaning": "……个月，但可以商量。",
+   "example": "It's two months, but it may be negotiable.",
+   "exampleZh": "两个月，但可以商量。",
+   "usage": "回答通知期"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "That covers everything.",
+   "meaning": "都讲到了。",
+   "example": "I think that covers everything. Thanks!",
+   "exampleZh": "我想都讲到了，谢谢！",
+   "usage": "结束"
+  }
+ ]
+}

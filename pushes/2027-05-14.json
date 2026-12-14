@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-14",
+ "generatedAt": "2026-12-14T15:57:53.314Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Investigate the gap",
+   "meaning": "调查差距",
+   "example": "Let's investigate the gap between orders and revenue.",
+   "exampleZh": "调查一下订单和收入之间的差距。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Manage cash tightly",
+   "meaning": "严控现金",
+   "example": "Until the launch, we manage cash tightly.",
+   "exampleZh": "发布前我们严控现金。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Track our liability for ODM inventory",
+   "meaning": "跟踪我们对 ODM 处备料的付款责任",
+   "example": "If we cancel the order, we still have to track our liability for ODM inventory bought on our forecast.",
+   "exampleZh": "即使取消订单，我们仍要跟踪 ODM 按我们预测备的料所对应的付款责任。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Run a workshop",
+   "meaning": "举办研讨会",
+   "example": "We'll run a workshop on pricing next week.",
+   "exampleZh": "下周我们举办定价研讨会。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Be transparent",
+   "meaning": "保持透明",
+   "example": "Be transparent about risks early.",
+   "exampleZh": "尽早透明地沟通风险。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Good idea, let's take five.",
+   "meaning": "好主意，休息五分钟。",
+   "example": "Good idea, let's take five.",
+   "exampleZh": "好主意，休息五分钟。",
+   "usage": "同意休息"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "I have a feeling that ...",
+   "meaning": "我有种感觉……",
+   "example": "I have a feeling that the issue is in the data feed.",
+   "exampleZh": "我感觉问题出在数据源上。",
+   "usage": "表达直觉"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-13",
+ "generatedAt": "2026-12-14T15:57:53.260Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the year-end pack",
+   "meaning": "准备年终报告包",
+   "example": "We prepare the year-end pack for the group.",
+   "exampleZh": "我们为集团准备年终报告包。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Approve the capital budget",
+   "meaning": "批准资本预算",
+   "example": "The board approved the capital budget for the new line.",
+   "exampleZh": "董事会批准了新产线的资本预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Report monthly churn",
+   "meaning": "报告月流失率",
+   "example": "We report monthly churn to the board.",
+   "exampleZh": "我们向董事会报告月流失率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Avoid the same mistake",
+   "meaning": "避免重蹈覆辙",
+   "example": "A checklist will help us avoid the same mistake.",
+   "exampleZh": "一份清单能帮我们避免重蹈覆辙。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Reject an offer",
+   "meaning": "拒绝报价",
+   "example": "We rejected the offer because the terms were too short.",
+   "exampleZh": "我们拒绝了报价，因为账期太短。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Okay, let's call it there.",
+   "meaning": "好，就到这里。",
+   "example": "Okay, let's call it there. Thanks, everyone.",
+   "exampleZh": "好，就到这，谢谢大家。",
+   "usage": "结束会议"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Shall we take a short break?",
+   "meaning": "我们休息一下好吗？",
+   "example": "We've been going for an hour. Shall we take a short break?",
+   "exampleZh": "开了一小时了，休息一下？",
+   "usage": "提议休息"
+  }
+ ]
+}

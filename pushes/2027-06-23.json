@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-23",
+ "generatedAt": "2026-12-14T15:57:54.780Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Lower the overhead rate",
+   "meaning": "降低间接费用率",
+   "example": "Growing revenue lowers the overhead rate.",
+   "exampleZh": "收入增长会降低间接费用率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Reconcile the bank accounts",
+   "meaning": "对银行账",
+   "example": "We reconcile the bank accounts every week.",
+   "exampleZh": "我们每周对银行账。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Increase conversion on mobile",
+   "meaning": "提升移动端转化",
+   "example": "A faster page increased conversion on mobile.",
+   "exampleZh": "更快的页面提升了移动端转化。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be off sick",
+   "meaning": "请病假",
+   "example": "John is off sick today.",
+   "exampleZh": "John 今天请病假。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Map the dependencies",
+   "meaning": "梳理依赖关系",
+   "example": "Let's map the dependencies before planning.",
+   "exampleZh": "计划前先梳理依赖关系。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Are you doing anything for Easter?",
+   "meaning": "复活节有什么安排？",
+   "example": "Are you doing anything for Easter?",
+   "exampleZh": "复活节有安排吗？",
+   "usage": "节日寒暄"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "We're heading to ... for a few days.",
+   "meaning": "我们去……玩几天。",
+   "example": "We're heading to Vienna for a few days.",
+   "exampleZh": "我们去维也纳玩几天。",
+   "usage": "说计划"
+  }
+ ]
+}

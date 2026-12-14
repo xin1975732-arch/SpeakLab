@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-05",
- "generatedAt": "2026-12-10T21:25:57.032Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:51.773Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Finalize the Q1 numbers",
-   "meaning": "确定一季度数字",
-   "example": "We'll finalize the Q1 numbers on Wednesday.",
-   "exampleZh": "我们周三确定一季度数字。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Budgeting & Forecasting",
-   "phrase": "Update the outlook for the year",
-   "meaning": "更新全年展望",
-   "example": "After Q1, we'll update the outlook for the year.",
-   "exampleZh": "一季度后我们更新全年展望。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Variance Analysis",
-   "phrase": "Spot a negative trend",
-   "meaning": "发现负面趋势",
-   "example": "We spotted a negative trend in repeat orders.",
-   "exampleZh": "我们发现复购有负面趋势。",
+   "phrase": "Build a three-year plan",
+   "meaning": "做三年计划",
+   "example": "We build a three-year plan to support the fundraising.",
+   "exampleZh": "我们做三年计划来支持融资。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Cash Flow",
-   "phrase": "Build up inventory ahead of launch",
-   "meaning": "发布前备货",
-   "example": "We'll build up inventory ahead of launch, which ties up cash.",
-   "exampleZh": "发布前我们会备货，这会占用现金。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Reduce energy costs",
-   "meaning": "降低能源成本",
-   "example": "New equipment will reduce energy costs at the factory.",
-   "exampleZh": "新设备会降低工厂能源成本。",
+   "phrase": "Manage FX risk",
+   "meaning": "管理汇率风险",
+   "example": "We manage FX risk by matching currency inflows and outflows.",
+   "exampleZh": "我们通过匹配外币收支来管理汇率风险。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Choose between cost and performance",
-   "meaning": "在成本与性能间选择",
-   "example": "We had to choose between cost and performance.",
-   "exampleZh": "我们不得不在成本和性能之间选择。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Set up supply chain financing",
-   "meaning": "搭建供应链金融（让供应商提前从银行拿到货款）",
-   "example": "If we set up supply chain financing, suppliers get paid early and we can still pay at 90 days.",
-   "exampleZh": "如果搭建供应链金融，供应商能提前拿到钱，我们仍然可以 90 天后付款。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Subscription Model",
-   "phrase": "Extend the trial period",
-   "meaning": "延长试用期",
-   "example": "We extended the trial period to 60 days.",
-   "exampleZh": "我们把试用期延长到 60 天。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Integrate with fitness apps",
-   "meaning": "与健身应用集成",
-   "example": "The glasses integrate with fitness apps for runners.",
-   "exampleZh": "眼镜为跑步者集成健身应用。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Build a creator economy",
-   "meaning": "打造创作者经济",
-   "example": "We want to build a creator economy around our device.",
-   "exampleZh": "我们想围绕设备打造创作者经济。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Agree on owners",
-   "meaning": "确定负责人",
-   "example": "Let's agree on owners for each action.",
-   "exampleZh": "给每个行动项确定负责人。",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Reach a consensus forecast",
+   "meaning": "达成各部门一致的需求预测",
+   "example": "Sales says 80k and supply chain says 60k; we need to reach a consensus forecast by Friday.",
+   "exampleZh": "销售说八万台，供应链说六万台，我们得在周五前达成一致的预测。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Cross-functional Collaboration",
-   "phrase": "Get a decision from someone",
-   "meaning": "让某人拍板",
-   "example": "We need to get a decision from the VP by Friday.",
-   "exampleZh": "周五前要让 VP 拍板。",
+   "phrase": "Bridge two teams",
+   "meaning": "在两个团队间搭桥",
+   "example": "As BP, I often bridge the product and sales teams.",
+   "exampleZh": "作为 BP，我常在产品和销售之间搭桥。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Daily Communication",
-   "phrase": "Get back into the swing of things",
-   "meaning": "重新进入状态",
-   "example": "I'm getting back into the swing of things after the break.",
-   "exampleZh": "假期后我在重新进入状态。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Negotiate the renewal",
-   "meaning": "谈续约",
-   "example": "We'll negotiate the renewal in May.",
-   "exampleZh": "五月我们谈续约。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Scope the problem",
-   "meaning": "界定问题范围",
-   "example": "First, scope the problem: which products and markets?",
-   "exampleZh": "首先界定问题范围：哪些产品和市场？",
+   "phrase": "Bump into someone",
+   "meaning": "偶遇某人",
+   "example": "I bumped into the CFO in the elevator.",
+   "exampleZh": "我在电梯里碰到了 CFO。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Business Meetings",
-   "pattern": "How did Q1 land?",
-   "meaning": "一季度最终怎样？",
-   "example": "How did Q1 land against forecast?",
-   "exampleZh": "一季度和预测比最终怎样？",
-   "usage": "口语问结果"
-  },
-  {
    "type": "回答",
-   "subcategory": "Business Meetings",
-   "pattern": "We landed slightly below ..., mainly because ...",
-   "meaning": "我们略低于……，主要因为……",
-   "example": "We landed slightly below forecast, mainly because of delays.",
-   "exampleZh": "略低于预测，主要因为延迟。",
-   "usage": "报告结果"
+   "subcategory": "Problem Solving",
+   "pattern": "Yes, it happened last year when ...",
+   "meaning": "是的，去年……时发生过",
+   "example": "Yes, it happened last year when we changed the ERP.",
+   "exampleZh": "是的，去年换 ERP 时发生过。",
+   "usage": "分享经验"
   },
   {
-   "type": "过渡",
-   "subcategory": "Business Meetings",
-   "pattern": "With that, let me turn to ...",
-   "meaning": "说完这个，我转到……",
-   "example": "With that, let me turn to the Q2 outlook.",
-   "exampleZh": "说完这个，我转到二季度展望。",
-   "usage": "过渡"
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Glad to hear it.",
+   "meaning": "很高兴听到这个。",
+   "example": "The shipment arrived. — Glad to hear it.",
+   "exampleZh": "货到了。——那太好了。",
+   "usage": "回应好消息"
   }
  ]
 }

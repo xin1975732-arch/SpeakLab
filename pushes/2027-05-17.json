@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-17",
+ "generatedAt": "2026-12-14T15:57:53.369Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce rework",
+   "meaning": "减少返工",
+   "example": "Clear specifications reduce rework in production.",
+   "exampleZh": "清晰的规格能减少生产返工。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Recognize an impairment",
+   "meaning": "确认减值",
+   "example": "We recognized an impairment on the old product line.",
+   "exampleZh": "我们对旧产品线确认了减值。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Defend the ASP",
+   "meaning": "守住平均售价（ASP）",
+   "example": "Retailers are pushing for discounts, but we have to defend the ASP until the summer.",
+   "exampleZh": "零售商在压折扣，但我们必须把平均售价守到夏天。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Thank the interviewer",
+   "meaning": "感谢面试官",
+   "example": "Thank the interviewer for their time at the end.",
+   "exampleZh": "最后感谢面试官抽出时间。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Take a fresh look",
+   "meaning": "重新审视",
+   "example": "Let's take a fresh look at the cost structure.",
+   "exampleZh": "我们重新审视一下成本结构。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Tell me about a mistake you made.",
+   "meaning": "讲一个你犯过的错误。",
+   "example": "Tell me about a mistake you made and how you handled it.",
+   "exampleZh": "讲一个你犯过的错误以及你怎么处理的。",
+   "usage": "面试常见问题"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "Early in my career, I ...",
+   "meaning": "职业早期，我……",
+   "example": "Early in my career, I sent a forecast without checking it.",
+   "exampleZh": "职业早期，我没检查就发了预测。",
+   "usage": "讲失败经历"
+  }
+ ]
+}

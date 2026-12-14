@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-15",
+ "generatedAt": "2026-12-14T15:57:54.446Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Publish the annual results",
+   "meaning": "发布年度业绩",
+   "example": "We publish the annual results on March 10.",
+   "exampleZh": "我们 3 月 10 日发布年度业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Highlight the top three drivers",
+   "meaning": "突出前三大驱动因素",
+   "example": "Highlight the top three drivers of the variance.",
+   "exampleZh": "突出差异的前三大驱动因素。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Calculate inventory turns",
+   "meaning": "计算库存周转次数",
+   "example": "When you calculate inventory turns by SKU, the accessories turn only twice a year.",
+   "exampleZh": "按 SKU 算库存周转后，配件一年只周转两次。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Show your enthusiasm",
+   "meaning": "表现出热情",
+   "example": "Show your enthusiasm for the product.",
+   "exampleZh": "表现出你对产品的热情。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep it on schedule",
+   "meaning": "按时进行",
+   "example": "Let's keep it on schedule; we have a hard stop at five.",
+   "exampleZh": "按时进行，五点必须结束。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Can we reschedule?",
+   "meaning": "我们能改期吗？",
+   "example": "Something came up. Can we reschedule?",
+   "exampleZh": "临时有事，能改期吗？",
+   "usage": "请求改期"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Sure, how about ...?",
+   "meaning": "当然，……怎么样？",
+   "example": "Sure, how about Thursday at ten?",
+   "exampleZh": "当然，周四十点怎么样？",
+   "usage": "提出新时间"
+  }
+ ]
+}

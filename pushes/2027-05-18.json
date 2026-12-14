@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-18",
+ "generatedAt": "2026-12-14T15:57:53.418Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Translate targets into budgets",
+   "meaning": "把目标转化为预算",
+   "example": "We translate targets into budgets for each team.",
+   "exampleZh": "我们把目标转化为每个团队的预算。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Assess product line profitability",
+   "meaning": "评估产品线盈利能力",
+   "example": "We assess product line profitability twice a year.",
+   "exampleZh": "我们每年评估两次产品线盈利能力。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Balance price and features",
+   "meaning": "平衡价格与功能",
+   "example": "We need to balance price and features in the mid-range model.",
+   "exampleZh": "中端机型要平衡价格和功能。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Share an update",
+   "meaning": "分享进展",
+   "example": "Let me share an update on the supplier talks.",
+   "exampleZh": "我分享一下供应商谈判的进展。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Avoid working in silos",
+   "meaning": "避免各自为政",
+   "example": "Avoid working in silos; share the forecast early.",
+   "exampleZh": "避免各自为政，尽早分享预测。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Get well soon.",
+   "meaning": "早日康复。",
+   "example": "Tell him to get well soon.",
+   "exampleZh": "告诉他早日康复。",
+   "usage": "祝福病人"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Could you do me a favor?",
+   "meaning": "能帮我个忙吗？",
+   "example": "Could you do me a favor and send me the file?",
+   "exampleZh": "能帮个忙把文件发我吗？",
+   "usage": "请求帮助"
+  }
+ ]
+}

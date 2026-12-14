@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-02",
- "generatedAt": "2026-12-10T21:25:22.993Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:50.566Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
    "subcategory": "Financial Reporting",
-   "phrase": "Explain non-GAAP measures",
-   "meaning": "解释非 GAAP 指标",
-   "example": "We explain non-GAAP measures in a reconciliation table.",
-   "exampleZh": "我们用调节表解释非 GAAP 指标。",
+   "phrase": "Restate prior periods",
+   "meaning": "重述以前期间",
+   "example": "After the policy change, we had to restate prior periods for comparability.",
+   "exampleZh": "政策变更后，为了可比性我们重述了以前期间。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Budgeting & Forecasting",
-   "phrase": "Re-phase the spend",
-   "meaning": "重新安排支出节奏",
-   "example": "We re-phased the spend to the second half.",
-   "exampleZh": "我们把支出重新安排到下半年。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Calculate the incremental margin",
-   "meaning": "计算增量利润",
-   "example": "Calculate the incremental margin of the new channel.",
-   "exampleZh": "计算新渠道的增量利润。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Business Partnering",
-   "phrase": "Bring an external perspective",
-   "meaning": "带来外部视角",
-   "example": "Analyst reports bring an external perspective.",
-   "exampleZh": "分析师报告带来外部视角。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Monitor commodity prices",
-   "meaning": "监控大宗商品价格",
-   "example": "We monitor commodity prices like lithium.",
-   "exampleZh": "我们监控锂等大宗商品价格。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Track gross merchandise value",
-   "meaning": "跟踪商品交易总额（GMV）",
-   "example": "We track gross merchandise value on the marketplace.",
-   "exampleZh": "我们跟踪平台的 GMV。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Balance price and features",
-   "meaning": "平衡价格与功能",
-   "example": "We need to balance price and features in the mid-range model.",
-   "exampleZh": "中端机型要平衡价格和功能。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Grow enterprise revenue",
-   "meaning": "增长企业收入",
-   "example": "We want to grow enterprise revenue to 30% of total.",
-   "exampleZh": "我们希望企业收入占比达到 30%。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Model the price-down curve",
-   "meaning": "建立产品生命周期内的降价曲线模型",
-   "example": "Once we model the price-down curve, the lifetime margin is lower than the launch margin suggests.",
-   "exampleZh": "把降价曲线建进模型后，整个生命周期的毛利率比上市时看到的要低。",
+   "phrase": "Agree top-down targets",
+   "meaning": "确定自上而下的目标",
+   "example": "The board agreed top-down targets before regions submitted their plans.",
+   "exampleZh": "在各区域提交计划前，董事会先定了自上而下的目标。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Win a carrier deal",
-   "meaning": "拿下运营商合作",
-   "example": "We won a carrier deal in Spain.",
-   "exampleZh": "我们在西班牙拿下了运营商合作。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Clarify the decision rights",
-   "meaning": "明确决策权",
-   "example": "Let's clarify the decision rights: who decides price?",
-   "exampleZh": "明确决策权：谁定价？",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Collaborate on the forecast",
-   "meaning": "合作做预测",
-   "example": "Sales and finance collaborate on the forecast.",
-   "exampleZh": "销售和财务合作做预测。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Stay in touch",
-   "meaning": "保持联系",
-   "example": "It was great meeting you; let's stay in touch.",
-   "exampleZh": "很高兴认识你，保持联系。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Strike a balance",
-   "meaning": "取得平衡",
-   "example": "We struck a balance between price and volume.",
-   "exampleZh": "我们在价格和量之间取得了平衡。",
+   "phrase": "Accrue for price protection",
+   "meaning": "计提价格保护（降价时补偿渠道库存差价）",
+   "example": "Since we're cutting the price next month, we need to accrue for price protection on units still in the channel.",
+   "exampleZh": "既然下个月要降价，我们需要对渠道里还没卖掉的货计提价格保护。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Job Interviews",
-   "phrase": "Research the industry",
-   "meaning": "研究行业",
-   "example": "Research the industry trends before the interview.",
-   "exampleZh": "面试前研究行业趋势。",
+   "phrase": "Explain a gap in your CV",
+   "meaning": "解释简历空档",
+   "example": "Be honest when you explain a gap in your CV.",
+   "exampleZh": "解释简历空档时要坦诚。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Bring someone up to speed",
+   "meaning": "让某人跟上进度",
+   "example": "Can you bring the new analyst up to speed on the model?",
+   "exampleZh": "你能带新分析师熟悉一下模型吗？",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Cross-functional Collaboration",
-   "pattern": "How should we handle ...?",
-   "meaning": "我们该怎么处理……？",
-   "example": "How should we handle the returns in the forecast?",
-   "exampleZh": "预测里的退货该怎么处理？",
-   "usage": "征求处理方式"
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "I'm on the fence about ...",
+   "meaning": "我对……拿不定主意",
+   "example": "I'm on the fence about the second supplier.",
+   "exampleZh": "第二家供应商我还拿不定主意。",
+   "usage": "表示犹豫"
   },
   {
-   "type": "回答",
-   "subcategory": "Cross-functional Collaboration",
-   "pattern": "I'd suggest we ...",
-   "meaning": "我建议我们……",
-   "example": "I'd suggest we show them as a separate line.",
-   "exampleZh": "我建议单独列一行。",
-   "usage": "给出建议"
-  },
-  {
-   "type": "回应",
+   "type": "总结",
    "subcategory": "Daily Communication",
-   "pattern": "Likewise.",
-   "meaning": "我也是。",
-   "example": "Nice to meet you. — Likewise.",
-   "exampleZh": "很高兴认识你。——我也是。",
-   "usage": "回应客套"
+   "pattern": "That's all for this week.",
+   "meaning": "这周就这些。",
+   "example": "That's all for this week. Thanks, everyone!",
+   "exampleZh": "这周就这些，谢谢大家！",
+   "usage": "周会结束语"
   }
  ]
 }

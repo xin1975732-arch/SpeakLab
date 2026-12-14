@@ -8,7 +8,11 @@
     VERSION: '1.2.0',
     SCHEMA: 2,
     OFFICIAL_START: '2026-11-25', // 正式学习批次起点
-    DAILY_NEW: 15,
+    DAILY_NEW: 5, // 2026-12-15 起每个工作日 5 个（Money 12-14 决定：总量上限 1000，以复习为主）
+    DAILY_NEW_BEFORE: 15, // 2026-12-14 及以前的批次标准为 15 个
+    DAILY_NEW_FROM: '2026-12-15',
+    VOCAB_CAP: 1000,
+    dailyNew(date) { return date && date < '2026-12-15' ? 15 : 5; },
     SAMPLE_MIN: 30, // 已测词少于此数时，熟练率标注“样本不足”
 
     // 艾宾浩斯节点（相对实际学习日期）
@@ -49,7 +53,7 @@
     ],
 
     WEEKDAY_TASKS: [
-      { key: 'new', label: '新词学习（15 个搭配 + 3–5 个对话句式，完成 D0 主动回忆）' },
+      { key: 'new', label: '新词学习（先清完到期复习，再学 5 个搭配 + 2 个对话句式，完成 D0 主动回忆）' },
       { key: 'due', label: '到期复习' },
       { key: 'recall', label: '主动回忆（先看中文，说出/写出英文）' },
       { key: 'shadow', label: '商业对话跟读' },

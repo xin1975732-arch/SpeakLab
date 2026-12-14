@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-22",
- "generatedAt": "2026-12-10T21:25:22.415Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:50.302Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
    "subcategory": "Financial Reporting",
-   "phrase": "Present to the audit committee",
-   "meaning": "向审计委员会汇报",
-   "example": "The CFO will present to the audit committee on Friday.",
-   "exampleZh": "CFO 周五向审计委员会汇报。",
-   "chinglish": ""
+   "phrase": "Book a provision",
+   "meaning": "计提一笔准备金",
+   "example": "We booked a provision for the warranty claims on the first batch of glasses.",
+   "exampleZh": "我们为第一批眼镜的保修索赔计提了一笔准备金。",
+   "chinglish": "不要说 prepare some money for it；会计上用 book a provision"
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Budgeting & Forecasting",
-   "phrase": "Set the forecast cadence",
-   "meaning": "设定预测节奏",
-   "example": "We set the forecast cadence to monthly.",
-   "exampleZh": "我们把预测节奏定为每月。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Re-bid the contract",
-   "meaning": "重新招标",
-   "example": "We'll re-bid the logistics contract this year.",
-   "exampleZh": "今年我们会重新招标物流合同。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Business Partnering",
-   "phrase": "Join the leadership meeting",
-   "meaning": "参加管理层会议",
-   "example": "As BP, I join the leadership meeting every week.",
-   "exampleZh": "作为 BP，我每周参加管理层会议。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cash Flow",
-   "phrase": "Reduce days inventory outstanding",
-   "meaning": "降低存货周转天数",
-   "example": "We reduced days inventory outstanding from 60 to 45.",
-   "exampleZh": "我们把存货周转天数从 60 降到 45。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Prepare for MWC",
-   "meaning": "为 MWC（世界移动通信大会）做准备",
-   "example": "The team is preparing for MWC in Barcelona.",
-   "exampleZh": "团队在为巴塞罗那 MWC 做准备。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Pay for the tooling upfront",
-   "meaning": "预付模具费",
-   "example": "If we pay for the tooling upfront, the supplier will take 30 cents off each unit.",
-   "exampleZh": "如果我们预付模具费，供应商每台便宜 0.3 欧。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Track trial-to-paid conversion",
-   "meaning": "跟踪试用转付费率",
-   "example": "We track trial-to-paid conversion daily.",
-   "exampleZh": "我们每天跟踪试用转付费率。",
+   "phrase": "Set the planning calendar",
+   "meaning": "制定计划日程表",
+   "example": "Let's set the planning calendar so every team knows when inputs are due.",
+   "exampleZh": "我们把计划日程定下来，让每个团队知道什么时候交数据。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Subscription Model",
-   "phrase": "Introduce a cheaper tier",
-   "meaning": "推出更便宜的档位",
-   "example": "We introduced a cheaper tier for students.",
-   "exampleZh": "我们为学生推出了更便宜的档位。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Scale customer support",
-   "meaning": "扩大客服能力",
-   "example": "AI chat helps us scale customer support.",
-   "exampleZh": "AI 聊天帮我们扩大客服能力。",
+   "phrase": "Convert trials to paid",
+   "meaning": "把试用转为付费",
+   "example": "About 40% of trials convert to paid after 30 days.",
+   "exampleZh": "大约 40% 的试用在 30 天后转为付费。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Business Meetings",
-   "phrase": "Share an update",
-   "meaning": "分享进展",
-   "example": "Let me share an update on the supplier talks.",
-   "exampleZh": "我分享一下供应商谈判的进展。",
+   "phrase": "Go off on a tangent",
+   "meaning": "跑题",
+   "example": "Sorry, I went off on a tangent there. Back to the numbers.",
+   "exampleZh": "抱歉跑题了，回到数字上。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Cross-functional Collaboration",
-   "phrase": "Avoid working in silos",
-   "meaning": "避免各自为政",
-   "example": "Avoid working in silos; share the forecast early.",
-   "exampleZh": "避免各自为政，尽早分享预测。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Touch base later",
-   "meaning": "稍后再碰一下",
-   "example": "Let's touch base later today.",
-   "exampleZh": "今天晚些时候再碰一下。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Trade off price and volume",
-   "meaning": "用价格换销量",
-   "example": "We can trade off price and volume.",
-   "exampleZh": "我们可以在价格和量之间做交换。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Brainstorm ideas",
-   "meaning": "头脑风暴",
-   "example": "Let's brainstorm ideas to cut freight costs.",
-   "exampleZh": "我们头脑风暴降运费的办法。",
+   "phrase": "Get sign-off from legal",
+   "meaning": "获得法务批准",
+   "example": "We can't launch the promo until we get sign-off from legal.",
+   "exampleZh": "拿到法务批准之前不能上线促销。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Business Meetings",
-   "pattern": "Does anyone have anything to add?",
-   "meaning": "还有人要补充吗？",
-   "example": "Before we close, does anyone have anything to add?",
-   "exampleZh": "结束前还有人要补充吗？",
-   "usage": "结束前征询"
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'm with you on that.",
+   "meaning": "这点我同意你。",
+   "example": "I'm with you on that; the timeline is too tight.",
+   "exampleZh": "这点我同意，时间太紧了。",
+   "usage": "口语表示赞同"
   },
   {
-   "type": "回答",
+   "type": "澄清",
    "subcategory": "Business Meetings",
-   "pattern": "Just one thing: ...",
-   "meaning": "就一点：……",
-   "example": "Just one thing: please send your numbers by Wednesday.",
-   "exampleZh": "就一点：请周三前发数字。",
-   "usage": "补充一点"
-  },
-  {
-   "type": "思考",
-   "subcategory": "Problem Solving",
-   "pattern": "What if we ...?",
-   "meaning": "要是我们……呢？",
-   "example": "What if we shipped by rail instead of air?",
-   "exampleZh": "要是我们用铁路代替空运呢？",
-   "usage": "提出设想"
+   "pattern": "What do you mean by ...?",
+   "meaning": "你说的……是什么意思？",
+   "example": "What do you mean by \"adjusted margin\"?",
+   "exampleZh": "你说的“调整后毛利”是什么意思？",
+   "usage": "问定义"
   }
  ]
 }

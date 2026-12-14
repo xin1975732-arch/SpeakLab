@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-26",
+ "generatedAt": "2026-12-14T15:57:53.729Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Build the case for investment",
+   "meaning": "论证投资理由",
+   "example": "I helped build the case for investment in AI features.",
+   "exampleZh": "我帮忙论证了投资 AI 功能的理由。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Respond to audit findings",
+   "meaning": "回应审计发现",
+   "example": "We have two weeks to respond to audit findings.",
+   "exampleZh": "我们有两周时间回应审计发现。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Bundle music and AI",
+   "meaning": "捆绑音乐和 AI",
+   "example": "We bundle music and AI features in one plan.",
+   "exampleZh": "我们把音乐和 AI 功能捆绑在一个套餐里。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Find the bottleneck",
+   "meaning": "找到瓶颈",
+   "example": "We found the bottleneck in the approval workflow.",
+   "exampleZh": "我们在审批流程中找到了瓶颈。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Negotiate face to face",
+   "meaning": "当面谈判",
+   "example": "It's easier to negotiate face to face at the show.",
+   "exampleZh": "在展会上当面谈判更容易。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let me look into it.",
+   "meaning": "我查一下。",
+   "example": "I'm not sure why; let me look into it.",
+   "exampleZh": "我不确定原因，我查一下。",
+   "usage": "承诺调查"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What do the numbers tell us?",
+   "meaning": "这些数字告诉我们什么？",
+   "example": "What do the numbers tell us about demand?",
+   "exampleZh": "关于需求，数字告诉我们什么？",
+   "usage": "引导解读数据"
+  }
+ ]
+}

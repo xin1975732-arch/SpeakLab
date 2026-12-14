@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-14",
+ "generatedAt": "2026-12-14T15:57:55.674Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Fine-tune the forecast",
+   "meaning": "微调预测",
+   "example": "We'll fine-tune the forecast after Easter sales.",
+   "exampleZh": "复活节销售后我们会微调预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan the tax payments",
+   "meaning": "规划税款支付",
+   "example": "We plan the tax payments in the cash forecast.",
+   "exampleZh": "我们在现金预测里规划税款支付。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Choose between cost and performance",
+   "meaning": "在成本与性能间选择",
+   "example": "We had to choose between cost and performance.",
+   "exampleZh": "我们不得不在成本和性能之间选择。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Respect other teams' priorities",
+   "meaning": "尊重其他团队的优先级",
+   "example": "Respect other teams' priorities when asking for help.",
+   "exampleZh": "请人帮忙时尊重其他团队的优先级。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Ask for feedback",
+   "meaning": "请求反馈",
+   "example": "After a rejection, ask for feedback.",
+   "exampleZh": "被拒后要请求反馈。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Negotiation",
+   "pattern": "Can you walk me through your proposal?",
+   "meaning": "你能讲讲你们的方案吗？",
+   "example": "Can you walk me through your proposal?",
+   "exampleZh": "能讲讲你们的方案吗？",
+   "usage": "请对方展开"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Negotiation",
+   "pattern": "Our proposal has three parts: ...",
+   "meaning": "我们的方案分三部分：……",
+   "example": "Our proposal has three parts: price, volume and service.",
+   "exampleZh": "方案分三部分：价格、量和服务。",
+   "usage": "结构化介绍"
+  }
+ ]
+}

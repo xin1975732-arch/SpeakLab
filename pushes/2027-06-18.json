@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-18",
+ "generatedAt": "2026-12-14T15:57:54.602Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Calculate the incremental margin",
+   "meaning": "计算增量利润",
+   "example": "Calculate the incremental margin of the new channel.",
+   "exampleZh": "计算新渠道的增量利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Bring an external perspective",
+   "meaning": "带来外部视角",
+   "example": "Analyst reports bring an external perspective.",
+   "exampleZh": "分析师报告带来外部视角。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Drive down unit cost",
+   "meaning": "压低单位成本",
+   "example": "Scale will drive down unit cost.",
+   "exampleZh": "规模会压低单位成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Coordinate the launch",
+   "meaning": "协调发布",
+   "example": "Marketing will coordinate the launch across regions.",
+   "exampleZh": "市场部会跨区域协调发布。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Catch your breath",
+   "meaning": "喘口气",
+   "example": "Let's take five minutes to catch our breath.",
+   "exampleZh": "休息五分钟喘口气。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Shall we celebrate?",
+   "meaning": "我们庆祝一下？",
+   "example": "We hit the target! Shall we celebrate?",
+   "exampleZh": "我们达标了！庆祝一下？",
+   "usage": "提议庆祝"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Absolutely, let's ...",
+   "meaning": "当然，我们……",
+   "example": "Absolutely, let's go for dinner.",
+   "exampleZh": "当然，一起吃晚饭吧。",
+   "usage": "热情同意"
+  }
+ ]
+}

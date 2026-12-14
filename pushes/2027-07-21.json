@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-21",
+ "generatedAt": "2026-12-14T15:57:55.942Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Avoid a cash crunch",
+   "meaning": "避免现金紧缺",
+   "example": "Careful planning helped avoid a cash crunch.",
+   "exampleZh": "精心计划帮助避免了现金紧缺。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Compare plan versus actual",
+   "meaning": "比较计划与实际",
+   "example": "Compare plan versus actual for each team.",
+   "exampleZh": "比较每个团队的计划与实际。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Analyze churn reasons",
+   "meaning": "分析流失原因",
+   "example": "We analyze churn reasons from exit surveys.",
+   "exampleZh": "我们通过离开调查分析流失原因。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Plan for contingencies",
+   "meaning": "为意外做计划",
+   "example": "Plan for contingencies in the launch plan.",
+   "exampleZh": "在发布计划里为意外做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Share your screen",
+   "meaning": "共享屏幕",
+   "example": "Can you share your screen?",
+   "exampleZh": "你能共享屏幕吗？",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Three is fine.",
+   "meaning": "三点可以。",
+   "example": "Three is fine. See you then.",
+   "exampleZh": "三点可以，到时见。",
+   "usage": "同意"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "I'd like to try a different angle.",
+   "meaning": "我想换个角度。",
+   "example": "I'd like to try a different angle: look at it by customer.",
+   "exampleZh": "换个角度：按客户看。",
+   "usage": "换思路"
+  }
+ ]
+}

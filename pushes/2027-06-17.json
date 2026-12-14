@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-17",
+ "generatedAt": "2026-12-14T15:57:54.546Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Explain non-GAAP measures",
+   "meaning": "解释非 GAAP 指标",
+   "example": "We explain non-GAAP measures in a reconciliation table.",
+   "exampleZh": "我们用调节表解释非 GAAP 指标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Re-phase the spend",
+   "meaning": "重新安排支出节奏",
+   "example": "We re-phased the spend to the second half.",
+   "exampleZh": "我们把支出重新安排到下半年。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Pull in demand",
+   "meaning": "把未来的需求提前到当期（常因促销）",
+   "example": "The Easter promotion will pull in demand from April, so don't read too much into March.",
+   "exampleZh": "复活节促销会把四月的需求提前，所以别对三月的数字解读过度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Escalate a blocker",
+   "meaning": "上报阻碍事项",
+   "example": "If it's a blocker, escalate it today.",
+   "exampleZh": "如果是阻碍，今天就上报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Present the dashboard",
+   "meaning": "展示仪表盘",
+   "example": "I'll present the dashboard first.",
+   "exampleZh": "我先展示仪表盘。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "... will be covering for me.",
+   "meaning": "……会替我负责。",
+   "example": "Peter will be covering for me.",
+   "exampleZh": "Peter 会替我顶上。",
+   "usage": "说明交接人"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Looking ahead, ...",
+   "meaning": "展望未来，……",
+   "example": "Looking ahead, Q2 will be tougher.",
+   "exampleZh": "展望未来，二季度会更难。",
+   "usage": "前瞻"
+  }
+ ]
+}

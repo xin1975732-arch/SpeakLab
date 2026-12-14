@@ -164,7 +164,7 @@
     });
 
     if (!opts.items || !opts.items.length) errors.push('没有可导入的词汇');
-    if (!practice && !isPattern && toAdd.length && toAdd.length !== C.DAILY_NEW) warnings.push('本批次有效词汇 ' + toAdd.length + ' 个（标准为每个工作日 ' + C.DAILY_NEW + ' 个）。');
+    if (!practice && !isPattern && toAdd.length && toAdd.length !== C.dailyNew(date)) warnings.push('本批次有效词汇 ' + toAdd.length + ' 个（标准为每个工作日 ' + C.dailyNew(date) + ' 个）。');
     const skipped = rows.filter((r) => r.errors.length).length;
     if (skipped) warnings.push(skipped + ' 行有问题，将被跳过。');
 
@@ -271,7 +271,7 @@
     const addedByBatch = U.groupBy(add.vocab.filter((v) => !v.practice && v.batchId), (v) => v.batchId);
     addedByBatch.forEach((list, bid) => {
       const total = state.vocab.filter((v) => v.batchId === bid && !v.practice).length + list.length;
-      const fix = (b) => { b.count = total; if (b.status !== 'pending' && total >= C.DAILY_NEW) b.status = 'complete'; if (b.status === 'pending') b.status = total >= C.DAILY_NEW ? 'complete' : 'partial'; };
+      const fix = (b) => { b.count = total; if (b.status !== 'pending' && total >= C.dailyNew(b.date)) b.status = 'complete'; if (b.status === 'pending') b.status = total >= C.dailyNew(b.date) ? 'complete' : 'partial'; };
       const inAdd = add.batches.find((b) => b.id === bid) || add.batchUpdates.find((b) => b.id === bid);
       if (inAdd) { fix(inAdd); return; }
       const ex = state.batches.find((b) => b.id === bid);

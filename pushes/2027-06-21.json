@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-21",
+ "generatedAt": "2026-12-14T15:57:54.661Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Monitor commodity prices",
+   "meaning": "监控大宗商品价格",
+   "example": "We monitor commodity prices like lithium.",
+   "exampleZh": "我们监控锂等大宗商品价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Present the full-year results",
+   "meaning": "汇报全年业绩",
+   "example": "The CEO will present the full-year results to staff.",
+   "exampleZh": "CEO 会向员工汇报全年业绩。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Protect gross margin",
+   "meaning": "保护毛利",
+   "example": "Price increases help protect gross margin.",
+   "exampleZh": "提价有助于保护毛利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Avoid a price war",
+   "meaning": "避免价格战",
+   "example": "We want to avoid a price war with the market leader.",
+   "exampleZh": "我们想避免与市场领导者打价格战。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Root out the cause",
+   "meaning": "根除原因",
+   "example": "We need to root out the cause of the delays.",
+   "exampleZh": "我们要根除延迟的原因。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "What a quarter!",
+   "meaning": "多精彩的一个季度！",
+   "example": "What a quarter! Thanks, everyone.",
+   "exampleZh": "多棒的季度！谢谢大家。",
+   "usage": "感慨收尾"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "What caused ...?",
+   "meaning": "是什么导致了……？",
+   "example": "What caused the spike in returns?",
+   "exampleZh": "是什么导致了退货激增？",
+   "usage": "找原因"
+  }
+ ]
+}

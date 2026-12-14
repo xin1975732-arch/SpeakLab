@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-15",
+ "generatedAt": "2026-12-14T15:57:55.728Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Negotiate volume discounts",
+   "meaning": "谈批量折扣",
+   "example": "We negotiated volume discounts with the cloud provider.",
+   "exampleZh": "我们和云服务商谈了批量折扣。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Accrue for unbilled revenue",
+   "meaning": "计提未开票收入",
+   "example": "We accrue for unbilled revenue at quarter-end.",
+   "exampleZh": "季度末我们计提未开票收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Extend the trial period",
+   "meaning": "延长试用期",
+   "example": "We extended the trial period to 60 days.",
+   "exampleZh": "我们把试用期延长到 60 天。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Look for patterns",
+   "meaning": "寻找规律",
+   "example": "Look for patterns in the returns data.",
+   "exampleZh": "在退货数据里寻找规律。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Take notes",
+   "meaning": "做笔记",
+   "example": "Could someone take notes today?",
+   "exampleZh": "今天有人做笔记吗？",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Okay, that's settled then.",
+   "meaning": "好，那就定了。",
+   "example": "Okay, that's settled then.",
+   "exampleZh": "好，那就这么定了。",
+   "usage": "确认决定"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Are we sure about ...?",
+   "meaning": "我们确定……吗？",
+   "example": "Are we sure about the volume assumption?",
+   "exampleZh": "我们确定销量假设没问题吗？",
+   "usage": "质疑假设"
+  }
+ ]
+}

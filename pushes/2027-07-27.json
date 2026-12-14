@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-27",
+ "generatedAt": "2026-12-14T15:57:56.192Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Collect from key accounts",
+   "meaning": "向大客户收款",
+   "example": "We collected from key accounts before quarter-end.",
+   "exampleZh": "季末前我们向大客户收了款。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Show trends in a chart",
+   "meaning": "用图表展示趋势",
+   "example": "Show trends in a chart, not a table.",
+   "exampleZh": "用图表而不是表格展示趋势。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Improve margins through scale",
+   "meaning": "通过规模提升利润",
+   "example": "We'll improve margins through scale.",
+   "exampleZh": "我们会通过规模提升利润。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Keep someone waiting",
+   "meaning": "让人久等",
+   "example": "Sorry to keep you waiting.",
+   "exampleZh": "抱歉让你久等了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Make it worth their while",
+   "meaning": "让对方觉得值得",
+   "example": "We'll make it worth their while with a long contract.",
+   "exampleZh": "我们用长期合同让他们觉得值得。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Which option makes the most sense?",
+   "meaning": "哪个选项最合理？",
+   "example": "Which option makes the most sense for us?",
+   "exampleZh": "对我们来说哪个选项最合理？",
+   "usage": "比较方案"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "Option B makes more sense because ...",
+   "meaning": "B 更合理，因为……",
+   "example": "Option B makes more sense because it's cheaper to scale.",
+   "exampleZh": "B 更合理，因为扩展成本低。",
+   "usage": "给出理由"
+  }
+ ]
+}

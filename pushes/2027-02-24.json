@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-24",
- "generatedAt": "2026-12-10T21:25:22.617Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:50.399Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "File the statutory accounts",
-   "meaning": "提交法定报表",
-   "example": "We must file the statutory accounts by May.",
-   "exampleZh": "我们必须在五月前提交法定报表。",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Squeeze the margin",
+   "meaning": "压缩利润空间",
+   "example": "Higher memory prices are squeezing the margin on our entry model.",
+   "exampleZh": "内存涨价在挤压入门机型的利润。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Present the reforecast",
-   "meaning": "汇报重新预测",
-   "example": "I'll present the reforecast to the CFO.",
-   "exampleZh": "我向 CFO 汇报重新预测。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Set cost targets",
-   "meaning": "设定成本目标",
-   "example": "We set cost targets for each component.",
-   "exampleZh": "我们给每个元器件设定成本目标。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Business Partnering",
-   "phrase": "Offer an outside-in view",
-   "meaning": "提供由外而内的视角",
-   "example": "Benchmarks offer an outside-in view of our costs.",
-   "exampleZh": "对标提供了看待我们成本的外部视角。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Variance Analysis",
-   "phrase": "Track the variance over time",
-   "meaning": "跟踪差异的变化",
-   "example": "Track the variance over time to see if it's structural.",
-   "exampleZh": "跟踪差异随时间的变化，看是否是结构性的。",
+   "subcategory": "Cash Flow",
+   "phrase": "Release trapped cash",
+   "meaning": "释放被困住的现金",
+   "example": "Selling the old stock would release trapped cash of two million.",
+   "exampleZh": "卖掉旧库存能释放 200 万被困住的现金。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Lower the CAC payback",
-   "meaning": "缩短获客回收期",
-   "example": "Self-serve sign-up lowered the CAC payback.",
-   "exampleZh": "自助注册缩短了获客回收期。",
+   "subcategory": "Product Economics",
+   "phrase": "Model the unit economics",
+   "meaning": "测算单位经济模型",
+   "example": "Let's model the unit economics before setting the price.",
+   "exampleZh": "定价前先测算单位经济模型。",
    "chinglish": ""
   },
   {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Subscription Model",
-   "phrase": "Track subscriber growth",
-   "meaning": "跟踪订阅用户增长",
-   "example": "We track subscriber growth by country.",
-   "exampleZh": "我们按国家跟踪订阅增长。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Run an NPI gate review",
-   "meaning": "召开新品导入（NPI）阶段评审",
-   "example": "At the NPI gate review, finance has to confirm the product still meets its margin target.",
-   "exampleZh": "在新品导入的阶段评审上，财务要确认产品仍能达到毛利目标。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Partner with telcos",
-   "meaning": "与电信运营商合作",
-   "example": "We partner with telcos to bundle the service.",
-   "exampleZh": "我们与电信运营商合作捆绑服务。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Book meetings with distributors",
-   "meaning": "与经销商约会面",
-   "example": "We booked meetings with distributors at the show.",
-   "exampleZh": "我们在展会上与经销商约了会面。",
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Show genuine interest",
+   "meaning": "表现出真正的兴趣",
+   "example": "Show genuine interest by asking about the company's AI roadmap.",
+   "exampleZh": "问问公司的 AI 路线图，表现出真正的兴趣。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Business Meetings",
-   "phrase": "Keep it high level",
-   "meaning": "保持概括层面",
-   "example": "For the board, keep it high level.",
-   "exampleZh": "给董事会的内容要保持概括。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Agree on priorities",
-   "meaning": "就优先级达成一致",
-   "example": "Let's agree on priorities for the quarter.",
-   "exampleZh": "我们就本季度优先级达成一致。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Be on the road",
-   "meaning": "在出差途中",
-   "example": "I'll be on the road next week, so emails may be slow.",
-   "exampleZh": "下周我出差，邮件回复可能慢。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Find the bottleneck",
-   "meaning": "找到瓶颈",
-   "example": "We found the bottleneck in the approval workflow.",
-   "exampleZh": "我们在审批流程中找到了瓶颈。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Negotiate face to face",
-   "meaning": "当面谈判",
-   "example": "It's easier to negotiate face to face at the show.",
-   "exampleZh": "在展会上当面谈判更容易。",
+   "phrase": "Recap the last meeting",
+   "meaning": "回顾上次会议",
+   "example": "Let me quickly recap the last meeting before we start.",
+   "exampleZh": "开始前我简单回顾一下上次会议。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Daily Communication",
-   "pattern": "Are you going to ...?",
-   "meaning": "你要去……吗？",
-   "example": "Are you going to MWC this year?",
-   "exampleZh": "你今年去 MWC 吗？",
-   "usage": "询问行程"
-  },
-  {
-   "type": "回答",
-   "subcategory": "Daily Communication",
-   "pattern": "Yes, I'll be there from ... to ...",
-   "meaning": "是的，我……到……在那",
-   "example": "Yes, I'll be there from Monday to Wednesday.",
-   "exampleZh": "是的，周一到周三在那。",
-   "usage": "说明行程"
-  },
-  {
-   "type": "过渡",
+   "type": "思考",
    "subcategory": "Business Meetings",
-   "pattern": "That leads me to ...",
-   "meaning": "这就引出了……",
-   "example": "That leads me to my main point.",
-   "exampleZh": "这就引出我的主要观点。",
-   "usage": "引出重点"
+   "pattern": "What strikes me is ...",
+   "meaning": "让我印象深的是……",
+   "example": "What strikes me is how fast returns are rising.",
+   "exampleZh": "让我在意的是退货增长得这么快。",
+   "usage": "指出重点"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Long story short, ...",
+   "meaning": "长话短说，……",
+   "example": "Long story short, we need another week.",
+   "exampleZh": "长话短说，我们还需要一周。",
+   "usage": "口语总结"
   }
  ]
 }

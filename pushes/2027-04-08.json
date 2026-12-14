@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-08",
- "generatedAt": "2026-12-10T21:25:57.219Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:51.931Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Prepare the segment note",
-   "meaning": "准备分部附注",
-   "example": "We prepare the segment note for the quarterly report.",
-   "exampleZh": "我们为季报准备分部附注。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Agree the price increase",
-   "meaning": "确定提价",
-   "example": "Leadership agreed the price increase for July.",
-   "exampleZh": "管理层确定了七月提价。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Report profit by channel",
-   "meaning": "按渠道报告利润",
-   "example": "We report profit by channel to sales leaders.",
-   "exampleZh": "我们向销售负责人按渠道报告利润。",
+   "subcategory": "Cost Management",
+   "phrase": "Target savings of ...",
+   "meaning": "目标节约……",
+   "example": "We target savings of five million this year.",
+   "exampleZh": "我们今年的目标是节约 500 万。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Business Partnering",
-   "phrase": "Be a sounding board",
-   "meaning": "做参谋",
-   "example": "I act as a sounding board for the product director.",
-   "exampleZh": "我给产品总监当参谋。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Measure cost per order",
-   "meaning": "衡量每单成本",
-   "example": "We measure cost per order in the warehouse.",
-   "exampleZh": "我们衡量仓库的每单成本。",
+   "phrase": "Present options, not problems",
+   "meaning": "给出方案而不只是问题",
+   "example": "When costs rise, present options, not problems.",
+   "exampleZh": "成本上涨时，要拿出方案而不只是抛出问题。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Drive in-app purchases",
-   "meaning": "带动应用内购买",
-   "example": "Premium filters drive in-app purchases.",
-   "exampleZh": "高级滤镜带动应用内购买。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Price below the market leader",
-   "meaning": "定价低于市场领导者",
-   "example": "We price below the market leader to gain share.",
-   "exampleZh": "我们定价低于市场领导者以争取份额。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Analyze churn reasons",
-   "meaning": "分析流失原因",
-   "example": "We analyze churn reasons from exit surveys.",
-   "exampleZh": "我们通过离开调查分析流失原因。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Choose a battery supplier",
-   "meaning": "选择电池供应商",
-   "example": "We'll choose a battery supplier by May.",
-   "exampleZh": "五月前选定电池供应商。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Switch from air to ocean freight",
-   "meaning": "从空运改为海运",
-   "example": "Once the launch is over, we should switch from air to ocean freight and save about a euro per unit.",
-   "exampleZh": "上市一结束，我们就应该从空运改为海运，每台大约省一欧元。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Agree on a time slot",
-   "meaning": "商定时间段",
-   "example": "Let's agree on a time slot that works for Asia and Europe.",
-   "exampleZh": "商定一个亚洲和欧洲都方便的时间段。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Raise a flag",
-   "meaning": "提出警示",
-   "example": "I want to raise a flag about the launch timeline.",
-   "exampleZh": "我想对发布时间线提个警示。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Get some fresh air",
-   "meaning": "透透气",
-   "example": "I'm going to get some fresh air.",
-   "exampleZh": "我出去透透气。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Settle on a price",
-   "meaning": "敲定价格",
-   "example": "We settled on a price of 42 dollars per unit.",
-   "exampleZh": "我们敲定了每台 42 美元。",
+   "subcategory": "Subscription Model",
+   "phrase": "Offer a lifetime plan",
+   "meaning": "提供终身套餐",
+   "example": "Some companies offer a lifetime plan to raise cash quickly.",
+   "exampleZh": "一些公司提供终身套餐来快速回笼现金。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Problem Solving",
-   "phrase": "Fix the root cause",
-   "meaning": "解决根本原因",
-   "example": "Fix the root cause, not the symptoms.",
-   "exampleZh": "解决根本原因而不是症状。",
+   "phrase": "Test the assumption",
+   "meaning": "检验假设",
+   "example": "Before scaling, test the assumption with a small pilot.",
+   "exampleZh": "扩大之前，先用小试点检验假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Stand your ground",
+   "meaning": "坚持立场",
+   "example": "Stand your ground on quality; it's not negotiable.",
+   "exampleZh": "在质量上坚持立场，这没商量。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
    "type": "提问",
-   "subcategory": "Cross-functional Collaboration",
-   "pattern": "What time works for you?",
-   "meaning": "你什么时间方便？",
-   "example": "What time works for you on Thursday?",
-   "exampleZh": "周四你什么时间方便？",
-   "usage": "约时间"
+   "subcategory": "Business Meetings",
+   "pattern": "Is everyone okay with that?",
+   "meaning": "大家都同意吗？",
+   "example": "We'll move the deadline to Friday. Is everyone okay with that?",
+   "exampleZh": "截止改到周五，大家都同意吗？",
+   "usage": "确认共识"
   },
   {
    "type": "回答",
-   "subcategory": "Cross-functional Collaboration",
-   "pattern": "Anytime after ... works for me.",
-   "meaning": "……之后都可以。",
-   "example": "Anytime after two works for me.",
-   "exampleZh": "两点以后都可以。",
-   "usage": "给出时间"
-  },
-  {
-   "type": "回应",
    "subcategory": "Business Meetings",
-   "pattern": "Noted.",
-   "meaning": "记下了。",
-   "example": "The deadline moved to Friday. — Noted.",
-   "exampleZh": "截止改到周五。——记下了。",
-   "usage": "简短确认"
+   "pattern": "Works for me.",
+   "meaning": "我没问题。",
+   "example": "Friday? Works for me.",
+   "exampleZh": "周五？我可以。",
+   "usage": "简短同意"
   }
  ]
 }

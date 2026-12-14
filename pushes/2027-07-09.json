@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-09",
+ "generatedAt": "2026-12-14T15:57:55.509Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Keep overheads lean",
+   "meaning": "保持精简的间接费用",
+   "example": "We keep overheads lean as we grow.",
+   "exampleZh": "成长中我们保持精简的间接费用。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Present to investors",
+   "meaning": "向投资者汇报",
+   "example": "The CEO and CFO present to investors next week.",
+   "exampleZh": "CEO 和 CFO 下周向投资者汇报。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Offer a money-back guarantee",
+   "meaning": "提供退款保证",
+   "example": "We offer a 30-day money-back guarantee.",
+   "exampleZh": "我们提供 30 天退款保证。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Practice your answers",
+   "meaning": "练习回答",
+   "example": "Practice your answers out loud.",
+   "exampleZh": "大声练习你的回答。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Make a joint decision",
+   "meaning": "共同决定",
+   "example": "Sales and finance made a joint decision on pricing.",
+   "exampleZh": "销售和财务共同决定了定价。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Negotiation",
+   "pattern": "Is there any room for negotiation?",
+   "meaning": "有谈判空间吗？",
+   "example": "Is there any room for negotiation on price?",
+   "exampleZh": "价格上有谈判空间吗？",
+   "usage": "探空间"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Negotiation",
+   "pattern": "There might be some flexibility if ...",
+   "meaning": "如果……可能有些灵活性",
+   "example": "There might be some flexibility if you order more.",
+   "exampleZh": "如果你多订，可能有些灵活性。",
+   "usage": "有条件地回应"
+  }
+ ]
+}

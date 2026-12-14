@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-29",
- "generatedAt": "2026-12-10T21:25:26.975Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:52.692Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Prepare the April close",
-   "meaning": "准备四月关账",
-   "example": "We're preparing the April close.",
-   "exampleZh": "我们在准备四月关账。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Plan for the second half",
-   "meaning": "规划下半年",
-   "example": "We plan for the second half in June.",
-   "exampleZh": "六月我们规划下半年。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Variance Analysis",
-   "phrase": "Analyze the margin variance",
-   "meaning": "分析毛利差异",
-   "example": "Analyze the margin variance by product.",
-   "exampleZh": "按产品分析毛利差异。",
+   "subcategory": "Business Partnering",
+   "phrase": "Ask the right questions",
+   "meaning": "提出正确的问题",
+   "example": "A strong BP knows how to ask the right questions.",
+   "exampleZh": "好的 BP 懂得提出正确的问题。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Cash Flow",
-   "phrase": "Monitor payment terms",
-   "meaning": "监控付款条件",
-   "example": "We monitor payment terms with key customers.",
-   "exampleZh": "我们监控与大客户的付款条件。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Lower the BOM cost",
-   "meaning": "降低物料成本",
-   "example": "We need to lower the BOM cost by 5 dollars.",
-   "exampleZh": "我们需要把物料成本降低 5 美元。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Plan the peak-season build",
-   "meaning": "规划旺季备货生产",
-   "example": "We start to plan the peak-season build in May, because components need 16 weeks of lead time.",
-   "exampleZh": "我们五月就开始规划旺季备货，因为元器件需要 16 周的交货期。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Prepare for mass production",
-   "meaning": "准备量产",
-   "example": "We're preparing for mass production in July.",
-   "exampleZh": "我们在为七月量产做准备。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Plan the summer growth campaign",
-   "meaning": "规划夏季增长活动",
-   "example": "We're planning the summer growth campaign.",
-   "exampleZh": "我们在规划夏季增长活动。",
+   "phrase": "Improve DSO",
+   "meaning": "改善应收周转天数",
+   "example": "Stricter terms helped improve DSO by five days.",
+   "exampleZh": "更严格的条款让应收天数改善了五天。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Subscription Model",
-   "phrase": "Track subscription health",
-   "meaning": "跟踪订阅健康度",
-   "example": "We track subscription health weekly.",
-   "exampleZh": "我们每周跟踪订阅健康度。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Plan the autumn launch",
-   "meaning": "规划秋季发布",
-   "example": "We're planning the autumn launch.",
-   "exampleZh": "我们在规划秋季发布。",
+   "phrase": "Add a family sharing option",
+   "meaning": "增加家庭共享选项",
+   "example": "Adding a family sharing option reduced churn.",
+   "exampleZh": "增加家庭共享降低了流失。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Business Meetings",
-   "phrase": "Set the agenda for next week",
-   "meaning": "定下周议程",
-   "example": "Let's set the agenda for next week.",
-   "exampleZh": "定一下下周的议程。",
+   "phrase": "Plan the offsite",
+   "meaning": "筹划团建/外部会议",
+   "example": "We're planning the offsite for March.",
+   "exampleZh": "我们在筹划三月的外部会议。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Cross-functional Collaboration",
-   "phrase": "Cover for each other during holidays",
-   "meaning": "假期互相顶班",
-   "example": "We cover for each other during holidays so the close never stops.",
-   "exampleZh": "假期我们互相顶班，关账从不停。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Be off on Friday",
-   "meaning": "周五休假",
-   "example": "I'm off on Friday for the holiday.",
-   "exampleZh": "周五我休假。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Agree on next steps",
-   "meaning": "商定下一步",
-   "example": "We agreed on next steps with the supplier.",
-   "exampleZh": "我们和供应商商定了下一步。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Wrap up the project",
-   "meaning": "结束项目",
-   "example": "We'll wrap up the project in May.",
-   "exampleZh": "五月我们结束项目。",
+   "phrase": "Keep each other informed",
+   "meaning": "互通信息",
+   "example": "Let's keep each other informed on any changes.",
+   "exampleZh": "有变化我们互相通报。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Daily Communication",
-   "pattern": "Are you off tomorrow?",
-   "meaning": "你明天休假吗？",
-   "example": "Are you off tomorrow for the holiday?",
-   "exampleZh": "你明天放假吗？",
-   "usage": "确认休假"
-  },
-  {
    "type": "回答",
-   "subcategory": "Daily Communication",
-   "pattern": "Yes, back on Monday.",
-   "meaning": "是的，周一回来。",
-   "example": "Yes, I'm back on Monday.",
-   "exampleZh": "是的，周一回来。",
-   "usage": "告知回来时间"
+   "subcategory": "Business Meetings",
+   "pattern": "The big takeaway for me was ...",
+   "meaning": "对我来说最大的收获是……",
+   "example": "The big takeaway for me was how many AI glasses there were.",
+   "exampleZh": "对我来说最大收获是 AI 眼镜特别多。",
+   "usage": "分享收获"
   },
   {
    "type": "回应",
    "subcategory": "Daily Communication",
-   "pattern": "Enjoy the break!",
-   "meaning": "好好休息！",
-   "example": "Enjoy the break!",
-   "exampleZh": "好好休息！",
-   "usage": "祝福"
+   "pattern": "No problem at all.",
+   "meaning": "完全没问题。",
+   "example": "Sorry I'm late. — No problem at all.",
+   "exampleZh": "抱歉迟到了。——没关系。",
+   "usage": "宽慰对方"
   }
  ]
 }

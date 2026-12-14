@@ -26,9 +26,13 @@
       const L = el.querySelector('#learn');
       const ss = SL.sync ? SL.sync.status : null;
       const syncLine = ss ? `<div class="msgbox ${ss.state === 'offline' ? 'warn' : 'info'}" style="display:flex;align-items:center;gap:10px;margin:0 0 14px">📬 每日推送：${U.esc(ss.message || '尚未检查')}${ss.checkedAt ? `<span class="faint" style="font-size:12px">（${U.esc(ss.checkedAt.slice(11, 16))} 检查）</span>` : ''}<button class="btn sm" id="sync" style="margin-left:auto">立即检查</button></div>` : '';
+      // 复习优先（Money 12-14）：到期复习、昨日 D+1、积压和薄弱词清完之前，新词 D0 先锁住
+      const reviewLeft = q.yesterday.length + q.due.length + q.backlog.length + q.weak.length;
+      const gate = reviewLeft > 0 && !SL.pages.today._skipGate;
+      const gateBox = reviewLeft ? `<div class="msgbox ${gate ? 'warn' : 'info'}" style="display:flex;align-items:center;gap:10px;margin:0 0 14px">🔁 先复习，再学新词：还有 <b>${reviewLeft}</b> 个待复习${gate ? '' : '（已选择先学新词）'}。<span style="margin-left:auto"></span><button class="btn primary sm" data-go="review">去复习</button>${gate ? '<button class="link-btn" id="skipgate">今天先学新词</button>' : ''}</div>` : '';
       if (!weekend) {
         const learnedToday = todayWords.filter((d) => d.learnedDate).length;
-        L.innerHTML = syncLine + `
+        L.innerHTML = syncLine + gateBox + `
           <div class="card">
             <div class="card-head"><div><h3>今日新词 · ${t} 周${U.cnWeekday(t)}</h3>
               <div class="sub">先看卡片理解，再做 D0 主动回忆测试。只有完成 D0 测试才算“已学习”，复习从那天开始计算。</div></div>
@@ -38,7 +42,7 @@
                   <span class="pill info">${todayWords.filter((d) => d.word.kind !== 'pattern').length} 个搭配${todayWords.some((d) => d.word.kind === 'pattern') ? ' + ' + todayWords.filter((d) => d.word.kind === 'pattern').length + ' 个对话句式' : ''}</span><span class="pill ${learnedToday === todayWords.length ? 'ok' : ''}">D0 已完成 ${learnedToday}</span>
                   <span style="margin-left:auto"></span>
                   <button class="btn" id="cards">① 浏览学习卡片</button>
-                  <button class="btn primary" id="d0" ${learnedToday === todayWords.length ? 'disabled' : ''}>② 开始 D0 主动回忆（${todayWords.length - learnedToday}）</button>
+                  <button class="btn primary" id="d0" ${learnedToday === todayWords.length || gate ? 'disabled' : ''}>② 开始 D0 主动回忆（${todayWords.length - learnedToday}）</button>
                 </div>
                 <div class="table-wrap" style="max-height:420px"><table class="t"><thead><tr><th>编号</th><th>分类</th><th>英文搭配</th><th>中文</th><th>状态</th></tr></thead><tbody>
                 ${todayWords.map((d) => `<tr><td class="mono">${esc(d.id)}</td><td>${ui.cat(d.word.category, d.word.subcategory)}</td><td class="phrase">${d.word.kind === 'pattern' ? `<span class="flag info">句式${d.word.patternType ? '·' + esc(d.word.patternType) : ''}</span> ` : ''}${esc(d.word.phrase)}</td><td>${esc(d.word.meaning)}</td><td>${d.learnedDate ? ui.status(d.status) : '<span class="faint">待学习</span>'}</td></tr>`).join('')}
@@ -46,7 +50,7 @@
           </div>
           ${unlearnedOld.length ? `<div class="card" style="margin-top:16px">
             <div class="card-head"><div><h3>已入库但尚未学习的词 · ${unlearnedOld.length} 个</h3><div class="sub">来自补录或以往批次。今天学习，就以今天作为实际学习日期。</div></div>
-            <div class="actions"><button class="btn" id="d0old">学习这些词</button></div></div>
+            <div class="actions"><button class="btn" id="d0old" ${gate ? 'disabled' : ''}>学习这些词</button></div></div>
             <div class="faint">${[...U.groupBy(unlearnedOld, (d) => d.word.batchDate)].map(([k, a]) => `${k}：${a.length} 个`).join(' · ')}</div>
           </div>` : ''}`;
       } else {
@@ -122,6 +126,8 @@
         SL.app.refresh();
       });
       on('#add1', () => SL.importer.addWord());
+      on('#skipgate', () => { SL.pages.today._skipGate = true; SL.app.refresh(); });
+      el.querySelectorAll('[data-go]').forEach((x) => x.addEventListener('click', () => SL.app.go(x.dataset.go)));
       on('#cards', () => showCards(todayWords));
       on('#d0', () => startSession(el, '今日新词 · D0 主动回忆', todayWords.filter((d) => !d.learnedDate).map((d) => ({ id: d.id, mode: 'D0' }))));
       on('#d0old', () => { showCards(unlearnedOld, () => startSession(el, '补学 · D0 主动回忆', unlearnedOld.map((d) => ({ id: d.id, mode: 'D0' })))); });

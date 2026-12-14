@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-23",
+ "generatedAt": "2026-12-14T15:57:56.066Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Validate the forecast with data",
+   "meaning": "用数据验证预测",
+   "example": "We validate the forecast with booking data.",
+   "exampleZh": "我们用订单数据验证预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Calculate breakeven price",
+   "meaning": "计算保本价格",
+   "example": "Let's calculate the breakeven price for the new model.",
+   "exampleZh": "算一下新机型的保本价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Raise subscription prices",
+   "meaning": "提高订阅价格",
+   "example": "We raised subscription prices by 1 euro.",
+   "exampleZh": "我们把订阅价格提高了 1 欧元。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Show cultural fit",
+   "meaning": "展现文化契合",
+   "example": "Show cultural fit with examples of teamwork.",
+   "exampleZh": "用团队合作的例子展现文化契合。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Measure the impact",
+   "meaning": "衡量影响",
+   "example": "Measure the impact of the change after a month.",
+   "exampleZh": "一个月后衡量变化的影响。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's keep the momentum going.",
+   "meaning": "保持这个势头。",
+   "example": "Great work. Let's keep the momentum going.",
+   "exampleZh": "干得好，保持势头。",
+   "usage": "鼓励"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Is there any update on my application?",
+   "meaning": "我的申请有进展吗？",
+   "example": "Hi, is there any update on my application?",
+   "exampleZh": "你好，我的申请有进展吗？",
+   "usage": "跟进招聘"
+  }
+ ]
+}

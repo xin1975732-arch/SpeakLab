@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-30",
+ "generatedAt": "2026-12-14T15:57:56.379Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Keep a cash buffer",
+   "meaning": "保持现金缓冲",
+   "example": "We keep a cash buffer for supply shocks.",
+   "exampleZh": "我们保持现金缓冲应对供应冲击。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain the gross margin change",
+   "meaning": "解释毛利变化",
+   "example": "Explain the gross margin change in two bullet points.",
+   "exampleZh": "用两点解释毛利变化。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Pick the right supplier",
+   "meaning": "选对供应商",
+   "example": "Picking the right supplier saves months.",
+   "exampleZh": "选对供应商能省几个月。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Run a pilot",
+   "meaning": "做试点",
+   "example": "Let's run a pilot before rolling out.",
+   "exampleZh": "推广前先做试点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Wrap up the week",
+   "meaning": "结束这一周",
+   "example": "Let's wrap up the week with a quick review.",
+   "exampleZh": "快速回顾一下结束这一周。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Any volunteers?",
+   "meaning": "有自愿的吗？",
+   "example": "We need someone to lead this. Any volunteers?",
+   "exampleZh": "需要有人牵头，有自愿的吗？",
+   "usage": "征求人选"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "I'm happy to take that on.",
+   "meaning": "我很乐意接手。",
+   "example": "I'm happy to take that on.",
+   "exampleZh": "我很乐意接手。",
+   "usage": "主动承担"
+  }
+ ]
+}

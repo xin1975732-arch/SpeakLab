@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-26",
+ "generatedAt": "2026-12-14T15:57:56.132Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Make finance accessible",
+   "meaning": "让财务易于理解",
+   "example": "Make finance accessible with simple visuals.",
+   "exampleZh": "用简单图表让财务易懂。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Record a correction",
+   "meaning": "记录更正",
+   "example": "We recorded a correction in March.",
+   "exampleZh": "我们在三月记录了一笔更正。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Allocate R&D costs to product lines",
+   "meaning": "把研发成本分摊到各产品线",
+   "example": "Once we allocate R&D costs to product lines, the smart glasses are still loss-making.",
+   "exampleZh": "把研发成本分摊到各产品线后，智能眼镜仍然是亏损的。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Move to the next slide",
+   "meaning": "下一页",
+   "example": "Let me move to the next slide.",
+   "exampleZh": "我翻到下一页。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Build consensus",
+   "meaning": "建立共识",
+   "example": "We built consensus before the board meeting.",
+   "exampleZh": "董事会前我们建立了共识。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "We'll get back to you by ...",
+   "meaning": "我们会在……前回复你",
+   "example": "We'll get back to you by Friday.",
+   "exampleZh": "我们周五前回复你。",
+   "usage": "招聘方回答"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "Thanks for your time, everyone.",
+   "meaning": "谢谢大家抽时间。",
+   "example": "Thanks for your time, everyone.",
+   "exampleZh": "谢谢大家抽时间。",
+   "usage": "结束"
+  }
+ ]
+}

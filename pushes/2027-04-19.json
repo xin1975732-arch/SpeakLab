@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-19",
- "generatedAt": "2026-12-10T21:25:26.198Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:52.301Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Report the quarterly cash flow",
-   "meaning": "报告季度现金流",
-   "example": "We report the quarterly cash flow to the bank.",
-   "exampleZh": "我们向银行报告季度现金流。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Agree the hiring plan",
-   "meaning": "确定招聘计划",
-   "example": "We agreed the hiring plan for H2.",
-   "exampleZh": "我们确定了下半年的招聘计划。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Variance Analysis",
-   "phrase": "Explain the volume shortfall",
-   "meaning": "解释销量不足",
-   "example": "Supply delays explain the volume shortfall.",
-   "exampleZh": "供应延迟解释了销量不足。",
+   "subcategory": "Cost Management",
+   "phrase": "Avoid cost overruns",
+   "meaning": "避免成本超支",
+   "example": "Weekly tracking helps avoid cost overruns on the project.",
+   "exampleZh": "每周跟踪有助于避免项目超支。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Cash Flow",
-   "phrase": "Track overdue invoices",
-   "meaning": "跟踪逾期发票",
-   "example": "We track overdue invoices weekly.",
-   "exampleZh": "我们每周跟踪逾期发票。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Benchmark freight rates",
-   "meaning": "对标运费",
-   "example": "We benchmark freight rates every quarter.",
-   "exampleZh": "我们每季度对标运费。",
+   "phrase": "Collect on time",
+   "meaning": "按时收款",
+   "example": "Only 70% of customers paid on time last month.",
+   "exampleZh": "上月只有 70% 的客户按时付款。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Factor inference costs into pricing",
-   "meaning": "把 AI 推理成本计入定价",
-   "example": "If usage keeps growing, we have to factor inference costs into pricing for the AI subscription.",
-   "exampleZh": "如果使用量继续增长，AI 订阅的定价必须把推理成本考虑进去。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Ramp up the supply chain",
-   "meaning": "扩大供应链产能",
-   "example": "We need to ramp up the supply chain for autumn.",
-   "exampleZh": "我们需要为秋季扩大供应链产能。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Optimize for retention",
-   "meaning": "针对留存优化",
-   "example": "We optimize for retention, not just sign-ups.",
-   "exampleZh": "我们针对留存而不只是注册做优化。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Subscription Model",
-   "phrase": "Improve the renewal rate",
-   "meaning": "提高续订率",
-   "example": "Reminders improved the renewal rate.",
-   "exampleZh": "提醒提高了续订率。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Gain shelf visibility",
-   "meaning": "获得货架曝光",
-   "example": "End-cap displays gain shelf visibility.",
-   "exampleZh": "端架陈列获得货架曝光。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Recap the decisions",
-   "meaning": "回顾决定",
-   "example": "Let me recap the decisions.",
-   "exampleZh": "我回顾一下决定。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Deliver on promises",
-   "meaning": "兑现承诺",
-   "example": "Deliver on promises to build trust.",
-   "exampleZh": "兑现承诺才能建立信任。",
+   "subcategory": "Product Economics",
+   "phrase": "Reprice the BOM for memory inflation",
+   "meaning": "因内存涨价重新核算 BOM 成本",
+   "example": "Memory prices rose 30% this quarter, so we need to reprice the BOM before the S&OP meeting.",
+   "exampleZh": "这个季度内存涨了 30%，所以我们需要在 S&OP 会议前按涨价重新核算 BOM。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Daily Communication",
-   "phrase": "Start the week right",
-   "meaning": "开个好头",
-   "example": "Let's start the week right with a clear plan.",
-   "exampleZh": "用清晰计划开个好头。",
+   "phrase": "Be under the weather",
+   "meaning": "身体不舒服",
+   "example": "I'm a bit under the weather today, so I'll work from home.",
+   "exampleZh": "我今天有点不舒服，在家办公。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Negotiation",
-   "phrase": "Hold firm",
-   "meaning": "坚持立场",
-   "example": "We'll hold firm on the payment terms.",
-   "exampleZh": "我们在付款条件上坚持立场。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Check the assumptions",
-   "meaning": "检查假设",
-   "example": "Check the assumptions before blaming the model.",
-   "exampleZh": "怪模型之前先检查假设。",
+   "phrase": "Find middle ground",
+   "meaning": "找到折中点",
+   "example": "We found middle ground on the delivery schedule.",
+   "exampleZh": "我们在交付时间上找到了折中点。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Problem Solving",
-   "pattern": "Are we sure about ...?",
-   "meaning": "我们确定……吗？",
-   "example": "Are we sure about the volume assumption?",
-   "exampleZh": "我们确定销量假设没问题吗？",
-   "usage": "质疑假设"
-  },
-  {
    "type": "回答",
-   "subcategory": "Problem Solving",
-   "pattern": "Fairly sure, but I'll double-check.",
-   "meaning": "比较确定，但我再核对一下。",
-   "example": "Fairly sure, but I'll double-check with sales.",
-   "exampleZh": "比较确定，但我和销售再核对。",
-   "usage": "谨慎回答"
+   "subcategory": "Negotiation",
+   "pattern": "That's as low as we can go.",
+   "meaning": "这是我们能给的最低了。",
+   "example": "I'm sorry, that's as low as we can go.",
+   "exampleZh": "抱歉，这是我们能给的最低价了。",
+   "usage": "表明底线"
   },
   {
-   "type": "思考",
+   "type": "回应",
    "subcategory": "Business Meetings",
-   "pattern": "On balance, ...",
-   "meaning": "权衡来看，……",
-   "example": "On balance, I think we should go ahead.",
-   "exampleZh": "权衡来看，我认为应该推进。",
-   "usage": "权衡后表态"
+   "pattern": "I take your point.",
+   "meaning": "我明白你的意思。",
+   "example": "I take your point, but timing is critical.",
+   "exampleZh": "我明白你的意思，但时间很关键。",
+   "usage": "承认对方观点"
   }
  ]
 }

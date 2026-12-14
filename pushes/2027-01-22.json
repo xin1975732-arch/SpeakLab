@@ -1,142 +1,52 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-22",
- "generatedAt": "2026-12-10T21:25:20.421Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:49.372Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Sign off the accounts",
-   "meaning": "签批财务报表",
-   "example": "The CFO will sign off the accounts after the audit.",
-   "exampleZh": "审计后 CFO 会签批报表。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Hold back a reserve",
-   "meaning": "预留一部分储备",
-   "example": "We hold back a reserve of 3% for unplanned projects.",
-   "exampleZh": "我们留 3% 储备给计划外项目。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cash Flow",
-   "phrase": "Pay down debt",
-   "meaning": "偿还债务",
-   "example": "We'll use the extra cash to pay down debt.",
-   "exampleZh": "我们会用多余现金偿还债务。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Benchmark margins against competitors",
-   "meaning": "与竞品对标利润率",
-   "example": "Benchmarking margins against competitors shows we're priced too low.",
-   "exampleZh": "和竞品对标毛利后发现我们定价太低。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Cost Management",
-   "phrase": "Renegotiate the lease",
-   "meaning": "重谈租约",
-   "example": "We renegotiated the lease and saved 15% on rent.",
-   "exampleZh": "我们重谈了租约，租金省了 15%。",
+   "phrase": "Reduce the cost to serve",
+   "meaning": "降低服务成本",
+   "example": "Moving support to chat reduced the cost to serve by 20%.",
+   "exampleZh": "把客服转到在线聊天，服务成本降低了 20%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare a reconciliation schedule",
+   "meaning": "准备对账明细表",
+   "example": "Please prepare a reconciliation schedule for the intercompany balances.",
+   "exampleZh": "请为关联方往来余额准备对账明细表。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Accrue for price protection",
-   "meaning": "计提价格保护（降价时补偿渠道库存差价）",
-   "example": "Since we're cutting the price next month, we need to accrue for price protection on units still in the channel.",
-   "exampleZh": "既然下个月要降价，我们需要对渠道里还没卖掉的货计提价格保护。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Integrate the camera module",
-   "meaning": "集成摄像头模组",
-   "example": "Integrating the camera module is the hardest part of the design.",
-   "exampleZh": "集成摄像头模组是设计中最难的部分。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Reduce the cost per unit",
-   "meaning": "降低单位成本",
-   "example": "Higher volume will reduce the cost per unit.",
-   "exampleZh": "更大的量会降低单位成本。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Encourage user-generated content",
-   "meaning": "鼓励用户生成内容",
-   "example": "We encourage user-generated content with a monthly contest.",
-   "exampleZh": "我们通过月度比赛鼓励用户生成内容。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Charge for premium features",
-   "meaning": "对高级功能收费",
-   "example": "We plan to charge for premium features like transcription.",
-   "exampleZh": "我们计划对转写等高级功能收费。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Follow up in writing",
-   "meaning": "会后书面跟进",
-   "example": "I'll follow up in writing so we have a record.",
-   "exampleZh": "我会书面跟进，留个记录。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Respect the chain of command",
-   "meaning": "尊重汇报层级",
-   "example": "Respect the chain of command, but don't hide problems.",
-   "exampleZh": "尊重层级，但不要隐瞒问题。",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Monitor the churn rate",
+   "meaning": "监控流失率",
+   "example": "We monitor the churn rate by cohort every month.",
+   "exampleZh": "我们每月按批次监控流失率。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Daily Communication",
-   "phrase": "Call it a day",
-   "meaning": "今天就到这",
-   "example": "It's seven o'clock; let's call it a day.",
-   "exampleZh": "七点了，今天就到这吧。",
+   "phrase": "Get the ball rolling",
+   "meaning": "开个头、启动",
+   "example": "I'll send the first draft to get the ball rolling.",
+   "exampleZh": "我先发初稿，开个头。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Look at the bigger picture",
-   "meaning": "着眼全局",
-   "example": "Look at the bigger picture: this cost saves us time later.",
-   "exampleZh": "着眼全局：这笔成本以后会省下时间。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Close the deal",
-   "meaning": "成交",
-   "example": "We hope to close the deal before the end of January.",
-   "exampleZh": "我们希望一月底前成交。",
+   "subcategory": "Job Interviews",
+   "phrase": "Describe your strengths",
+   "meaning": "描述你的优势",
+   "example": "Describe your strengths with examples, not adjectives.",
+   "exampleZh": "用例子而不是形容词来描述你的优势。",
    "chinglish": ""
   }
  ],
@@ -144,38 +54,20 @@
   {
    "type": "提问",
    "subcategory": "Business Meetings",
-   "pattern": "What would you recommend?",
-   "meaning": "你建议怎么做？",
-   "example": "Given the data, what would you recommend?",
-   "exampleZh": "根据这些数据，你建议怎么做？",
-   "usage": "让 BP 给建议"
+   "pattern": "What does success look like for ...?",
+   "meaning": "……怎样算成功？",
+   "example": "What does success look like for this campaign?",
+   "exampleZh": "这次活动怎样算成功？",
+   "usage": "设定目标时常用"
   },
   {
    "type": "回答",
    "subcategory": "Business Meetings",
-   "pattern": "My recommendation would be to ...",
-   "meaning": "我的建议是……",
-   "example": "My recommendation would be to delay the launch by a month.",
-   "exampleZh": "我的建议是推迟一个月发布。",
-   "usage": "明确给出建议"
-  },
-  {
-   "type": "思考",
-   "subcategory": "Problem Solving",
-   "pattern": "I'm on the fence about ...",
-   "meaning": "我对……拿不定主意",
-   "example": "I'm on the fence about the second supplier.",
-   "exampleZh": "第二家供应商我还拿不定主意。",
-   "usage": "表示犹豫"
-  },
-  {
-   "type": "总结",
-   "subcategory": "Daily Communication",
-   "pattern": "That's all for this week.",
-   "meaning": "这周就这些。",
-   "example": "That's all for this week. Thanks, everyone!",
-   "exampleZh": "这周就这些，谢谢大家！",
-   "usage": "周会结束语"
+   "pattern": "For me, success would be ...",
+   "meaning": "对我来说，成功就是……",
+   "example": "For me, success would be breaking even by Q3.",
+   "exampleZh": "对我来说，三季度前打平就算成功。",
+   "usage": "回答目标定义"
   }
  ]
 }

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-28",
+ "generatedAt": "2026-12-14T15:57:54.946Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Answer analyst questions",
+   "meaning": "回答分析师提问",
+   "example": "The CFO answered analyst questions on margins.",
+   "exampleZh": "CFO 回答了分析师关于毛利的问题。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Account for inflation",
+   "meaning": "考虑通胀",
+   "example": "Account for inflation in the salary budget.",
+   "exampleZh": "薪酬预算里要考虑通胀。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Internet Business",
+   "phrase": "Build a subscription business",
+   "meaning": "打造订阅业务",
+   "example": "We're building a subscription business on top of hardware.",
+   "exampleZh": "我们在硬件之上打造订阅业务。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Learn from the data",
+   "meaning": "从数据中学习",
+   "example": "Let's learn from the data before deciding.",
+   "exampleZh": "决定前我们先从数据中学习。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Review the minutes",
+   "meaning": "审阅会议纪要",
+   "example": "Please review the minutes and correct any errors.",
+   "exampleZh": "请审阅纪要并更正错误。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "When are you in the office?",
+   "meaning": "你哪天在办公室？",
+   "example": "When are you in the office this week?",
+   "exampleZh": "你这周哪天在办公室？",
+   "usage": "约见面"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'm in on ... and ...",
+   "meaning": "我……和……在",
+   "example": "I'm in on Tuesday and Thursday.",
+   "exampleZh": "我周二和周四在。",
+   "usage": "回答（in = in the office）"
+  }
+ ]
+}

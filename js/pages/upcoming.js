@@ -39,7 +39,7 @@
           <div class="msgbox info">这里是已经准备好的未来内容，可以提前预习。<b>预习不算学习</b>：每一天的内容到当天打开 SpeakLab 时才自动进入词库，做完 D0 测试才算学过，复习节点从那天开始算。</div>
           <div class="grid g3" style="margin:14px 0">
             <div class="card metric accent-violet"><div class="label">已准备的工作日</div><div class="value">${days.length}<small> 天</small></div><div class="foot">${days.length ? esc(days[0].date) + ' 至 ' + esc(days[days.length - 1].date) : '—'}</div></div>
-            <div class="card metric accent-lime"><div class="label">英文搭配</div><div class="value">${nW}<small> 个</small></div><div class="foot">每个工作日 15 个</div></div>
+            <div class="card metric accent-lime"><div class="label">英文搭配</div><div class="value">${nW}<small> 个</small></div><div class="foot">每个工作日 5 个（总量上限 1000）</div></div>
             <div class="card metric"><div class="label">对话句式</div><div class="value">${nP}<small> 个</small></div><div class="foot">提问 / 回答 / 思考 / 澄清…</div></div>
           </div>
           <div class="toolbar"><input class="input" id="up-q" placeholder="搜索英文或中文" value="${esc(params.q || '')}" style="max-width:320px"><span style="margin-left:auto"></span><button class="btn sm" id="up-open">全部展开</button><button class="btn sm ghost" id="up-close">全部收起</button></div>

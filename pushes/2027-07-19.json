@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-19",
+ "generatedAt": "2026-12-14T15:57:55.835Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Advise on resource allocation",
+   "meaning": "就资源分配提供建议",
+   "example": "I advise on resource allocation across projects.",
+   "exampleZh": "我就项目间的资源分配提供建议。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce the number of SKUs",
+   "meaning": "减少 SKU 数量",
+   "example": "Reducing the number of SKUs lowers inventory costs.",
+   "exampleZh": "减少 SKU 数量降低了库存成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Track the upgrade rate",
+   "meaning": "跟踪升级率",
+   "example": "We track the upgrade rate from basic to premium.",
+   "exampleZh": "我们跟踪从基础到高级的升级率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Simplify the report",
+   "meaning": "简化报告",
+   "example": "Let's simplify the report to one page.",
+   "exampleZh": "把报告简化为一页。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Respect the time limit",
+   "meaning": "遵守时间限制",
+   "example": "Please respect the time limit for each speaker.",
+   "exampleZh": "请每位发言人遵守时间限制。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What are the trade-offs?",
+   "meaning": "有哪些取舍？",
+   "example": "What are the trade-offs between the two options?",
+   "exampleZh": "两个方案之间有哪些取舍？",
+   "usage": "分析选项"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "The main trade-off is ... versus ...",
+   "meaning": "主要取舍是……与……",
+   "example": "The main trade-off is speed versus cost.",
+   "exampleZh": "主要取舍是速度与成本。",
+   "usage": "说明取舍"
+  }
+ ]
+}

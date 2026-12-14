@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-16",
+ "generatedAt": "2026-12-14T15:57:55.783Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Forecast the launch volumes",
+   "meaning": "预测发布销量",
+   "example": "Forecasting the launch volumes is hard without history.",
+   "exampleZh": "没有历史数据很难预测发布销量。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Improve pricing discipline",
+   "meaning": "加强定价纪律",
+   "example": "Approval rules improved pricing discipline.",
+   "exampleZh": "审批规则加强了定价纪律。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Spread the fixed cost",
+   "meaning": "分摊固定成本",
+   "example": "More volume spreads the fixed cost over more units.",
+   "exampleZh": "更大的量把固定成本分摊到更多单位上。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Communicate changes clearly",
+   "meaning": "清楚沟通变化",
+   "example": "Communicate changes clearly to all teams.",
+   "exampleZh": "向所有团队清楚沟通变化。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Win the contract",
+   "meaning": "赢得合同",
+   "example": "We won the contract against two competitors.",
+   "exampleZh": "我们击败两家竞争对手赢得了合同。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "Fairly sure, but I'll double-check.",
+   "meaning": "比较确定，但我再核对一下。",
+   "example": "Fairly sure, but I'll double-check with sales.",
+   "exampleZh": "比较确定，但我和销售再核对。",
+   "usage": "谨慎回答"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "On balance, ...",
+   "meaning": "权衡来看，……",
+   "example": "On balance, I think we should go ahead.",
+   "exampleZh": "权衡来看，我认为应该推进。",
+   "usage": "权衡后表态"
+  }
+ ]
+}

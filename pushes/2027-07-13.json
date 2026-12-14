@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-13",
+ "generatedAt": "2026-12-14T15:57:55.619Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Present a balanced view",
+   "meaning": "给出平衡的观点",
+   "example": "A BP should present a balanced view of risks.",
+   "exampleZh": "BP 应该给出平衡的风险观点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Limit price increases",
+   "meaning": "控制涨价",
+   "example": "We limited price increases from suppliers to 2%.",
+   "exampleZh": "我们把供应商涨价控制在 2%。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Recover value from returns",
+   "meaning": "从退货中回收价值",
+   "example": "We can recover value from returns by refurbishing them and selling through our outlet store.",
+   "exampleZh": "我们可以把退货翻新后通过奥特莱斯店卖掉，从中回收价值。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Bridge the gap",
+   "meaning": "弥合分歧",
+   "example": "A small discount bridged the gap.",
+   "exampleZh": "一点小折扣弥合了分歧。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Answer questions afterward",
+   "meaning": "会后回答问题",
+   "example": "I'll answer questions afterward.",
+   "exampleZh": "会后我回答问题。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "Typically, people move from ... to ... within ...",
+   "meaning": "通常，人们在……内从……升到……",
+   "example": "Typically, people move from analyst to manager within three years.",
+   "exampleZh": "通常三年内从分析师升到经理。",
+   "usage": "描述路径"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Catch you later!",
+   "meaning": "回头见！",
+   "example": "Catch you later!",
+   "exampleZh": "回头见！",
+   "usage": "道别"
+  }
+ ]
+}

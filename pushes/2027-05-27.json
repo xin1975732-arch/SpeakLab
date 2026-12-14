@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-27",
+ "generatedAt": "2026-12-14T15:57:53.786Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Allocate resources",
+   "meaning": "分配资源",
+   "example": "We allocate resources to the highest-return projects.",
+   "exampleZh": "我们把资源分配给回报最高的项目。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan the dividend",
+   "meaning": "规划分红",
+   "example": "The board will plan the dividend after the results.",
+   "exampleZh": "董事会会在业绩后规划分红。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Defer revenue for bundled software",
+   "meaning": "对捆绑的软件服务递延确认收入",
+   "example": "Because the glasses include two years of AI features, we defer revenue for bundled software.",
+   "exampleZh": "因为眼镜包含两年的 AI 功能，我们对捆绑的软件服务递延确认收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep an open mind",
+   "meaning": "保持开放态度",
+   "example": "Let's keep an open mind about new channels.",
+   "exampleZh": "对新渠道我们保持开放态度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Recognize good work",
+   "meaning": "认可好的工作",
+   "example": "Recognize good work publicly.",
+   "exampleZh": "公开认可好的工作。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "The numbers suggest that ...",
+   "meaning": "数字表明……",
+   "example": "The numbers suggest that demand is stronger in the south.",
+   "exampleZh": "数字表明南部需求更强。",
+   "usage": "解读数据"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Got it, thanks.",
+   "meaning": "明白了，谢谢。",
+   "example": "Got it, thanks. I'll update the file.",
+   "exampleZh": "明白了，谢谢，我更新文件。",
+   "usage": "确认收到"
+  }
+ ]
+}
