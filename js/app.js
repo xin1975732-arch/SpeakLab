@@ -91,6 +91,7 @@
   function shell() {
     document.body.innerHTML = `
       ${U.isTestClock() ? `<div class="testbanner">测试模式：日期被固定为 ${U.today()}，使用独立的测试数据库（speaklab_test），不会影响你的真实数据。</div>` : ''}
+      ${SL.space ? SL.space.sky() : ''}
       <div class="app">
         <aside class="sidebar">
           <div class="brand"><div class="brand-logo"><span>S</span></div><div><div class="brand-name">SpeakLab</div><div class="brand-ver">V${C.VERSION} · 职业英语工作台</div></div></div>
