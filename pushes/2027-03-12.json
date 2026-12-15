@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-12",
- "generatedAt": "2026-12-10T21:25:23.742Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:50.946Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Present to investors",
-   "meaning": "向投资者汇报",
-   "example": "The CEO and CFO present to investors next week.",
-   "exampleZh": "CEO 和 CFO 下周向投资者汇报。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Plan for growth",
-   "meaning": "为增长做计划",
-   "example": "We plan for growth of 30% this year.",
-   "exampleZh": "我们计划今年增长 30%。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Review margins monthly",
-   "meaning": "每月审查利润率",
-   "example": "We review margins monthly with the product team.",
-   "exampleZh": "我们每月和产品团队审查利润率。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Business Partnering",
-   "phrase": "Present a balanced view",
-   "meaning": "给出平衡的观点",
-   "example": "A BP should present a balanced view of risks.",
-   "exampleZh": "BP 应该给出平衡的风险观点。",
+   "phrase": "Help leaders make trade-offs",
+   "meaning": "帮助负责人做取舍",
+   "example": "Good BPs help leaders make trade-offs with clear data.",
+   "exampleZh": "好的 BP 用清晰的数据帮助负责人取舍。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Cost Management",
-   "phrase": "Limit price increases",
-   "meaning": "控制涨价",
-   "example": "We limited price increases from suppliers to 2%.",
-   "exampleZh": "我们把供应商涨价控制在 2%。",
+   "phrase": "Cut back on consultants",
+   "meaning": "减少顾问开支",
+   "example": "We'll cut back on consultants and build skills in-house.",
+   "exampleZh": "我们会减少顾问开支，培养内部能力。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Dispute retailer deductions",
-   "meaning": "对零售商的扣款提出异议",
-   "example": "We recovered 200k last year just by disputing retailer deductions that had no backup.",
-   "exampleZh": "去年仅靠对没有凭证的零售商扣款提出异议，我们就追回了 20 万。",
+   "subcategory": "Subscription Model",
+   "phrase": "Introduce usage-based pricing",
+   "meaning": "引入按用量计费",
+   "example": "We may introduce usage-based pricing for AI features.",
+   "exampleZh": "我们可能对 AI 功能引入按用量计费。",
    "chinglish": ""
   },
   {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Improve contribution per unit",
-   "meaning": "提高单台边际贡献",
-   "example": "Lower freight improved contribution per unit.",
-   "exampleZh": "降低运费提高了单台边际贡献。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Lower support costs",
-   "meaning": "降低支持成本",
-   "example": "Self-service lowered support costs per customer.",
-   "exampleZh": "自助服务降低了每客户支持成本。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Reduce the bill of materials cost",
-   "meaning": "降低物料成本",
-   "example": "We reduced the bill of materials cost by 8%.",
-   "exampleZh": "我们把物料成本降低了 8%。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Sell through retail partners",
-   "meaning": "通过零售伙伴销售",
-   "example": "We sell through retail partners in Europe.",
-   "exampleZh": "我们在欧洲通过零售伙伴销售。",
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Talk about your weaknesses",
+   "meaning": "谈谈你的弱点",
+   "example": "When you talk about your weaknesses, show how you're improving.",
+   "exampleZh": "谈弱点时要说明你怎么在改进。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Business Meetings",
-   "phrase": "Finish early",
-   "meaning": "提前结束",
-   "example": "Great, we can finish early today.",
-   "exampleZh": "很好，今天可以提前结束。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Thank the team",
-   "meaning": "感谢团队",
-   "example": "I want to thank the team for a great quarter.",
-   "exampleZh": "感谢团队带来出色的季度。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Have a relaxing weekend",
-   "meaning": "周末放松",
-   "example": "Have a relaxing weekend!",
-   "exampleZh": "周末好好放松！",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Job Interviews",
-   "phrase": "Discuss salary expectations",
-   "meaning": "讨论期望薪资",
-   "example": "Be ready to discuss salary expectations.",
-   "exampleZh": "准备好讨论期望薪资。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Close the gap",
-   "meaning": "缩小差距",
-   "example": "We need to close the gap to target by June.",
-   "exampleZh": "我们需要在六月前缩小与目标的差距。",
+   "phrase": "Follow up in writing",
+   "meaning": "会后书面跟进",
+   "example": "I'll follow up in writing so we have a record.",
+   "exampleZh": "我会书面跟进，留个记录。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Job Interviews",
-   "pattern": "What are your salary expectations?",
-   "meaning": "你的期望薪资是多少？",
-   "example": "What are your salary expectations for this role?",
-   "exampleZh": "这个岗位你的期望薪资是多少？",
-   "usage": "面试常问"
-  },
-  {
-   "type": "回答",
-   "subcategory": "Job Interviews",
-   "pattern": "Based on my research, I'm looking for ...",
-   "meaning": "根据我的了解，我期望……",
-   "example": "Based on my research, I'm looking for around 80,000.",
-   "exampleZh": "根据我的了解，期望在 8 万左右。",
-   "usage": "有依据地回答薪资"
-  },
-  {
-   "type": "回应",
+   "type": "澄清",
    "subcategory": "Daily Communication",
-   "pattern": "Same here.",
-   "meaning": "我也是。",
-   "example": "I'm exhausted. — Same here.",
-   "exampleZh": "我累坏了。——我也是。",
-   "usage": "简短共鸣"
+   "pattern": "Sorry, could you repeat that?",
+   "meaning": "抱歉，能再说一遍吗？",
+   "example": "Sorry, could you repeat that? The line was bad.",
+   "exampleZh": "抱歉，能再说一遍吗？信号不好。",
+   "usage": "没听清"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "If you ask me, ...",
+   "meaning": "要我说，……",
+   "example": "If you ask me, the price is the real problem.",
+   "exampleZh": "要我说，真正的问题是价格。",
+   "usage": "表达个人看法"
   }
  ]
 }

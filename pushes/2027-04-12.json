@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-12",
- "generatedAt": "2026-12-10T21:25:25.725Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:52.041Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Answer auditor queries",
-   "meaning": "回答审计师询问",
-   "example": "We answer auditor queries within two days.",
-   "exampleZh": "我们两天内回答审计师询问。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Run a sensitivity analysis",
-   "meaning": "做敏感性分析",
-   "example": "Run a sensitivity analysis on price and volume.",
-   "exampleZh": "对价格和销量做敏感性分析。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Increase the share of services",
-   "meaning": "提高服务占比",
-   "example": "We want to increase the share of services in revenue.",
-   "exampleZh": "我们想提高服务收入占比。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Business Partnering",
-   "phrase": "Drive data-driven decisions",
-   "meaning": "推动数据驱动决策",
-   "example": "Finance drives data-driven decisions.",
-   "exampleZh": "财务推动数据驱动决策。",
+   "subcategory": "Variance Analysis",
+   "phrase": "Explain it in one sentence",
+   "meaning": "用一句话解释",
+   "example": "If you can't explain the variance in one sentence, dig deeper.",
+   "exampleZh": "如果一句话解释不了差异，就再深挖。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Cost Management",
-   "phrase": "Reduce freight costs",
-   "meaning": "降低运费",
-   "example": "Sea freight reduced freight costs by 60%.",
-   "exampleZh": "海运让运费降低了 60%。",
+   "phrase": "Cut low-value spend",
+   "meaning": "削减低价值支出",
+   "example": "We cut low-value spend like unused software licenses.",
+   "exampleZh": "我们削减了未使用的软件许可等低价值支出。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "AI Hardware",
-   "phrase": "Place a last-time buy",
-   "meaning": "下末次采购订单（元器件停产前的最后一次采购）",
-   "example": "The chip is being discontinued, so we have to place a last-time buy covering 18 months of service parts.",
-   "exampleZh": "这款芯片要停产了，我们得下一笔末次采购，覆盖 18 个月的维修备件。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Build a premium line",
-   "meaning": "打造高端产品线",
-   "example": "We'll build a premium line in titanium.",
-   "exampleZh": "我们会推出钛合金高端产品线。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Track logo retention",
-   "meaning": "跟踪客户留存数",
-   "example": "Logo retention is above 90%.",
-   "exampleZh": "客户留存数高于 90%。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Sign off the prototype",
-   "meaning": "批准原型",
-   "example": "The CEO signed off the prototype.",
-   "exampleZh": "CEO 批准了原型。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Get FDA approval",
-   "meaning": "获得 FDA 批准",
-   "example": "The health feature needs FDA approval in the US.",
-   "exampleZh": "健康功能在美国需要 FDA 批准。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Summarize in one slide",
-   "meaning": "用一页总结",
-   "example": "Summarize the quarter in one slide.",
-   "exampleZh": "用一页总结本季度。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Work around constraints",
-   "meaning": "绕开限制",
-   "example": "We need to work around constraints in the factory.",
-   "exampleZh": "我们得绕开工厂的限制。",
+   "phrase": "Give suppliers a rolling forecast",
+   "meaning": "给供应商提供滚动预测",
+   "example": "We give suppliers a rolling forecast every month, but only the first eight weeks are binding.",
+   "exampleZh": "我们每月给供应商一份滚动预测，但只有前八周是有约束力的。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Daily Communication",
-   "phrase": "Get the ball rolling on something",
-   "meaning": "开始推进某事",
-   "example": "Let's get the ball rolling on the summer plan.",
-   "exampleZh": "开始推进夏季计划。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Offer a rebate",
-   "meaning": "提供返利",
-   "example": "We offered a rebate for volumes above 10,000.",
-   "exampleZh": "超过 1 万台我们提供返利。",
+   "phrase": "Have a lot going on",
+   "meaning": "事情很多",
+   "example": "I have a lot going on this week, but I'll send it Friday.",
+   "exampleZh": "我这周事很多，但周五会发给你。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Problem Solving",
-   "phrase": "Check for errors",
-   "meaning": "检查错误",
-   "example": "Check for errors before sending.",
-   "exampleZh": "发出前检查错误。",
+   "phrase": "Explore the alternatives",
+   "meaning": "探索替代方案",
+   "example": "Let's explore the alternatives before signing.",
+   "exampleZh": "签之前我们先看看替代方案。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Business Meetings",
-   "pattern": "What's the one thing we need to fix?",
-   "meaning": "我们最需要修复的一件事是什么？",
-   "example": "What's the one thing we need to fix this quarter?",
-   "exampleZh": "本季度最需要修复的是什么？",
-   "usage": "聚焦"
-  },
-  {
    "type": "回答",
-   "subcategory": "Business Meetings",
-   "pattern": "If we fix ..., everything else follows.",
-   "meaning": "如果修好……，其他都会跟上。",
-   "example": "If we fix supply, everything else follows.",
-   "exampleZh": "供应解决了，其他都会跟上。",
-   "usage": "指出关键"
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Honestly, I think ...",
+   "meaning": "说实话，我觉得……",
+   "example": "Honestly, I think it's a bit aggressive.",
+   "exampleZh": "说实话，我觉得有点激进。",
+   "usage": "坦率表达"
   },
   {
-   "type": "思考",
-   "subcategory": "Problem Solving",
-   "pattern": "That's food for thought.",
-   "meaning": "这值得思考。",
-   "example": "Good point. That's food for thought.",
-   "exampleZh": "好观点，值得思考。",
-   "usage": "回应启发性观点"
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's switch gears.",
+   "meaning": "我们换个话题。",
+   "example": "Let's switch gears and talk about hiring.",
+   "exampleZh": "我们换个话题，谈谈招聘。",
+   "usage": "自然转换"
   }
  ]
 }

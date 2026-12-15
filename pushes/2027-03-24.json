@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-24",
- "generatedAt": "2026-12-10T21:25:24.475Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:51.366Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
    "subcategory": "Financial Reporting",
-   "phrase": "Book the FX revaluation",
-   "meaning": "记汇兑重估",
-   "example": "We book the FX revaluation at month-end.",
-   "exampleZh": "月末我们记汇兑重估。",
+   "phrase": "Finalize the annual report",
+   "meaning": "定稿年报",
+   "example": "We have six weeks to finalize the annual report.",
+   "exampleZh": "我们有六周时间定稿年报。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Budgeting & Forecasting",
-   "phrase": "Plan the hiring timeline",
-   "meaning": "规划招聘时间",
-   "example": "We plan the hiring timeline with HR.",
-   "exampleZh": "我们和 HR 规划招聘时间。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Assess the pricing power",
-   "meaning": "评估定价权",
-   "example": "We assess the pricing power of our brand.",
-   "exampleZh": "我们评估品牌的定价权。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Business Partnering",
-   "phrase": "Be the voice of reason",
-   "meaning": "做理性的声音",
-   "example": "In heated debates, finance can be the voice of reason.",
-   "exampleZh": "激烈讨论中，财务可以做理性的声音。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Cut duplicate subscriptions",
-   "meaning": "砍掉重复订阅",
-   "example": "We cut duplicate subscriptions to software tools.",
-   "exampleZh": "我们砍掉了重复的软件订阅。",
+   "phrase": "Present the scenarios",
+   "meaning": "展示各情景",
+   "example": "I'll present the scenarios and let leadership choose.",
+   "exampleZh": "我展示各情景，让管理层选择。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Pass the tariff through to customers",
-   "meaning": "把关税成本转嫁给客户",
-   "example": "We can only pass the tariff through to customers in the US; in Europe we'll have to absorb it.",
-   "exampleZh": "我们只能在美国把关税转嫁给客户，在欧洲只能自己消化。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Model the bundle economics",
-   "meaning": "测算套餐经济性",
-   "example": "Let's model the bundle economics before launch.",
-   "exampleZh": "发布前测算套餐经济性。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Grow the customer base",
-   "meaning": "扩大客户群",
-   "example": "We grew the customer base to 5,000 companies.",
-   "exampleZh": "我们的客户群增长到 5000 家公司。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Integrate eye tracking",
-   "meaning": "集成眼动追踪",
-   "example": "We'll integrate eye tracking in the next model.",
-   "exampleZh": "下一代将集成眼动追踪。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Sell refurbished units",
-   "meaning": "销售翻新机",
-   "example": "Selling refurbished units recovers value.",
-   "exampleZh": "销售翻新机能回收价值。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Move to the next slide",
-   "meaning": "下一页",
-   "example": "Let me move to the next slide.",
-   "exampleZh": "我翻到下一页。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Build consensus",
-   "meaning": "建立共识",
-   "example": "We built consensus before the board meeting.",
-   "exampleZh": "董事会前我们建立了共识。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Keep someone waiting",
-   "meaning": "让人久等",
-   "example": "Sorry to keep you waiting.",
-   "exampleZh": "抱歉让你久等了。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Make it worth their while",
-   "meaning": "让对方觉得值得",
-   "example": "We'll make it worth their while with a long contract.",
-   "exampleZh": "我们用长期合同让他们觉得值得。",
+   "subcategory": "User Growth",
+   "phrase": "Track week-one retention",
+   "meaning": "跟踪首周留存",
+   "example": "Week-one retention is our earliest signal of product quality.",
+   "exampleZh": "首周留存是产品质量最早的信号。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Problem Solving",
-   "phrase": "Find the common thread",
-   "meaning": "找到共同点",
-   "example": "The common thread in all complaints is the fit.",
-   "exampleZh": "所有投诉的共同点是佩戴不合适。",
+   "phrase": "Fix it for good",
+   "meaning": "彻底解决",
+   "example": "Let's fix it for good instead of patching it every month.",
+   "exampleZh": "我们彻底解决，别每月打补丁。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Leave the door open",
+   "meaning": "留有余地",
+   "example": "We said no for now but left the door open for next year.",
+   "exampleZh": "我们暂时拒绝了，但为明年留了余地。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
+   "type": "总结",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "So we're agreed on ...",
+   "meaning": "那我们在……上达成一致了",
+   "example": "So we're agreed on the March launch.",
+   "exampleZh": "那我们就三月发布达成一致了。",
+   "usage": "确认共识"
+  },
+  {
    "type": "提问",
-   "subcategory": "Negotiation",
-   "pattern": "What would it take to get a deal done today?",
-   "meaning": "今天成交需要什么条件？",
-   "example": "What would it take to get a deal done today?",
-   "exampleZh": "今天要成交需要什么条件？",
-   "usage": "推动成交"
-  },
-  {
-   "type": "回答",
-   "subcategory": "Negotiation",
-   "pattern": "If you can ..., we have a deal.",
-   "meaning": "如果你们能……，就成交",
-   "example": "If you can ship by May, we have a deal.",
-   "exampleZh": "如果你们五月前能发货，就成交。",
-   "usage": "给出成交条件"
-  },
-  {
-   "type": "回应",
-   "subcategory": "Daily Communication",
-   "pattern": "Sorry to keep you waiting.",
-   "meaning": "抱歉让你久等了。",
-   "example": "Sorry to keep you waiting; the last call ran over.",
-   "exampleZh": "抱歉久等，上个会超时了。",
-   "usage": "道歉"
+   "subcategory": "Business Meetings",
+   "pattern": "Could you elaborate on ...?",
+   "meaning": "你能详细说说……吗？",
+   "example": "Could you elaborate on the risks in the supply chain?",
+   "exampleZh": "你能详细说说供应链的风险吗？",
+   "usage": "正式场合追问"
   }
  ]
 }

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-11",
+ "generatedAt": "2026-12-14T15:57:53.144Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Make the forecast more accurate",
+   "meaning": "让预测更准确",
+   "example": "Using weekly data made the forecast more accurate.",
+   "exampleZh": "用周数据让预测更准了。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Report contribution by product",
+   "meaning": "按产品报告边际贡献",
+   "example": "We report contribution by product to the leadership team.",
+   "exampleZh": "我们按产品向管理层报告边际贡献。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Run an NPI gate review",
+   "meaning": "召开新品导入（NPI）阶段评审",
+   "example": "At the NPI gate review, finance has to confirm the product still meets its margin target.",
+   "exampleZh": "在新品导入的阶段评审上，财务要确认产品仍能达到毛利目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Set conditions",
+   "meaning": "设定条件",
+   "example": "We set conditions: two-year term and volume commitment.",
+   "exampleZh": "我们设了条件：两年期限和量的承诺。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Negotiate a start date",
+   "meaning": "商定入职日期",
+   "example": "You can negotiate a start date that works for both sides.",
+   "exampleZh": "可以商定双方都合适的入职日期。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Of course, go ahead.",
+   "meaning": "当然，请说。",
+   "example": "Of course, go ahead.",
+   "exampleZh": "当然，请说。",
+   "usage": "允许提问"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "That's a relief.",
+   "meaning": "那就放心了。",
+   "example": "The supplier confirmed the date. — That's a relief.",
+   "exampleZh": "供应商确认了日期。——那就放心了。",
+   "usage": "回应好消息"
+  }
+ ]
+}

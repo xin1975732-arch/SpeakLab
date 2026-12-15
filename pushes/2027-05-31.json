@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-31",
+ "generatedAt": "2026-12-14T15:57:53.883Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Present to the audit committee",
+   "meaning": "向审计委员会汇报",
+   "example": "The CFO will present to the audit committee on Friday.",
+   "exampleZh": "CFO 周五向审计委员会汇报。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Set the forecast cadence",
+   "meaning": "设定预测节奏",
+   "example": "We set the forecast cadence to monthly.",
+   "exampleZh": "我们把预测节奏定为每月。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Allocate the transaction price",
+   "meaning": "在硬件和服务等履约义务之间分摊交易价格",
+   "example": "We allocate the transaction price between the device and the subscription based on standalone selling prices.",
+   "exampleZh": "我们根据单独售价在设备和订阅之间分摊交易价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Explain your impact",
+   "meaning": "说明你的影响",
+   "example": "Explain your impact with numbers.",
+   "exampleZh": "用数字说明你的影响。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Sum up the discussion",
+   "meaning": "总结讨论",
+   "example": "Let me sum up the discussion.",
+   "exampleZh": "我来总结一下讨论。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "I'd want to see more data before ...",
+   "meaning": "在……之前我想看更多数据",
+   "example": "I'd want to see more data before cutting the price.",
+   "exampleZh": "降价之前我想看更多数据。",
+   "usage": "谨慎表态"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Is there anything else you'd like to know?",
+   "meaning": "你还想了解什么吗？",
+   "example": "Is there anything else you'd like to know about me?",
+   "exampleZh": "关于我您还想了解什么？",
+   "usage": "面试结尾"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-29",
+ "generatedAt": "2026-12-14T15:57:56.320Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Help the team hit the target",
+   "meaning": "帮团队达成目标",
+   "example": "My job is to help the team hit the target.",
+   "exampleZh": "我的工作是帮团队达成目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Identify waste",
+   "meaning": "识别浪费",
+   "example": "Process mapping helped identify waste.",
+   "exampleZh": "流程梳理帮助识别了浪费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Build a bottoms-up volume forecast",
+   "meaning": "自下而上地搭建销量预测",
+   "example": "Let's build a bottoms-up volume forecast by retailer instead of assuming a top-down market share.",
+   "exampleZh": "我们按零售商自下而上地做销量预测，而不是用自上而下的市场份额去推。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Avoid duplication of effort",
+   "meaning": "避免重复劳动",
+   "example": "A shared model avoids duplication of effort.",
+   "exampleZh": "共享模型避免重复劳动。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Ask for a trial period",
+   "meaning": "要求试用期",
+   "example": "We asked for a trial period before signing.",
+   "exampleZh": "签约前我们要求试用期。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'd propose that ...",
+   "meaning": "我提议……",
+   "example": "I'd propose that anything above 10k goes to the CFO.",
+   "exampleZh": "我提议一万以上交 CFO。",
+   "usage": "提方案"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "We got a lot done.",
+   "meaning": "我们完成了很多。",
+   "example": "Good session. We got a lot done.",
+   "exampleZh": "会开得不错，完成很多。",
+   "usage": "肯定成果"
+  }
+ ]
+}

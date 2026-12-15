@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-04",
+ "generatedAt": "2026-12-14T15:57:54.090Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Rationalize the product portfolio",
+   "meaning": "精简产品组合",
+   "example": "We'll rationalize the product portfolio from 40 to 25 SKUs.",
+   "exampleZh": "我们会把产品组合从 40 个精简到 25 个 SKU。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Optimize the payment run",
+   "meaning": "优化付款批次",
+   "example": "We optimized the payment run to twice a month.",
+   "exampleZh": "我们把付款批次优化为每月两次。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Enforce the minimum advertised price",
+   "meaning": "执行最低广告价（MAP）政策",
+   "example": "If we don't enforce the minimum advertised price, online resellers will undercut our retail partners.",
+   "exampleZh": "如果不执行最低广告价政策，线上经销商会压价抢走零售伙伴的生意。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Have a busy week ahead",
+   "meaning": "接下来一周很忙",
+   "example": "I have a busy week ahead with the results.",
+   "exampleZh": "接下来一周因为业绩会很忙。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Open negotiations",
+   "meaning": "开启谈判",
+   "example": "We'll open negotiations with the new supplier.",
+   "exampleZh": "我们将与新供应商开启谈判。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "It's due by ...",
+   "meaning": "……前到期",
+   "example": "It's due by Thursday noon.",
+   "exampleZh": "周四中午前交。",
+   "usage": "回答截止"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Shifting focus to ...",
+   "meaning": "把重点转到……",
+   "example": "Shifting focus to the second half, ...",
+   "exampleZh": "把重点转到下半年，……",
+   "usage": "过渡"
+  }
+ ]
+}

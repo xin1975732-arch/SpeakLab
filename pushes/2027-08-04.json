@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-08-04",
+ "generatedAt": "2026-12-14T15:57:56.567Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Be the voice of reason",
+   "meaning": "做理性的声音",
+   "example": "In heated debates, finance can be the voice of reason.",
+   "exampleZh": "激烈讨论中，财务可以做理性的声音。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Cut duplicate subscriptions",
+   "meaning": "砍掉重复订阅",
+   "example": "We cut duplicate subscriptions to software tools.",
+   "exampleZh": "我们砍掉了重复的软件订阅。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Hit profitability",
+   "meaning": "实现盈利",
+   "example": "The product will hit profitability at 200,000 units.",
+   "exampleZh": "产品在 20 万台时实现盈利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Re-schedule the meeting",
+   "meaning": "改期会议",
+   "example": "Can we re-schedule the meeting to Thursday?",
+   "exampleZh": "会议能改到周四吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Welcome back",
+   "meaning": "欢迎回来",
+   "example": "Welcome back! How was your holiday?",
+   "exampleZh": "欢迎回来！假期怎么样？",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "What went well this month?",
+   "meaning": "这个月什么做得好？",
+   "example": "What went well this month?",
+   "exampleZh": "这个月什么做得好？",
+   "usage": "月度复盘"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "What went well was ...",
+   "meaning": "做得好的是……",
+   "example": "What went well was the close; it was faster.",
+   "exampleZh": "做得好的是关账，更快了。",
+   "usage": "回答复盘"
+  }
+ ]
+}

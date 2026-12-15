@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-08",
+ "generatedAt": "2026-12-14T15:57:55.442Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Revisit the targets",
+   "meaning": "重新审视目标",
+   "example": "We'll revisit the targets in June.",
+   "exampleZh": "六月我们会重新审视目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Flag the risks and opportunities",
+   "meaning": "标出风险与机会",
+   "example": "Flag the risks and opportunities in the forecast.",
+   "exampleZh": "标出预测中的风险和机会。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Track first-pass yield",
+   "meaning": "跟踪一次通过率（直通率）",
+   "example": "We track first-pass yield daily on the new line; anything below 92% eats into our margin.",
+   "exampleZh": "我们每天跟踪新产线的直通率，低于 92% 就会侵蚀毛利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Answer a quick question",
+   "meaning": "回答个小问题",
+   "example": "Can you answer a quick question for me?",
+   "exampleZh": "能帮我回答个小问题吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Agree on milestones",
+   "meaning": "约定里程碑",
+   "example": "We agreed on milestones for payment.",
+   "exampleZh": "我们约定了付款的里程碑。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "They'd probably say I'm ...",
+   "meaning": "他们大概会说我……",
+   "example": "They'd probably say I'm reliable and calm under pressure.",
+   "exampleZh": "他们大概会说我靠谱、压力下冷静。",
+   "usage": "自我评价"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Enjoy your day off!",
+   "meaning": "好好享受假期！",
+   "example": "Enjoy your day off!",
+   "exampleZh": "休假愉快！",
+   "usage": "祝福"
+  }
+ ]
+}

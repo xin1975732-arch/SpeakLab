@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-29",
+ "generatedAt": "2026-12-14T15:57:55.009Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Improve cash conversion",
+   "meaning": "提升现金转化率",
+   "example": "We improved cash conversion to 90% of EBITDA.",
+   "exampleZh": "我们把现金转化率提升到 EBITDA 的 90%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the quarterly review",
+   "meaning": "准备季度回顾",
+   "example": "We're preparing the quarterly review for the leadership team.",
+   "exampleZh": "我们在为管理层准备季度回顾。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Bundle with the device",
+   "meaning": "与设备捆绑",
+   "example": "We bundle three months with the device.",
+   "exampleZh": "我们随设备捆绑三个月服务。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Keep a shared tracker",
+   "meaning": "维护共享跟踪表",
+   "example": "Let's keep a shared tracker for action items.",
+   "exampleZh": "我们维护一张行动项共享跟踪表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Give it a try",
+   "meaning": "试试看",
+   "example": "I've never used this tool, but I'll give it a try.",
+   "exampleZh": "我没用过这工具，但会试试。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "That's a good way of putting it.",
+   "meaning": "这个说法很好。",
+   "example": "That's a good way of putting it.",
+   "exampleZh": "这么说很到位。",
+   "usage": "认可表达"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "How would you approach ...?",
+   "meaning": "你会怎么处理……？",
+   "example": "How would you approach building a forecast from scratch?",
+   "exampleZh": "你会怎么从零开始做预测？",
+   "usage": "案例面试问法"
+  }
+ ]
+}

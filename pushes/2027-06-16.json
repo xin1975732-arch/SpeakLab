@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-16",
+ "generatedAt": "2026-12-14T15:57:54.495Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Tackle the cost base",
+   "meaning": "处理成本结构",
+   "example": "We need to tackle the cost base before prices fall further.",
+   "exampleZh": "价格进一步下跌前我们得处理成本结构。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Plan the funding round",
+   "meaning": "规划融资轮",
+   "example": "The CFO is planning the funding round for summer.",
+   "exampleZh": "CFO 在规划夏季的融资轮。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Measure subscription revenue",
+   "meaning": "衡量订阅收入",
+   "example": "We measure subscription revenue separately.",
+   "exampleZh": "我们单独衡量订阅收入。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Clarify who does what",
+   "meaning": "明确分工",
+   "example": "Let's clarify who does what for the launch.",
+   "exampleZh": "明确发布的分工。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Lock in a price",
+   "meaning": "锁定价格",
+   "example": "We locked in a price for six months.",
+   "exampleZh": "我们锁定了六个月的价格。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Thanks for understanding.",
+   "meaning": "谢谢理解。",
+   "example": "Thanks for understanding.",
+   "exampleZh": "谢谢理解。",
+   "usage": "表达感谢"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Who will cover while you're away?",
+   "meaning": "你不在时谁负责？",
+   "example": "Who will cover while you're away?",
+   "exampleZh": "你休假时谁顶上？",
+   "usage": "确认交接"
+  }
+ ]
+}

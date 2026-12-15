@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-05-10",
- "generatedAt": "2026-12-10T21:25:27.626Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:53.083Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Fund the expansion",
+   "meaning": "为扩张提供资金",
+   "example": "We'll fund the expansion from operating cash flow.",
+   "exampleZh": "我们会用经营现金流为扩张提供资金。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
    "subcategory": "Financial Reporting",
-   "phrase": "Get ahead of the half-year close",
-   "meaning": "提前为半年关账做准备",
-   "example": "Let's get ahead of the half-year close by fixing accruals now.",
-   "exampleZh": "我们现在就把计提理顺，提前为半年关账做准备。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Zero in on the key drivers",
-   "meaning": "聚焦关键驱动因素",
-   "example": "For H2 planning, zero in on the key drivers: price, units, attach rate.",
-   "exampleZh": "做下半年规划时，聚焦关键驱动：价格、销量、附加率。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Make money on the back end",
-   "meaning": "靠后端（售后/服务）赚钱",
-   "example": "We break even on the device and make money on the back end.",
-   "exampleZh": "设备本身保本，靠后端服务赚钱。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Business Partnering",
-   "phrase": "Earn the right to challenge",
-   "meaning": "赢得质疑的资格",
-   "example": "You earn the right to challenge by understanding the business first.",
-   "exampleZh": "先懂业务，才有资格去质疑。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Claw back the overspend",
-   "meaning": "追回超支",
-   "example": "We'll claw back the overspend by delaying two campaigns.",
-   "exampleZh": "我们会推迟两个活动来追回超支。",
+   "phrase": "Finalize the notes to the accounts",
+   "meaning": "完成报表附注",
+   "example": "We'll finalize the notes to the accounts next week.",
+   "exampleZh": "下周我们完成报表附注。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Move upmarket",
-   "meaning": "进军高端市场",
-   "example": "With the pro model, we're moving upmarket.",
-   "exampleZh": "推出专业版后，我们在进军高端市场。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Get the price-volume mix right",
-   "meaning": "把握好价量组合",
-   "example": "Getting the price-volume mix right matters more than headline growth.",
-   "exampleZh": "把握好价量组合比表面增长更重要。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Reduce time to value",
-   "meaning": "缩短用户见效时间",
-   "example": "Templates reduce time to value for new business customers.",
-   "exampleZh": "模板缩短了新企业客户见到价值的时间。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Future-proof the design",
-   "meaning": "让设计经得起未来考验",
-   "example": "Leaving room for a bigger battery future-proofs the design.",
-   "exampleZh": "给更大电池留空间，让设计经得起未来考验。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Review profitability by product line",
-   "meaning": "按产品线复盘盈利能力",
-   "example": "Every quarter we review profitability by product line, and accessories keep subsidizing the headset.",
-   "exampleZh": "我们每季度按产品线复盘盈利能力，结果总是配件在补贴头显。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Set the tone for the week",
-   "meaning": "为本周定调",
-   "example": "Let's set the tone for the week with clear goals.",
-   "exampleZh": "用清晰目标为本周定调。",
+   "subcategory": "Subscription Model",
+   "phrase": "Track subscriber growth",
+   "meaning": "跟踪订阅用户增长",
+   "example": "We track subscriber growth by country.",
+   "exampleZh": "我们按国家跟踪订阅增长。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Cross-functional Collaboration",
-   "phrase": "Pull together as a team",
-   "meaning": "团结一致",
-   "example": "We'll need to pull together as a team for the launch.",
-   "exampleZh": "发布期间我们需要团结一致。",
+   "phrase": "Respect the deadline",
+   "meaning": "遵守截止日期",
+   "example": "Please respect the deadline; the board pack is fixed.",
+   "exampleZh": "请遵守截止日期，董事会材料不能改期。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Daily Communication",
-   "phrase": "Shake off the holiday mood",
-   "meaning": "摆脱假期状态",
-   "example": "Coffee first, then let's shake off the holiday mood.",
-   "exampleZh": "先来杯咖啡，然后摆脱假期状态。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Play hardball",
-   "meaning": "采取强硬态度",
-   "example": "The supplier is playing hardball on price.",
-   "exampleZh": "供应商在价格上态度强硬。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Think big, start small",
-   "meaning": "目标远大，从小处做起",
-   "example": "Think big, start small: test the idea in one market.",
-   "exampleZh": "目标放大，从小处做起：先在一个市场测试。",
+   "phrase": "Get the gist",
+   "meaning": "抓住要点",
+   "example": "I didn't read it all, but I got the gist.",
+   "exampleZh": "我没全读，但抓到了要点。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Next, I'd like to look at ...",
+   "meaning": "接下来我想看看……",
+   "example": "Next, I'd like to look at the cash flow.",
+   "exampleZh": "接下来我想看看现金流。",
+   "usage": "汇报过渡"
+  },
+  {
    "type": "提问",
    "subcategory": "Business Meetings",
-   "pattern": "What are our goals for the second half?",
-   "meaning": "我们下半年的目标是什么？",
-   "example": "What are our goals for the second half?",
-   "exampleZh": "我们下半年的目标是什么？",
-   "usage": "规划"
-  },
-  {
-   "type": "回答",
-   "subcategory": "Business Meetings",
-   "pattern": "Our top goal is to ...",
-   "meaning": "我们的首要目标是……",
-   "example": "Our top goal is to launch on time.",
-   "exampleZh": "我们的首要目标是按时发布。",
-   "usage": "回答目标"
-  },
-  {
-   "type": "思考",
-   "subcategory": "Problem Solving",
-   "pattern": "If we get this right, ...",
-   "meaning": "如果这件事做对了，……",
-   "example": "If we get this right, the rest of the year gets easier.",
-   "exampleZh": "这件事做对了，下半年会轻松很多。",
-   "usage": "强调关键"
+   "pattern": "Can I ask a quick question?",
+   "meaning": "我能问个小问题吗？",
+   "example": "Can I ask a quick question about slide three?",
+   "exampleZh": "关于第三页我能问个小问题吗？",
+   "usage": "插话提问"
   }
  ]
 }

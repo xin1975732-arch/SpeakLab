@@ -1,181 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-05",
- "generatedAt": "2026-12-10T21:25:21.351Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:49.780Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
    "subcategory": "Financial Reporting",
-   "phrase": "Prepare the cash flow statement",
-   "meaning": "编制现金流量表",
-   "example": "We prepare the cash flow statement using the indirect method.",
-   "exampleZh": "我们用间接法编制现金流量表。",
+   "phrase": "Meet the reporting deadline",
+   "meaning": "赶上报告截止日期",
+   "example": "We must meet the reporting deadline for the group on January 8.",
+   "exampleZh": "我们必须赶上 1 月 8 日的集团报告截止日。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Budgeting & Forecasting",
-   "phrase": "Reflect the latest trends",
-   "meaning": "反映最新趋势",
-   "example": "The new forecast should reflect the latest trends in demand.",
-   "exampleZh": "新预测应反映最新的需求趋势。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cash Flow",
-   "phrase": "Release a payment",
-   "meaning": "放款、批准付款",
-   "example": "I can't release the payment without a purchase order.",
-   "exampleZh": "没有采购订单我不能放款。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Review the pricing strategy",
-   "meaning": "审视定价策略",
-   "example": "We review the pricing strategy every quarter.",
-   "exampleZh": "我们每季度审视定价策略。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Shift spend to variable costs",
-   "meaning": "把开支转为变动成本",
-   "example": "Using cloud services shifts spend to variable costs.",
-   "exampleZh": "用云服务把开支变成变动成本。",
+   "phrase": "Cascade targets down to teams",
+   "meaning": "把目标层层分解到团队",
+   "example": "We cascade targets down to teams so everyone knows their number.",
+   "exampleZh": "我们把目标层层分解到团队，让每个人都知道自己的数字。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Win over early adopters",
-   "meaning": "赢得早期用户",
-   "example": "The first model won over early adopters but not the mass market.",
-   "exampleZh": "第一代赢得了早期用户，但没赢得大众市场。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Reduce power consumption",
-   "meaning": "降低功耗",
-   "example": "The new chip reduces power consumption by 30%.",
-   "exampleZh": "新芯片功耗降低 30%。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Grow the active seller base",
-   "meaning": "扩大活跃卖家数",
-   "example": "We grew the active seller base by 25%.",
-   "exampleZh": "我们的活跃卖家数增长了 25%。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Measure forecast bias",
-   "meaning": "衡量预测偏差（系统性高估或低估）",
-   "example": "When we measured forecast bias, sales had over-forecast seven quarters in a row.",
-   "exampleZh": "我们衡量预测偏差后发现，销售已经连续七个季度高估了。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Expand distribution",
-   "meaning": "扩大分销",
-   "example": "We'll expand distribution to electronics chains.",
-   "exampleZh": "我们会把分销扩大到电器连锁。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Keep the discussion focused",
-   "meaning": "保持讨论聚焦",
-   "example": "Let's keep the discussion focused on Q1.",
-   "exampleZh": "讨论聚焦在一季度。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Coordinate with the regions",
-   "meaning": "与各区域协调",
-   "example": "I'll coordinate with the regions on the forecast.",
-   "exampleZh": "我来与各区域协调预测。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Wish someone a good trip",
-   "meaning": "祝某人旅途愉快",
-   "example": "Have a safe trip to Shenzhen!",
-   "exampleZh": "去深圳一路平安！",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Segment revenue by cohort",
+   "meaning": "按批次拆分收入",
+   "example": "We segment revenue by cohort to understand retention.",
+   "exampleZh": "我们按批次拆分收入来理解留存。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Negotiation",
-   "phrase": "Draw up a proposal",
-   "meaning": "起草方案",
-   "example": "We'll draw up a proposal and send it next week.",
-   "exampleZh": "我们起草方案下周发出。",
+   "phrase": "Set a deadline for a decision",
+   "meaning": "给决定设截止期",
+   "example": "Let's set a deadline for a decision: end of January.",
+   "exampleZh": "我们给决定设个期限：一月底。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Problem Solving",
-   "phrase": "Turn the situation around",
-   "meaning": "扭转局面",
-   "example": "A new channel helped turn the situation around.",
-   "exampleZh": "新渠道帮助扭转了局面。",
+   "phrase": "Validate the data",
+   "meaning": "验证数据",
+   "example": "Before presenting, validate the data against the ledger.",
+   "exampleZh": "汇报前先用总账验证数据。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
    "type": "提问",
-   "subcategory": "Daily Communication",
-   "pattern": "How's it going with ...?",
-   "meaning": "……进展怎样？",
-   "example": "How's it going with the new hire?",
-   "exampleZh": "新同事那边怎样？",
-   "usage": "轻松问进展"
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Is it worth ...?",
+   "meaning": "值得……吗？",
+   "example": "Is it worth renegotiating the contract for a 2% saving?",
+   "exampleZh": "为了省 2% 值得重新谈合同吗？",
+   "usage": "讨论投入产出时用"
   },
   {
-   "type": "回答",
-   "subcategory": "Daily Communication",
-   "pattern": "So far so good.",
-   "meaning": "目前为止还不错。",
-   "example": "So far so good, she's learning fast.",
-   "exampleZh": "目前还不错，她学得很快。",
-   "usage": "简短积极回答"
-  },
-  {
-   "type": "思考",
-   "subcategory": "Problem Solving",
-   "pattern": "Off the record, ...",
-   "meaning": "私下说，……",
-   "example": "Off the record, I think the target is too high.",
-   "exampleZh": "私下说，我觉得目标太高了。",
-   "usage": "非正式表达观点"
-  },
-  {
-   "type": "过渡",
+   "type": "回应",
    "subcategory": "Business Meetings",
-   "pattern": "On another note, ...",
-   "meaning": "另外，……",
-   "example": "On another note, the office will close early Friday.",
-   "exampleZh": "另外，周五办公室提前关门。",
-   "usage": "切换到无关话题"
+   "pattern": "Good point, I hadn't thought of that.",
+   "meaning": "说得好，我没想到这一点。",
+   "example": "Good point, I hadn't thought of the FX impact.",
+   "exampleZh": "好观点，我没考虑到汇率影响。",
+   "usage": "大方承认对方补充有价值"
   }
  ]
 }

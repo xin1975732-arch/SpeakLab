@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-20",
+ "generatedAt": "2026-12-14T15:57:53.527Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Report key performance indicators",
+   "meaning": "报告关键绩效指标",
+   "example": "We report key performance indicators on one page.",
+   "exampleZh": "我们用一页纸报告关键绩效指标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Update the rolling forecast",
+   "meaning": "更新滚动预测",
+   "example": "We update the rolling forecast at the end of each month.",
+   "exampleZh": "我们每月底更新滚动预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Model the price-down curve",
+   "meaning": "建立产品生命周期内的降价曲线模型",
+   "example": "Once we model the price-down curve, the lifetime margin is lower than the launch margin suggests.",
+   "exampleZh": "把降价曲线建进模型后，整个生命周期的毛利率比上市时看到的要低。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Brainstorm ideas",
+   "meaning": "头脑风暴",
+   "example": "Let's brainstorm ideas to cut freight costs.",
+   "exampleZh": "我们头脑风暴降运费的办法。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Escalate early",
+   "meaning": "尽早升级问题",
+   "example": "If you see a risk, escalate early.",
+   "exampleZh": "看到风险就尽早上报。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Problem Solving",
+   "pattern": "Should we try a different approach?",
+   "meaning": "我们要不要换个方法？",
+   "example": "Should we try a different approach to pricing?",
+   "exampleZh": "定价要不要换个方法？",
+   "usage": "提议改变"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Problem Solving",
+   "pattern": "It's worth a try.",
+   "meaning": "值得一试。",
+   "example": "Testing a lower price? It's worth a try.",
+   "exampleZh": "测试低价？值得一试。",
+   "usage": "支持尝试"
+  }
+ ]
+}

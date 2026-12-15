@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-07",
+ "generatedAt": "2026-12-14T15:57:55.380Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Prepare talking points",
+   "meaning": "准备讲话要点",
+   "example": "I prepared talking points for the CEO.",
+   "exampleZh": "我为 CEO 准备了讲话要点。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Sunset legacy systems",
+   "meaning": "淘汰旧系统",
+   "example": "We'll sunset legacy systems to save on licenses.",
+   "exampleZh": "我们会淘汰旧系统以节省许可费。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Hit a subscription milestone",
+   "meaning": "达成订阅里程碑",
+   "example": "We hit a subscription milestone this quarter.",
+   "exampleZh": "本季度我们达成了订阅里程碑。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Hear from each team",
+   "meaning": "听取各团队意见",
+   "example": "Let's hear from each team in two minutes.",
+   "exampleZh": "每个团队两分钟。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Join a cross-functional team",
+   "meaning": "加入跨职能团队",
+   "example": "I joined a cross-functional team for the launch.",
+   "exampleZh": "我加入了发布的跨职能团队。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "That's food for thought.",
+   "meaning": "这值得思考。",
+   "example": "Good point. That's food for thought.",
+   "exampleZh": "好观点，值得思考。",
+   "usage": "回应启发性观点"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "How would your colleagues describe you?",
+   "meaning": "同事会怎样描述你？",
+   "example": "How would your colleagues describe you?",
+   "exampleZh": "你同事会怎么评价你？",
+   "usage": "面试常见"
+  }
+ ]
+}

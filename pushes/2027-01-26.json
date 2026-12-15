@@ -1,181 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-01-26",
- "generatedAt": "2026-12-10T21:25:20.610Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:49.453Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Calculate deferred revenue",
-   "meaning": "计算递延收入",
-   "example": "We calculate deferred revenue for the subscription part of the bundle.",
-   "exampleZh": "我们计算捆绑销售中订阅部分的递延收入。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Rebalance the budget",
-   "meaning": "重新平衡预算",
-   "example": "We rebalanced the budget toward AI projects.",
-   "exampleZh": "我们把预算向 AI 项目重新平衡。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Cost Management",
-   "phrase": "Benchmark salaries",
-   "meaning": "对标薪资",
-   "example": "HR will benchmark salaries against the tech market.",
-   "exampleZh": "HR 会将薪资与科技行业对标。",
+   "phrase": "Track cost per unit",
+   "meaning": "跟踪单位成本",
+   "example": "We track cost per unit weekly during the ramp.",
+   "exampleZh": "爬坡期间我们每周跟踪单位成本。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Exit unprofitable markets",
-   "meaning": "退出不盈利的市场",
-   "example": "We decided to exit unprofitable markets in Latin America.",
-   "exampleZh": "我们决定退出拉美的不盈利市场。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cash Flow",
-   "phrase": "Factor receivables",
-   "meaning": "应收账款保理",
-   "example": "We factor receivables to get cash faster.",
-   "exampleZh": "我们做应收保理来更快拿到现金。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Build a loyalty program",
-   "meaning": "建立会员计划",
-   "example": "We'll build a loyalty program linked to the app.",
-   "exampleZh": "我们会建一个与 App 关联的会员计划。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Reach product-led growth",
-   "meaning": "实现产品驱动增长",
-   "example": "Good onboarding is the key to product-led growth.",
-   "exampleZh": "好的上手体验是产品驱动增长的关键。",
+   "subcategory": "Business Partnering",
+   "phrase": "Provide decision support",
+   "meaning": "提供决策支持",
+   "example": "My role is to provide decision support to the product team.",
+   "exampleZh": "我的角色是为产品团队提供决策支持。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Product Economics",
-   "phrase": "Improve the gross margin per unit",
-   "meaning": "提高单台毛利",
-   "example": "Moving to a single chip improved the gross margin per unit.",
-   "exampleZh": "改用单芯片提高了单台毛利。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Pay out volume rebates",
-   "meaning": "支付销量返利",
-   "example": "If MediaMarkt hits 50k units, we'll pay out volume rebates of 3%, so let's start accruing now.",
-   "exampleZh": "如果 MediaMarkt 达到五万台，我们要支付 3% 的销量返利，所以现在就开始计提。",
-   "chinglish": "Give back money for big sales"
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Pair with hearing aids",
-   "meaning": "与助听器配合",
-   "example": "A future model could pair with hearing aids.",
-   "exampleZh": "未来的型号可能可以与助听器配合。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Give a status update",
-   "meaning": "汇报进展",
-   "example": "Each team gives a two-minute status update.",
-   "exampleZh": "每个团队做两分钟的进展汇报。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Bundle the terms",
-   "meaning": "打包谈条件",
-   "example": "Let's bundle the terms: price, volume and warranty together.",
-   "exampleZh": "我们把条件打包谈：价格、量和保修一起。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Touch wood",
-   "meaning": "但愿好运",
-   "example": "The launch is on schedule, touch wood.",
-   "exampleZh": "发布按计划进行，但愿别出岔子。",
+   "phrase": "Trade off cost and performance",
+   "meaning": "在成本与性能之间权衡",
+   "example": "Every hardware decision trades off cost and performance.",
+   "exampleZh": "每个硬件决策都是成本与性能的权衡。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Problem Solving",
-   "phrase": "Learn the lesson",
-   "meaning": "吸取教训",
-   "example": "We learned the lesson: always have a second supplier.",
-   "exampleZh": "我们吸取了教训：一定要有第二供应商。",
+   "phrase": "Test a hypothesis",
+   "meaning": "验证假设",
+   "example": "We tested the hypothesis that price drives returns, and it's false.",
+   "exampleZh": "我们验证了价格导致退货的假设，结果不成立。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Cross-functional Collaboration",
-   "phrase": "Cut through the red tape",
-   "meaning": "突破繁文缛节",
-   "example": "We need to cut through the red tape to get the samples faster.",
-   "exampleZh": "我们得绕过繁琐流程，更快拿到样品。",
+   "phrase": "Start the year strong",
+   "meaning": "开年开个好头",
+   "example": "Let's start the year strong with a clean close.",
+   "exampleZh": "我们用一次干净的关账开个好头。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
    "type": "提问",
-   "subcategory": "Problem Solving",
-   "pattern": "Where do we go from here?",
-   "meaning": "接下来怎么办？",
-   "example": "The test failed. Where do we go from here?",
-   "exampleZh": "测试失败了，接下来怎么办？",
-   "usage": "讨论下一步"
+   "subcategory": "Job Interviews",
+   "pattern": "Could you tell me more about ...?",
+   "meaning": "能多介绍一下……吗？",
+   "example": "Could you tell me more about how finance works with product here?",
+   "exampleZh": "能多介绍一下这里财务和产品怎么合作吗？",
+   "usage": "面试反问环节"
   },
   {
    "type": "回答",
-   "subcategory": "Problem Solving",
-   "pattern": "I'd suggest we start by ...",
-   "meaning": "我建议先从……开始",
-   "example": "I'd suggest we start by checking the raw data.",
-   "exampleZh": "我建议先从检查原始数据开始。",
-   "usage": "提出第一步"
-  },
-  {
-   "type": "思考",
-   "subcategory": "Business Meetings",
-   "pattern": "Thinking out loud, ...",
-   "meaning": "我随口想想，……",
-   "example": "Thinking out loud, could we sell refurbished units?",
-   "exampleZh": "我随便想想，我们能卖翻新机吗？",
-   "usage": "提出不成熟想法"
-  },
-  {
-   "type": "过渡",
-   "subcategory": "Business Meetings",
-   "pattern": "Let's park that for now.",
-   "meaning": "这个先放一放。",
-   "example": "Good question, but let's park that for now.",
-   "exampleZh": "好问题，不过先放一放。",
-   "usage": "暂缓某话题"
+   "subcategory": "Daily Communication",
+   "pattern": "As far as I know, ...",
+   "meaning": "据我所知，……",
+   "example": "As far as I know, the contract ends in March.",
+   "exampleZh": "据我所知，合同三月到期。",
+   "usage": "对信息有保留时用"
   }
  ]
 }

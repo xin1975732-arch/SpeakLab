@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-05-06",
- "generatedAt": "2026-12-10T21:25:27.444Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:52.965Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Review the provisions",
-   "meaning": "复核准备金",
-   "example": "We review the provisions every quarter.",
-   "exampleZh": "我们每季度复核准备金。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Model the autumn launch",
-   "meaning": "测算秋季发布",
-   "example": "Let's model the autumn launch volumes.",
-   "exampleZh": "测算秋季发布销量。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Profitability Analysis",
-   "phrase": "Analyze the Q2 margin trend",
-   "meaning": "分析二季度毛利趋势",
-   "example": "We analyze the Q2 margin trend weekly.",
-   "exampleZh": "我们每周分析二季度毛利趋势。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Business Partnering",
-   "phrase": "Prepare the leadership update",
-   "meaning": "准备管理层更新",
-   "example": "I'm preparing the leadership update for Monday.",
-   "exampleZh": "我在准备周一的管理层更新。",
+   "phrase": "Spend time with the front line",
+   "meaning": "多和一线接触",
+   "example": "Spend time with the front line to understand the numbers.",
+   "exampleZh": "多和一线接触才能理解数字。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Benchmark the opex",
-   "meaning": "对标运营费用",
-   "example": "We benchmark the opex against peers.",
-   "exampleZh": "我们与同行对标运营费用。",
+   "subcategory": "Financial Reporting",
+   "phrase": "Report on a constant currency basis",
+   "meaning": "按固定汇率报告",
+   "example": "On a constant currency basis, sales grew 9%.",
+   "exampleZh": "按固定汇率计算，销售增长 9%。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Product Economics",
-   "phrase": "Release the reserve",
-   "meaning": "冲回（释放）多计提的准备金",
-   "example": "Returns came in lower than expected, so we can release part of the reserve this quarter.",
-   "exampleZh": "退货比预期少，所以这个季度可以冲回部分准备金。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Plan the bundle pricing",
-   "meaning": "规划套餐定价",
-   "example": "We plan the bundle pricing for autumn.",
-   "exampleZh": "我们规划秋季套餐定价。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Report usage trends",
-   "meaning": "报告使用趋势",
-   "example": "We report usage trends to the product team.",
-   "exampleZh": "我们向产品团队报告使用趋势。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Confirm the supply plan",
-   "meaning": "确认供应计划",
-   "example": "We confirmed the supply plan with the factory.",
-   "exampleZh": "我们和工厂确认了供应计划。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Expand the retail footprint",
-   "meaning": "扩大零售覆盖",
-   "example": "We'll expand the retail footprint to 500 stores.",
-   "exampleZh": "我们会把零售覆盖扩大到 500 家门店。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Lead the discussion",
-   "meaning": "主导讨论",
-   "example": "Can you lead the discussion on pricing?",
-   "exampleZh": "你能主导定价讨论吗？",
+   "phrase": "Amortize the NRE costs",
+   "meaning": "摊销一次性工程费用（NRE）",
+   "example": "Should we amortize the NRE costs over the first 100k units or expense them now?",
+   "exampleZh": "一次性工程费用我们是摊到前十万台里，还是现在直接费用化？",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Cross-functional Collaboration",
-   "phrase": "Coordinate the summer holidays",
-   "meaning": "协调暑假安排",
-   "example": "We coordinate the summer holidays to keep coverage.",
-   "exampleZh": "我们协调暑假安排以保证有人值守。",
+   "phrase": "Build relationships across teams",
+   "meaning": "跨团队建立关系",
+   "example": "Build relationships across teams before you need them.",
+   "exampleZh": "在需要之前就跨团队建立关系。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Be on holiday",
-   "meaning": "在休假",
-   "example": "I'll be on holiday in August.",
-   "exampleZh": "八月我休假。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Job Interviews",
-   "phrase": "Prepare for the final round",
-   "meaning": "准备终面",
-   "example": "Prepare for the final round with the CFO.",
-   "exampleZh": "准备与 CFO 的终面。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Review the results",
-   "meaning": "复盘结果",
-   "example": "Review the results of the test next week.",
-   "exampleZh": "下周复盘测试结果。",
+   "subcategory": "Negotiation",
+   "phrase": "Leave something on the table",
+   "meaning": "（谈判中）留下余地/吃亏",
+   "example": "Don't leave money on the table; ask for volume rebates.",
+   "exampleZh": "别白白吃亏，要争取批量返利。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Cross-functional Collaboration",
-   "pattern": "When are you taking your holiday?",
-   "meaning": "你什么时候休假？",
-   "example": "When are you taking your summer holiday?",
-   "exampleZh": "你暑假什么时候休？",
-   "usage": "协调假期"
-  },
-  {
    "type": "回答",
    "subcategory": "Cross-functional Collaboration",
-   "pattern": "I'm off the first two weeks of ...",
-   "meaning": "我……的前两周休假",
-   "example": "I'm off the first two weeks of August.",
-   "exampleZh": "我八月前两周休假。",
-   "usage": "告知假期"
+   "pattern": "I'd suggest we ...",
+   "meaning": "我建议我们……",
+   "example": "I'd suggest we show them as a separate line.",
+   "exampleZh": "我建议单独列一行。",
+   "usage": "给出建议"
   },
   {
    "type": "回应",
-   "subcategory": "Business Meetings",
-   "pattern": "Happy to lead that.",
-   "meaning": "很乐意牵头。",
-   "example": "Pricing? Happy to lead that.",
-   "exampleZh": "定价？很乐意牵头。",
-   "usage": "主动接手"
+   "subcategory": "Daily Communication",
+   "pattern": "Likewise.",
+   "meaning": "我也是。",
+   "example": "Nice to meet you. — Likewise.",
+   "exampleZh": "很高兴认识你。——我也是。",
+   "usage": "回应客套"
   }
  ]
 }

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-20",
+ "generatedAt": "2026-12-14T15:57:55.892Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Run the close checklist",
+   "meaning": "执行关账清单",
+   "example": "We run the close checklist every quarter.",
+   "exampleZh": "每季度我们执行关账清单。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for supply constraints",
+   "meaning": "为供应紧张做计划",
+   "example": "We plan for supply constraints in Q2.",
+   "exampleZh": "我们为二季度的供应紧张做计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Price below the market leader",
+   "meaning": "定价低于市场领导者",
+   "example": "We price below the market leader to gain share.",
+   "exampleZh": "我们定价低于市场领导者以争取份额。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Provide visibility",
+   "meaning": "提供可见性",
+   "example": "The tracker provides visibility to all teams.",
+   "exampleZh": "跟踪表为所有团队提供了可见性。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Meet the deadline",
+   "meaning": "赶上截止日期",
+   "example": "We can meet the deadline if we get approval today.",
+   "exampleZh": "如果今天批准，我们能赶上截止日期。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "I'll sort it out.",
+   "meaning": "我来搞定。",
+   "example": "Don't worry, I'll sort it out.",
+   "exampleZh": "别担心，我来搞定。",
+   "usage": "承担任务"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Can we push it to ...?",
+   "meaning": "能推到……吗？",
+   "example": "Can we push it to three o'clock?",
+   "exampleZh": "能推到三点吗？",
+   "usage": "改时间"
+  }
+ ]
+}

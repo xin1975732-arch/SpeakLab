@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-03-19",
- "generatedAt": "2026-12-10T21:25:24.208Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:51.209Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Record a correction",
-   "meaning": "记录更正",
-   "example": "We recorded a correction in March.",
-   "exampleZh": "我们在三月记录了一笔更正。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Agree on the Q2 targets",
-   "meaning": "商定二季度目标",
-   "example": "We agreed on the Q2 targets with each team.",
-   "exampleZh": "我们和各团队商定了二季度目标。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cash Flow",
-   "phrase": "Collect from key accounts",
-   "meaning": "向大客户收款",
-   "example": "We collected from key accounts before quarter-end.",
-   "exampleZh": "季末前我们向大客户收了款。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Variance Analysis",
-   "phrase": "Show trends in a chart",
-   "meaning": "用图表展示趋势",
-   "example": "Show trends in a chart, not a table.",
-   "exampleZh": "用图表而不是表格展示趋势。",
+   "phrase": "Break out the one-off items",
+   "meaning": "单独列出一次性项目",
+   "example": "Break out the one-off items so the trend is clear.",
+   "exampleZh": "把一次性项目单列，趋势才清楚。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Reduce the cost of returns",
-   "meaning": "降低退货成本",
-   "example": "Refurbishing returns reduced the cost of returns.",
-   "exampleZh": "翻新退货降低了退货成本。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Capture a wider market",
-   "meaning": "占领更广市场",
-   "example": "A cheaper model will capture a wider market.",
-   "exampleZh": "更便宜的机型会占领更广市场。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Internet Business",
-   "phrase": "Expand the app store",
-   "meaning": "扩充应用商店",
-   "example": "We expanded the app store to 500 apps.",
-   "exampleZh": "我们把应用商店扩充到 500 个应用。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Subscription Model",
-   "phrase": "Offer an annual discount",
-   "meaning": "提供年付折扣",
-   "example": "We offer an annual discount of 15%.",
-   "exampleZh": "我们提供 15% 的年付折扣。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Hit the cost target",
-   "meaning": "达成成本目标",
-   "example": "Engineering hit the cost target for the new board.",
-   "exampleZh": "工程团队达成了新电路板的成本目标。",
+   "subcategory": "Financial Reporting",
+   "phrase": "Sign off the accounts",
+   "meaning": "签批财务报表",
+   "example": "The CFO will sign off the accounts after the audit.",
+   "exampleZh": "审计后 CFO 会签批报表。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Pull in demand",
-   "meaning": "把未来的需求提前到当期（常因促销）",
-   "example": "The Easter promotion will pull in demand from April, so don't read too much into March.",
-   "exampleZh": "复活节促销会把四月的需求提前，所以别对三月的数字解读过度。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Take notes",
-   "meaning": "做笔记",
-   "example": "Could someone take notes today?",
-   "exampleZh": "今天有人做笔记吗？",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Communicate changes clearly",
-   "meaning": "清楚沟通变化",
-   "example": "Communicate changes clearly to all teams.",
-   "exampleZh": "向所有团队清楚沟通变化。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Have a lovely weekend",
-   "meaning": "周末愉快",
-   "example": "Have a lovely weekend, everyone!",
-   "exampleZh": "大家周末愉快！",
+   "phrase": "Extend the warranty",
+   "meaning": "延长保修",
+   "example": "We extend the warranty to two years in the EU.",
+   "exampleZh": "我们在欧盟把保修延长到两年。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Negotiation",
-   "phrase": "Win the contract",
-   "meaning": "赢得合同",
-   "example": "We won the contract against two competitors.",
-   "exampleZh": "我们击败两家竞争对手赢得了合同。",
+   "phrase": "Bundle the terms",
+   "meaning": "打包谈条件",
+   "example": "Let's bundle the terms: price, volume and warranty together.",
+   "exampleZh": "我们把条件打包谈：价格、量和保修一起。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Simplify the report",
-   "meaning": "简化报告",
-   "example": "Let's simplify the report to one page.",
-   "exampleZh": "把报告简化为一页。",
+   "subcategory": "Daily Communication",
+   "phrase": "Touch wood",
+   "meaning": "但愿好运",
+   "example": "The launch is on schedule, touch wood.",
+   "exampleZh": "发布按计划进行，但愿别出岔子。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Daily Communication",
-   "pattern": "What are you up to this weekend?",
-   "meaning": "这周末你干嘛？",
-   "example": "What are you up to this weekend?",
-   "exampleZh": "这周末你有什么打算？",
-   "usage": "周五寒暄"
-  },
-  {
    "type": "回答",
-   "subcategory": "Daily Communication",
-   "pattern": "I'm planning to ...",
-   "meaning": "我打算……",
-   "example": "I'm planning to visit Lake Balaton.",
-   "exampleZh": "我打算去巴拉顿湖。",
-   "usage": "回答计划"
+   "subcategory": "Job Interviews",
+   "pattern": "Sure. In my last role, ...",
+   "meaning": "当然。在我上一份工作中……",
+   "example": "Sure. In my last role, I convinced sales to drop a discount.",
+   "exampleZh": "当然。上一份工作里我说服销售取消了一个折扣。",
+   "usage": "开启 STAR 回答"
   },
   {
-   "type": "总结",
-   "subcategory": "Business Meetings",
-   "pattern": "That's a wrap.",
-   "meaning": "就到这了。",
-   "example": "That's a wrap for this week. Thanks!",
-   "exampleZh": "这周就到这，谢谢！",
-   "usage": "轻松结束"
+   "type": "回应",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "That's really helpful, thanks.",
+   "meaning": "这非常有帮助，谢谢。",
+   "example": "That's really helpful, thanks for the context.",
+   "exampleZh": "很有帮助，谢谢你的背景信息。",
+   "usage": "表达感谢"
   }
  ]
 }

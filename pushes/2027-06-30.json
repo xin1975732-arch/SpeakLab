@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-30",
+ "generatedAt": "2026-12-14T15:57:55.068Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Set the price assumptions",
+   "meaning": "设定价格假设",
+   "example": "Sales and finance set the price assumptions together.",
+   "exampleZh": "销售和财务一起设定价格假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Measure return on marketing",
+   "meaning": "衡量营销回报",
+   "example": "We measure return on marketing by campaign.",
+   "exampleZh": "我们按活动衡量营销回报。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Estimate the cost of a recall",
+   "meaning": "估算产品召回成本",
+   "example": "Legal wants a worst case, so let's estimate the cost of a recall including logistics and refunds.",
+   "exampleZh": "法务要最坏情况，我们把物流和退款都算进去估算一下召回成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Commit to volumes",
+   "meaning": "承诺采购量",
+   "example": "If we commit to volumes, we get a better price.",
+   "exampleZh": "如果承诺采购量，能拿到更好价格。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Rethink the approach",
+   "meaning": "重新思考方法",
+   "example": "The results are poor; let's rethink the approach.",
+   "exampleZh": "结果不好，重新思考方法。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "I'd start by ..., then ...",
+   "meaning": "我会先……，然后……",
+   "example": "I'd start by understanding the drivers, then build the model.",
+   "exampleZh": "我会先理解驱动因素，再建模型。",
+   "usage": "结构化回答"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Problem Solving",
+   "pattern": "Let's not jump to conclusions.",
+   "meaning": "别急着下结论。",
+   "example": "Let's not jump to conclusions before we check the data.",
+   "exampleZh": "查数据之前别急着下结论。",
+   "usage": "提醒谨慎"
+  }
+ ]
+}

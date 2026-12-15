@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-24",
+ "generatedAt": "2026-12-14T15:57:53.626Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Earn a premium",
+   "meaning": "获得溢价",
+   "example": "Our brand lets us earn a premium over competitors.",
+   "exampleZh": "我们的品牌让我们比竞品有溢价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Agree the audit adjustments",
+   "meaning": "确认审计调整",
+   "example": "We agreed the audit adjustments with the auditors.",
+   "exampleZh": "我们和审计师确认了审计调整。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Upgrade users automatically",
+   "meaning": "自动为用户升级",
+   "example": "We don't upgrade users automatically without consent.",
+   "exampleZh": "未经同意我们不会自动给用户升级。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Talk about cross-functional work",
+   "meaning": "谈跨部门合作",
+   "example": "Talk about cross-functional work in your examples.",
+   "exampleZh": "在例子里谈谈跨部门合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep it high level",
+   "meaning": "保持概括层面",
+   "example": "For the board, keep it high level.",
+   "exampleZh": "给董事会的内容要保持概括。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "Based on my research, I'm looking for ...",
+   "meaning": "根据我的了解，我期望……",
+   "example": "Based on my research, I'm looking for around 80,000.",
+   "exampleZh": "根据我的了解，期望在 8 万左右。",
+   "usage": "有依据地回答薪资"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Same here.",
+   "meaning": "我也是。",
+   "example": "I'm exhausted. — Same here.",
+   "exampleZh": "我累坏了。——我也是。",
+   "usage": "简短共鸣"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-01",
+ "generatedAt": "2026-12-14T15:57:53.932Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Re-bid the contract",
+   "meaning": "重新招标",
+   "example": "We'll re-bid the logistics contract this year.",
+   "exampleZh": "今年我们会重新招标物流合同。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Join the leadership meeting",
+   "meaning": "参加管理层会议",
+   "example": "As BP, I join the leadership meeting every week.",
+   "exampleZh": "作为 BP，我每周参加管理层会议。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Blend hardware and service margins",
+   "meaning": "合并计算硬件和服务的混合毛利",
+   "example": "Hardware alone runs at 18%, but once we blend hardware and service margins, we get to 31%.",
+   "exampleZh": "光看硬件只有 18%，硬件和服务合起来的混合毛利能到 31%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Celebrate small wins",
+   "meaning": "庆祝小成果",
+   "example": "Celebrate small wins to keep morale high.",
+   "exampleZh": "庆祝小成果，保持士气。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Catch up next week",
+   "meaning": "下周再聊",
+   "example": "Let's catch up next week.",
+   "exampleZh": "下周再聊。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "I think we've covered everything, thank you.",
+   "meaning": "我想都谈到了，谢谢。",
+   "example": "I think we've covered everything, thank you for your time.",
+   "exampleZh": "我想都谈到了，感谢您的时间。",
+   "usage": "礼貌结束"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Hang in there!",
+   "meaning": "坚持住！",
+   "example": "Two more days of close. — Hang in there!",
+   "exampleZh": "还有两天关账。——坚持住！",
+   "usage": "鼓励"
+  }
+ ]
+}

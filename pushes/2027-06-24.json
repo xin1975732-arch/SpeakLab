@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-24",
+ "generatedAt": "2026-12-14T15:57:54.833Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan marketing spend by quarter",
+   "meaning": "按季度计划营销费用",
+   "example": "We plan marketing spend by quarter around launches.",
+   "exampleZh": "我们围绕发布按季度计划营销费用。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Report profitability by region",
+   "meaning": "按区域报告盈利",
+   "example": "We report profitability by region every month.",
+   "exampleZh": "我们每月按区域报告盈利。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Retain users after the trial",
+   "meaning": "试用后留住用户",
+   "example": "We retain users after the trial with personalized tips.",
+   "exampleZh": "我们用个性化提示在试用后留住用户。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Moderate the Q&A",
+   "meaning": "主持问答环节",
+   "example": "I'll moderate the Q&A after the presentation.",
+   "exampleZh": "演示后我主持问答。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Share the results",
+   "meaning": "分享结果",
+   "example": "Share the results with all teams.",
+   "exampleZh": "与所有团队分享结果。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "That sounds lovely.",
+   "meaning": "听起来很棒。",
+   "example": "That sounds lovely. Enjoy!",
+   "exampleZh": "听起来真好，玩得开心！",
+   "usage": "回应别人的计划"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "How did Q1 land?",
+   "meaning": "一季度最终怎样？",
+   "example": "How did Q1 land against forecast?",
+   "exampleZh": "一季度和预测比最终怎样？",
+   "usage": "口语问结果"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-14",
+ "generatedAt": "2026-12-14T15:57:54.395Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Follow up on decisions",
+   "meaning": "跟进决定",
+   "example": "Follow up on decisions to make sure they happen.",
+   "exampleZh": "跟进决定，确保落地。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Build a cost-saving roadmap",
+   "meaning": "制定降本路线图",
+   "example": "We built a cost-saving roadmap for the year.",
+   "exampleZh": "我们制定了全年的降本路线图。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Improve forecast of renewals",
+   "meaning": "改进续约预测",
+   "example": "We improved the forecast of renewals with usage data.",
+   "exampleZh": "我们用使用数据改进了续约预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Ask a follow-up question",
+   "meaning": "追问",
+   "example": "Can I ask a follow-up question?",
+   "exampleZh": "我能追问一下吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Mediate between teams",
+   "meaning": "在团队间调解",
+   "example": "Finance often mediates between sales and ops.",
+   "exampleZh": "财务经常在销售和运营之间调解。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Just a quick thank-you to ...",
+   "meaning": "只想快速感谢……",
+   "example": "Just a quick thank-you to the ops team.",
+   "exampleZh": "只想快速感谢运营团队。",
+   "usage": "致谢"
+  },
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "That's it for this quarter.",
+   "meaning": "本季度就到这里。",
+   "example": "That's it for this quarter. Great work!",
+   "exampleZh": "本季度就到这，干得好！",
+   "usage": "季度收尾"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-28",
+ "generatedAt": "2026-12-14T15:57:56.256Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the quarter-end accruals",
+   "meaning": "准备季末计提",
+   "example": "Please prepare the quarter-end accruals by Friday.",
+   "exampleZh": "请周五前准备季末计提。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Rank channels by margin",
+   "meaning": "按利润率给渠道排序",
+   "example": "We ranked channels by margin to focus spending.",
+   "exampleZh": "我们按利润率给渠道排序来聚焦投入。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Report the CAC by channel",
+   "meaning": "按渠道报告获客成本",
+   "example": "We report the CAC by channel monthly.",
+   "exampleZh": "我们每月按渠道报告获客成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Find the common thread",
+   "meaning": "找到共同点",
+   "example": "The common thread in all complaints is the fit.",
+   "exampleZh": "所有投诉的共同点是佩戴不合适。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Summarize the key points",
+   "meaning": "总结要点",
+   "example": "Let me summarize the key points.",
+   "exampleZh": "我来总结要点。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's weigh it up.",
+   "meaning": "我们权衡一下。",
+   "example": "Both have merits. Let's weigh it up.",
+   "exampleZh": "各有优点，我们权衡一下。",
+   "usage": "权衡"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "How do we want to handle approvals?",
+   "meaning": "审批我们打算怎么处理？",
+   "example": "How do we want to handle approvals going forward?",
+   "exampleZh": "今后审批打算怎么处理？",
+   "usage": "讨论流程"
+  }
+ ]
+}

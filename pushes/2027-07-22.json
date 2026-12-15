@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-22",
+ "generatedAt": "2026-12-14T15:57:55.999Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Hold the line on costs",
+   "meaning": "守住成本线",
+   "example": "We must hold the line on costs this year.",
+   "exampleZh": "今年必须守住成本线。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the variance commentary",
+   "meaning": "准备差异说明",
+   "example": "Please prepare the variance commentary by Monday.",
+   "exampleZh": "请周一前准备差异说明。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Choose a battery supplier",
+   "meaning": "选择电池供应商",
+   "example": "We'll choose a battery supplier by May.",
+   "exampleZh": "五月前选定电池供应商。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Recognize dependencies",
+   "meaning": "认识到依赖关系",
+   "example": "Recognize dependencies on other teams early.",
+   "exampleZh": "尽早认识到对其他团队的依赖。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Work from home",
+   "meaning": "居家办公",
+   "example": "I'm working from home on Wednesday.",
+   "exampleZh": "周三我居家办公。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "What's the expectation on ...?",
+   "meaning": "对……的期望是什么？",
+   "example": "What's the expectation on turnaround time?",
+   "exampleZh": "对处理时间的期望是什么？",
+   "usage": "明确期望"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Ideally, we'd like it within ...",
+   "meaning": "理想情况下，我们希望在……内",
+   "example": "Ideally, we'd like it within two days.",
+   "exampleZh": "理想情况下希望两天内。",
+   "usage": "给出期望"
+  }
+ ]
+}

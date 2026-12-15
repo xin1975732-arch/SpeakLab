@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-01",
+ "generatedAt": "2026-12-14T15:57:55.130Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Shape the business plan",
+   "meaning": "塑造业务计划",
+   "example": "BPs help shape the business plan from day one.",
+   "exampleZh": "BP 从第一天就参与塑造业务计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Hold cash in euros",
+   "meaning": "以欧元持有现金",
+   "example": "We hold cash in euros to match our costs.",
+   "exampleZh": "我们以欧元持有现金来匹配成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Quantify the scrap cost",
+   "meaning": "量化报废成本",
+   "example": "Let's quantify the scrap cost of the lens coating issue before we talk to the supplier.",
+   "exampleZh": "和供应商谈之前，我们先量化一下镜片镀膜问题造成的报废成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Finish early",
+   "meaning": "提前结束",
+   "example": "Great, we can finish early today.",
+   "exampleZh": "很好，今天可以提前结束。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Thank the team",
+   "meaning": "感谢团队",
+   "example": "I want to thank the team for a great quarter.",
+   "exampleZh": "感谢团队带来出色的季度。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "What time works for you?",
+   "meaning": "你什么时间方便？",
+   "example": "What time works for you on Thursday?",
+   "exampleZh": "周四你什么时间方便？",
+   "usage": "约时间"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Anytime after ... works for me.",
+   "meaning": "……之后都可以。",
+   "example": "Anytime after two works for me.",
+   "exampleZh": "两点以后都可以。",
+   "usage": "给出时间"
+  }
+ ]
+}

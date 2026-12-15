@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-11",
+ "generatedAt": "2026-12-14T15:57:54.343Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Measure forecast accuracy",
+   "meaning": "衡量预测准确率",
+   "example": "We measure forecast accuracy each month.",
+   "exampleZh": "我们每月衡量预测准确率。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Separate one-time from recurring",
+   "meaning": "区分一次性与经常性",
+   "example": "Separate one-time from recurring items in your analysis.",
+   "exampleZh": "分析中区分一次性和经常性项目。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Recover fixed costs",
+   "meaning": "收回固定成本",
+   "example": "We recover fixed costs after 100,000 units.",
+   "exampleZh": "卖出 10 万台后收回固定成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Prevent a repeat",
+   "meaning": "防止再次发生",
+   "example": "New controls will prevent a repeat.",
+   "exampleZh": "新的控制措施会防止再次发生。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Reach an understanding",
+   "meaning": "达成共识",
+   "example": "We reached an understanding on payment terms.",
+   "exampleZh": "我们在付款条件上达成了共识。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "I'm leaning towards ...",
+   "meaning": "我倾向于……",
+   "example": "I'm leaning towards the cheaper option.",
+   "exampleZh": "我倾向于便宜的方案。",
+   "usage": "表达倾向"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Any final thoughts?",
+   "meaning": "还有最后的想法吗？",
+   "example": "Before we finish, any final thoughts?",
+   "exampleZh": "结束前，还有什么想法吗？",
+   "usage": "收尾提问"
+  }
+ ]
+}

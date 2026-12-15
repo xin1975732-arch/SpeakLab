@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-10",
+ "generatedAt": "2026-12-14T15:57:54.289Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for a downturn",
+   "meaning": "为下行做准备",
+   "example": "We planned for a downturn with a lower-cost scenario.",
+   "exampleZh": "我们用低成本情景为下行做准备。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Monitor margin erosion",
+   "meaning": "监控利润侵蚀",
+   "example": "We monitor margin erosion from discounts.",
+   "exampleZh": "我们监控折扣带来的利润侵蚀。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Adjust prices by market",
+   "meaning": "按市场调整价格",
+   "example": "We adjust prices by market for local purchasing power.",
+   "exampleZh": "我们按当地购买力分市场调价。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Postpone the decision",
+   "meaning": "推迟决定",
+   "example": "Let's postpone the decision until we have the data.",
+   "exampleZh": "有数据之前先推迟决定。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Leave early",
+   "meaning": "早退",
+   "example": "I need to leave early today for a doctor's appointment.",
+   "exampleZh": "我今天要早点走去看医生。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Is there any rush?",
+   "meaning": "急吗？",
+   "example": "Is there any rush, or can it wait until Monday?",
+   "exampleZh": "急吗，还是能等到周一？",
+   "usage": "确认紧急程度"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "No rush, take your time.",
+   "meaning": "不急，慢慢来。",
+   "example": "No rush, take your time.",
+   "exampleZh": "不急，慢慢来。",
+   "usage": "宽慰对方"
+  }
+ ]
+}

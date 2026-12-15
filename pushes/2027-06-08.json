@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-08",
+ "generatedAt": "2026-12-14T15:57:54.186Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Set cost targets",
+   "meaning": "设定成本目标",
+   "example": "We set cost targets for each component.",
+   "exampleZh": "我们给每个元器件设定成本目标。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Offer an outside-in view",
+   "meaning": "提供由外而内的视角",
+   "example": "Benchmarks offer an outside-in view of our costs.",
+   "exampleZh": "对标提供了看待我们成本的外部视角。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Reduce the bill of materials cost",
+   "meaning": "降低物料成本",
+   "example": "We reduced the bill of materials cost by 8%.",
+   "exampleZh": "我们把物料成本降低了 8%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Collaborate on the forecast",
+   "meaning": "合作做预测",
+   "example": "Sales and finance collaborate on the forecast.",
+   "exampleZh": "销售和财务合作做预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Stay in touch",
+   "meaning": "保持联系",
+   "example": "It was great meeting you; let's stay in touch.",
+   "exampleZh": "很高兴认识你，保持联系。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Sounds good.",
+   "meaning": "听起来不错。",
+   "example": "Let's meet at ten. — Sounds good.",
+   "exampleZh": "十点见。——好的。",
+   "usage": "同意"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Negotiation",
+   "pattern": "What would it take to get a deal done today?",
+   "meaning": "今天成交需要什么条件？",
+   "example": "What would it take to get a deal done today?",
+   "exampleZh": "今天要成交需要什么条件？",
+   "usage": "推动成交"
+  }
+ ]
+}

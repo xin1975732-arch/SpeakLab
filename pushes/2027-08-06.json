@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-08-06",
+ "generatedAt": "2026-12-14T15:57:56.707Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Draw attention to the key issue",
+   "meaning": "提请注意关键问题",
+   "example": "Draw attention to the key issue: margin.",
+   "exampleZh": "提请注意关键问题：毛利。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Analyze spend by category",
+   "meaning": "按类别分析支出",
+   "example": "We analyze spend by category to find savings.",
+   "exampleZh": "我们按类别分析支出寻找节约。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Personalize the offers",
+   "meaning": "个性化优惠",
+   "example": "We personalize the offers based on usage.",
+   "exampleZh": "我们根据使用情况个性化优惠。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Wrap up the quarter",
+   "meaning": "结束本季度",
+   "example": "Let's wrap up the quarter with lessons learned.",
+   "exampleZh": "用经验总结结束本季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Plan the handover",
+   "meaning": "规划交接",
+   "example": "Plan the handover before your leave.",
+   "exampleZh": "休假前规划交接。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Daily Communication",
+   "pattern": "Yes, it was nice to switch off.",
+   "meaning": "是的，能放空真好。",
+   "example": "Yes, it was nice to switch off for a few days.",
+   "exampleZh": "是的，能放空几天真好。",
+   "usage": "回答寒暄"
+  },
+  {
+   "type": "思考",
+   "subcategory": "Business Meetings",
+   "pattern": "Let's make this month count.",
+   "meaning": "让这个月有价值。",
+   "example": "We have a busy month; let's make this month count.",
+   "exampleZh": "这个月很忙，要让它有价值。",
+   "usage": "鼓舞开场"
+  }
+ ]
+}

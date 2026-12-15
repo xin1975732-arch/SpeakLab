@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-07",
+ "generatedAt": "2026-12-14T15:57:54.139Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "File the statutory accounts",
+   "meaning": "提交法定报表",
+   "example": "We must file the statutory accounts by May.",
+   "exampleZh": "我们必须在五月前提交法定报表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Present the reforecast",
+   "meaning": "汇报重新预测",
+   "example": "I'll present the reforecast to the CFO.",
+   "exampleZh": "我向 CFO 汇报重新预测。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Lower support costs",
+   "meaning": "降低支持成本",
+   "example": "Self-service lowered support costs per customer.",
+   "exampleZh": "自助服务降低了每客户支持成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Diagnose the problem",
+   "meaning": "诊断问题",
+   "example": "First diagnose the problem, then fix it.",
+   "exampleZh": "先诊断问题，再解决。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Clarify the decision rights",
+   "meaning": "明确决策权",
+   "example": "Let's clarify the decision rights: who decides price?",
+   "exampleZh": "明确决策权：谁定价？",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Can everyone see my screen?",
+   "meaning": "大家能看到我的屏幕吗？",
+   "example": "Can everyone see my screen?",
+   "exampleZh": "大家能看到我的屏幕吗？",
+   "usage": "线上会议必备"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "Yes, we can see it.",
+   "meaning": "能，我们看到了。",
+   "example": "Yes, we can see it now.",
+   "exampleZh": "能，现在看到了。",
+   "usage": "回应"
+  }
+ ]
+}

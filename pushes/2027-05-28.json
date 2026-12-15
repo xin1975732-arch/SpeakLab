@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-28",
+ "generatedAt": "2026-12-14T15:57:53.835Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Profitability Analysis",
+   "phrase": "Drive operating leverage",
+   "meaning": "推动经营杠杆",
+   "example": "Higher sales with fixed costs drive operating leverage.",
+   "exampleZh": "固定成本不变而销售增加，产生经营杠杆。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Highlight favorable variances",
+   "meaning": "突出有利差异",
+   "example": "Also highlight favorable variances, not just bad news.",
+   "exampleZh": "也要突出有利差异，不要只报坏消息。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "SaaS Metrics",
+   "phrase": "Grow ARR by ...",
+   "meaning": "ARR 增长……",
+   "example": "We grew ARR by 45% last year.",
+   "exampleZh": "去年 ARR 增长了 45%。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be stuck in traffic",
+   "meaning": "堵在路上",
+   "example": "Sorry, I'm stuck in traffic; I'll be ten minutes late.",
+   "exampleZh": "抱歉堵车了，晚到十分钟。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Agree to disagree",
+   "meaning": "求同存异",
+   "example": "We agreed to disagree on the forecast.",
+   "exampleZh": "在预测上我们求同存异。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Business Meetings",
+   "pattern": "Is it too early to tell?",
+   "meaning": "现在判断是否太早？",
+   "example": "Is it too early to tell if the promo worked?",
+   "exampleZh": "现在判断促销是否有效太早了吗？",
+   "usage": "谨慎评估"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "It's a bit early, but so far ...",
+   "meaning": "有点早，但到目前为止……",
+   "example": "It's a bit early, but so far sales are up.",
+   "exampleZh": "有点早，但目前销售在涨。",
+   "usage": "谨慎回答"
+  }
+ ]
+}

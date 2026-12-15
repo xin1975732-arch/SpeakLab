@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-25",
+ "generatedAt": "2026-12-14T15:57:54.889Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Business Partnering",
+   "phrase": "Champion a cost-conscious culture",
+   "meaning": "倡导节约文化",
+   "example": "Finance should champion a cost-conscious culture.",
+   "exampleZh": "财务应该倡导节约文化。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Avoid surprises at month-end",
+   "meaning": "避免月底意外",
+   "example": "Weekly flash reports help avoid surprises at month-end.",
+   "exampleZh": "每周快报帮助避免月底意外。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Sell refurbished units",
+   "meaning": "销售翻新机",
+   "example": "Selling refurbished units recovers value.",
+   "exampleZh": "销售翻新机能回收价值。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Do me a favor",
+   "meaning": "帮我个忙",
+   "example": "Could you do me a favor and check this table?",
+   "exampleZh": "你能帮我个忙检查下这张表吗？",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Push back on the deadline",
+   "meaning": "对截止日期提出异议",
+   "example": "We pushed back on the deadline; it's not realistic.",
+   "exampleZh": "我们对截止日期提出了异议，不现实。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Business Meetings",
+   "pattern": "We landed slightly below ..., mainly because ...",
+   "meaning": "我们略低于……，主要因为……",
+   "example": "We landed slightly below forecast, mainly because of delays.",
+   "exampleZh": "略低于预测，主要因为延迟。",
+   "usage": "报告结果"
+  },
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "With that, let me turn to ...",
+   "meaning": "说完这个，我转到……",
+   "example": "With that, let me turn to the Q2 outlook.",
+   "exampleZh": "说完这个，我转到二季度展望。",
+   "usage": "过渡"
+  }
+ ]
+}

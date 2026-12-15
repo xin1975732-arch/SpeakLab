@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-21",
+ "generatedAt": "2026-12-14T15:57:53.577Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Find efficiencies",
+   "meaning": "寻找效率提升",
+   "example": "Automation helps us find efficiencies in finance.",
+   "exampleZh": "自动化帮助我们在财务中提效。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Protect the cash position",
+   "meaning": "保护现金状况",
+   "example": "Delaying the office move protects the cash position.",
+   "exampleZh": "推迟搬办公室能保护现金状况。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Win a carrier deal",
+   "meaning": "拿下运营商合作",
+   "example": "We won a carrier deal in Spain.",
+   "exampleZh": "我们在西班牙拿下了运营商合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Pick up the pace",
+   "meaning": "加快节奏",
+   "example": "After a slow week, we need to pick up the pace.",
+   "exampleZh": "慢了一周之后，我们得加快节奏。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Show some flexibility",
+   "meaning": "表现出一些灵活性",
+   "example": "We showed some flexibility on payment terms.",
+   "exampleZh": "我们在付款条件上表现出一些灵活性。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "过渡",
+   "subcategory": "Business Meetings",
+   "pattern": "Building on that, ...",
+   "meaning": "在此基础上，……",
+   "example": "Building on that, we could also test bundles.",
+   "exampleZh": "在此基础上，我们还可以测试套餐。",
+   "usage": "顺接观点"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "What are your salary expectations?",
+   "meaning": "你的期望薪资是多少？",
+   "example": "What are your salary expectations for this role?",
+   "exampleZh": "这个岗位你的期望薪资是多少？",
+   "usage": "面试常问"
+  }
+ ]
+}

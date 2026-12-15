@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-08-05",
+ "generatedAt": "2026-12-14T15:57:56.636Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Plan for currency swings",
+   "meaning": "为汇率波动做计划",
+   "example": "We plan for currency swings with a sensitivity table.",
+   "exampleZh": "我们用敏感性表为汇率波动做计划。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cash Flow",
+   "phrase": "Avoid late payment fees",
+   "meaning": "避免滞纳金",
+   "example": "Paying on time avoids late payment fees.",
+   "exampleZh": "按时付款避免滞纳金。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Set a hardware margin floor",
+   "meaning": "设定硬件毛利底线",
+   "example": "We set a hardware margin floor of 20%, so any bundle below that needs CFO approval.",
+   "exampleZh": "我们把硬件毛利底线设为 20%，低于这个水平的套装都需要 CFO 批准。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Draft the terms",
+   "meaning": "起草条款",
+   "example": "We'll draft the terms and send them tomorrow.",
+   "exampleZh": "我们起草条款明天发出。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Check the source data",
+   "meaning": "检查源数据",
+   "example": "Always check the source data first.",
+   "exampleZh": "总是先检查源数据。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "On that positive note, ...",
+   "meaning": "在这个积极的氛围中，……",
+   "example": "On that positive note, let's finish.",
+   "exampleZh": "就在这个积极的气氛中结束吧。",
+   "usage": "收尾"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Daily Communication",
+   "pattern": "Did you have a good break?",
+   "meaning": "假期过得好吗？",
+   "example": "Did you have a good break?",
+   "exampleZh": "假期过得好吗？",
+   "usage": "假期后寒暄"
+  }
+ ]
+}

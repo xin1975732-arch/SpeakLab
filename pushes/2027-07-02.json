@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-07-02",
+ "generatedAt": "2026-12-14T15:57:55.196Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Record the transaction",
+   "meaning": "记录交易",
+   "example": "Record the transaction in the correct period.",
+   "exampleZh": "在正确的期间记录交易。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Cost Management",
+   "phrase": "Reduce returns",
+   "meaning": "减少退货",
+   "example": "Better size guides reduced returns.",
+   "exampleZh": "更好的尺码指南减少了退货。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Review the price list",
+   "meaning": "审视价目表",
+   "example": "We review the price list twice a year.",
+   "exampleZh": "我们一年两次审视价目表。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Discuss salary expectations",
+   "meaning": "讨论期望薪资",
+   "example": "Be ready to discuss salary expectations.",
+   "exampleZh": "准备好讨论期望薪资。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Problem Solving",
+   "phrase": "Close the gap",
+   "meaning": "缩小差距",
+   "example": "We need to close the gap to target by June.",
+   "exampleZh": "我们需要在六月前缩小与目标的差距。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回应",
+   "subcategory": "Business Meetings",
+   "pattern": "Noted.",
+   "meaning": "记下了。",
+   "example": "The deadline moved to Friday. — Noted.",
+   "exampleZh": "截止改到周五。——记下了。",
+   "usage": "简短确认"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "What's your notice period?",
+   "meaning": "你的离职通知期多长？",
+   "example": "What's your notice period at your current company?",
+   "exampleZh": "你在现公司的通知期多长？",
+   "usage": "招聘常问"
+  }
+ ]
+}

@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-13",
- "generatedAt": "2026-12-10T21:25:57.320Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:52.100Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Present the KPIs",
-   "meaning": "展示 KPI",
-   "example": "I'll present the KPIs at the start.",
-   "exampleZh": "我开头先展示 KPI。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Agree the Q3 priorities",
-   "meaning": "确定三季度优先事项",
-   "example": "We'll agree the Q3 priorities in June.",
-   "exampleZh": "六月确定三季度优先事项。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Cash Flow",
-   "phrase": "Manage supplier payments",
-   "meaning": "管理供应商付款",
-   "example": "We manage supplier payments carefully during the build.",
-   "exampleZh": "备货期间我们谨慎管理供应商付款。",
+   "phrase": "Time the payments",
+   "meaning": "安排付款时机",
+   "example": "We time the payments to avoid a dip below our minimum cash.",
+   "exampleZh": "我们安排付款时机，避免现金低于下限。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
-   "subcategory": "Variance Analysis",
-   "phrase": "Check the forecast bias",
-   "meaning": "检查预测偏差",
-   "example": "Sales forecasts have a positive bias; check it.",
-   "exampleZh": "销售预测有偏高倾向，要检查。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Cut the cost of support",
-   "meaning": "降低客服成本",
-   "example": "Chatbots cut the cost of support.",
-   "exampleZh": "聊天机器人降低了客服成本。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Support video calls",
-   "meaning": "支持视频通话",
-   "example": "The new model supports video calls.",
-   "exampleZh": "新款支持视频通话。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Integrate wireless charging",
-   "meaning": "集成无线充电",
-   "example": "We'll integrate wireless charging in the case.",
-   "exampleZh": "我们会在盒子里集成无线充电。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Increase repeat usage",
-   "meaning": "提高重复使用",
-   "example": "Daily summaries increase repeat usage.",
-   "exampleZh": "每日摘要提高了重复使用。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Product Economics",
-   "phrase": "Allocate R&D costs to product lines",
-   "meaning": "把研发成本分摊到各产品线",
-   "example": "Once we allocate R&D costs to product lines, the smart glasses are still loss-making.",
-   "exampleZh": "把研发成本分摊到各产品线后，智能眼镜仍然是亏损的。",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the tax provision",
+   "meaning": "准备所得税计提",
+   "example": "Tax will prepare the tax provision for the year-end accounts.",
+   "exampleZh": "税务会为年报准备所得税计提。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Consumer Electronics",
-   "phrase": "Respond to reviews quickly",
-   "meaning": "快速回应评价",
-   "example": "We respond to reviews quickly on Amazon.",
-   "exampleZh": "我们在亚马逊上快速回应评价。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Business Meetings",
-   "phrase": "Keep the slides simple",
-   "meaning": "保持幻灯片简洁",
-   "example": "Keep the slides simple: one message per slide.",
-   "exampleZh": "保持简洁：每页一个信息。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Seek alignment",
-   "meaning": "寻求对齐",
-   "example": "Seek alignment before the leadership meeting.",
-   "exampleZh": "在管理层会议前寻求对齐。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Take a day off",
-   "meaning": "请一天假",
-   "example": "I'm taking a day off on Friday.",
-   "exampleZh": "周五我请一天假。",
+   "phrase": "Cut the launch price",
+   "meaning": "下调首发价",
+   "example": "We cut the launch price after weak pre-orders.",
+   "exampleZh": "预订不佳后我们下调了首发价。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Job Interviews",
-   "phrase": "Describe your management style",
-   "meaning": "描述你的管理风格",
-   "example": "Describe your management style with examples.",
-   "exampleZh": "用例子描述你的管理风格。",
+   "phrase": "Prepare questions for the interviewer",
+   "meaning": "为面试官准备问题",
+   "example": "Always prepare questions for the interviewer.",
+   "exampleZh": "一定要为面试官准备问题。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Measure before and after",
-   "meaning": "前后对比衡量",
-   "example": "Measure before and after the change.",
-   "exampleZh": "变化前后对比衡量。",
+   "subcategory": "Business Meetings",
+   "phrase": "Keep the discussion focused",
+   "meaning": "保持讨论聚焦",
+   "example": "Let's keep the discussion focused on Q1.",
+   "exampleZh": "讨论聚焦在一季度。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
    "type": "提问",
-   "subcategory": "Job Interviews",
-   "pattern": "How would your colleagues describe you?",
-   "meaning": "同事会怎样描述你？",
-   "example": "How would your colleagues describe you?",
-   "exampleZh": "你同事会怎么评价你？",
-   "usage": "面试常见"
+   "subcategory": "Problem Solving",
+   "pattern": "What's the quickest way to ...?",
+   "meaning": "……最快的办法是什么？",
+   "example": "What's the quickest way to get the data?",
+   "exampleZh": "拿到数据最快的办法是什么？",
+   "usage": "找捷径"
   },
   {
    "type": "回答",
-   "subcategory": "Job Interviews",
-   "pattern": "They'd probably say I'm ...",
-   "meaning": "他们大概会说我……",
-   "example": "They'd probably say I'm reliable and calm under pressure.",
-   "exampleZh": "他们大概会说我靠谱、压力下冷静。",
-   "usage": "自我评价"
-  },
-  {
-   "type": "回应",
-   "subcategory": "Daily Communication",
-   "pattern": "Enjoy your day off!",
-   "meaning": "好好享受假期！",
-   "example": "Enjoy your day off!",
-   "exampleZh": "休假愉快！",
-   "usage": "祝福"
+   "subcategory": "Problem Solving",
+   "pattern": "The easiest option would be to ...",
+   "meaning": "最简单的办法是……",
+   "example": "The easiest option would be to ask IT for an extract.",
+   "exampleZh": "最简单是让 IT 导一份数据。",
+   "usage": "给出方案"
   }
  ]
 }

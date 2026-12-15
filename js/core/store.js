@@ -114,7 +114,7 @@
       let nb = null;
       if (!v.practice) {
         const b = store.state.batches.find((x) => x.id === v.batchId);
-        nb = b ? { ...b, count: (b.status === 'pending' ? 0 : b.count) + 1, status: b.status === 'complete' ? 'complete' : ((b.status === 'pending' ? 0 : b.count) + 1 >= C.DAILY_NEW ? 'complete' : 'partial') }
+        nb = b ? { ...b, count: (b.status === 'pending' ? 0 : b.count) + 1, status: b.status === 'complete' ? 'complete' : ((b.status === 'pending' ? 0 : b.count) + 1 >= C.dailyNew(b.date) ? 'complete' : 'partial') }
           : { id: v.batchId, date: v.batchDate, status: 'partial', count: 1, createdAt: U.nowIso(), note: '手动添加' };
         ops.push({ store: 'batches', op: 'put', value: nb });
       }

@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-05-25",
+ "generatedAt": "2026-12-14T15:57:53.677Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Forecast by channel",
+   "meaning": "按渠道预测",
+   "example": "We forecast by channel: online, retail and carriers.",
+   "exampleZh": "我们按渠道预测：线上、零售和运营商。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Comment on the trend",
+   "meaning": "对趋势做评论",
+   "example": "Don't just list numbers; comment on the trend.",
+   "exampleZh": "不要只罗列数字，要评论趋势。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Product Economics",
+   "phrase": "Increase the selling price",
+   "meaning": "提高售价",
+   "example": "We'll increase the selling price by 10 euros.",
+   "exampleZh": "我们会提价 10 欧元。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Agree on priorities",
+   "meaning": "就优先级达成一致",
+   "example": "Let's agree on priorities for the quarter.",
+   "exampleZh": "我们就本季度优先级达成一致。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Be on the road",
+   "meaning": "在出差途中",
+   "example": "I'll be on the road next week, so emails may be slow.",
+   "exampleZh": "下周我出差，邮件回复可能慢。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Can we align on ...?",
+   "meaning": "我们能就……对齐吗？",
+   "example": "Can we align on the numbers before Friday?",
+   "exampleZh": "周五前我们能对齐数字吗？",
+   "usage": "推动一致"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "Let's set up a quick call.",
+   "meaning": "我们约个简短电话吧。",
+   "example": "Let's set up a quick call tomorrow morning.",
+   "exampleZh": "明早约个简短电话吧。",
+   "usage": "推动沟通"
+  }
+ ]
+}

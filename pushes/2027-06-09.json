@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-09",
+ "generatedAt": "2026-12-14T15:57:54.236Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Track the variance over time",
+   "meaning": "跟踪差异的变化",
+   "example": "Track the variance over time to see if it's structural.",
+   "exampleZh": "跟踪差异随时间的变化，看是否是结构性的。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Prepare the earnings release",
+   "meaning": "准备业绩公告",
+   "example": "We're preparing the earnings release for next week.",
+   "exampleZh": "我们在准备下周的业绩公告。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Subscription Model",
+   "phrase": "Reduce payment failures",
+   "meaning": "减少支付失败",
+   "example": "Retry logic reduced payment failures.",
+   "exampleZh": "重试机制减少了支付失败。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Strike a balance",
+   "meaning": "取得平衡",
+   "example": "We struck a balance between price and volume.",
+   "exampleZh": "我们在价格和量之间取得了平衡。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Job Interviews",
+   "phrase": "Research the industry",
+   "meaning": "研究行业",
+   "example": "Research the industry trends before the interview.",
+   "exampleZh": "面试前研究行业趋势。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "回答",
+   "subcategory": "Negotiation",
+   "pattern": "If you can ..., we have a deal.",
+   "meaning": "如果你们能……，就成交",
+   "example": "If you can ship by May, we have a deal.",
+   "exampleZh": "如果你们五月前能发货，就成交。",
+   "usage": "给出成交条件"
+  },
+  {
+   "type": "回应",
+   "subcategory": "Daily Communication",
+   "pattern": "Sorry to keep you waiting.",
+   "meaning": "抱歉让你久等了。",
+   "example": "Sorry to keep you waiting; the last call ran over.",
+   "exampleZh": "抱歉久等，上个会超时了。",
+   "usage": "道歉"
+  }
+ ]
+}

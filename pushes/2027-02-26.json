@@ -1,181 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-02-26",
- "generatedAt": "2026-12-10T21:25:56.832Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:50.484Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Close February",
-   "meaning": "关二月账",
-   "example": "We'll close February in five days.",
-   "exampleZh": "我们五天内关完二月账。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Budgeting & Forecasting",
-   "phrase": "Measure forecast accuracy",
-   "meaning": "衡量预测准确率",
-   "example": "We measure forecast accuracy each month.",
-   "exampleZh": "我们每月衡量预测准确率。",
+   "phrase": "Build the bottom-up forecast",
+   "meaning": "做自下而上的预测",
+   "example": "Each region builds a bottom-up forecast from its customer list.",
+   "exampleZh": "各区域根据客户清单做自下而上的预测。",
    "chinglish": ""
   },
   {
    "category": "Finance & FP&A",
    "subcategory": "Variance Analysis",
-   "phrase": "Separate one-time from recurring",
-   "meaning": "区分一次性与经常性",
-   "example": "Separate one-time from recurring items in your analysis.",
-   "exampleZh": "分析中区分一次性和经常性项目。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Business Partnering",
-   "phrase": "Follow up on decisions",
-   "meaning": "跟进决定",
-   "example": "Follow up on decisions to make sure they happen.",
-   "exampleZh": "跟进决定，确保落地。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cost Management",
-   "phrase": "Build a cost-saving roadmap",
-   "meaning": "制定降本路线图",
-   "example": "We built a cost-saving roadmap for the year.",
-   "exampleZh": "我们制定了全年的降本路线图。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "SaaS Metrics",
-   "phrase": "Improve sales efficiency",
-   "meaning": "提高销售效率",
-   "example": "Better leads improved sales efficiency.",
-   "exampleZh": "更好的线索提高了销售效率。",
+   "phrase": "Explain the miss",
+   "meaning": "解释未达标原因",
+   "example": "Management wants us to explain the miss in plain language.",
+   "exampleZh": "管理层要我们用大白话解释为什么没达标。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
    "subcategory": "Subscription Model",
-   "phrase": "Report monthly churn",
-   "meaning": "报告月流失率",
-   "example": "We report monthly churn to the board.",
-   "exampleZh": "我们向董事会报告月流失率。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Smart Glasses",
-   "phrase": "Gather user feedback",
-   "meaning": "收集用户反馈",
-   "example": "We gather user feedback through the app.",
-   "exampleZh": "我们通过 App 收集用户反馈。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Track our liability for ODM inventory",
-   "meaning": "跟踪我们对 ODM 处备料的付款责任",
-   "example": "If we cancel the order, we still have to track our liability for ODM inventory bought on our forecast.",
-   "exampleZh": "即使取消订单，我们仍要跟踪 ODM 按我们预测备的料所对应的付款责任。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Close the month strong",
-   "meaning": "月底冲刺收官",
-   "example": "Sales closed the month strong.",
-   "exampleZh": "销售月底强势收官。",
+   "phrase": "Offer a student discount",
+   "meaning": "提供学生折扣",
+   "example": "We offer a student discount to grow among young users.",
+   "exampleZh": "我们提供学生折扣来扩大年轻用户群。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Business Meetings",
-   "phrase": "Sum up the discussion",
-   "meaning": "总结讨论",
-   "example": "Let me sum up the discussion.",
-   "exampleZh": "我来总结一下讨论。",
+   "phrase": "Wrap things up",
+   "meaning": "收尾",
+   "example": "Let's wrap things up; we have five minutes left.",
+   "exampleZh": "还剩五分钟，我们收尾吧。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Cross-functional Collaboration",
-   "phrase": "Celebrate small wins",
-   "meaning": "庆祝小成果",
-   "example": "Celebrate small wins to keep morale high.",
-   "exampleZh": "庆祝小成果，保持士气。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Daily Communication",
-   "phrase": "Catch up next week",
-   "meaning": "下周再聊",
-   "example": "Let's catch up next week.",
-   "exampleZh": "下周再聊。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Reflect on what worked",
-   "meaning": "反思哪些有效",
-   "example": "Reflect on what worked and what didn't.",
-   "exampleZh": "反思什么有效、什么无效。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Finalize the contract",
-   "meaning": "最终确定合同",
-   "example": "We'll finalize the contract next week.",
-   "exampleZh": "下周我们最终确定合同。",
+   "phrase": "Join forces",
+   "meaning": "联手",
+   "example": "Sales and finance joined forces to clean up the pipeline.",
+   "exampleZh": "销售和财务联手清理了商机池。",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
-   "type": "提问",
-   "subcategory": "Business Meetings",
-   "pattern": "How do we feel about ...?",
-   "meaning": "大家觉得……怎么样？",
-   "example": "How do we feel about the new forecast?",
-   "exampleZh": "大家觉得新预测怎么样？",
-   "usage": "征集团队看法"
+   "type": "回应",
+   "subcategory": "Negotiation",
+   "pattern": "I'm afraid that won't work for us.",
+   "meaning": "恐怕这对我们不行。",
+   "example": "I'm afraid that won't work for us; our budget is fixed.",
+   "exampleZh": "恐怕不行，我们预算是固定的。",
+   "usage": "礼貌拒绝"
   },
   {
-   "type": "回答",
+   "type": "过渡",
    "subcategory": "Business Meetings",
-   "pattern": "I feel good about ..., but ...",
-   "meaning": "我对……感觉不错，但……",
-   "example": "I feel good about revenue, but costs worry me.",
-   "exampleZh": "收入我觉得不错，但成本让我担心。",
-   "usage": "有保留地回答"
-  },
-  {
-   "type": "思考",
-   "subcategory": "Problem Solving",
-   "pattern": "In retrospect, ...",
-   "meaning": "回想起来，……",
-   "example": "In retrospect, we should have tested earlier.",
-   "exampleZh": "回想起来，我们应该更早测试。",
-   "usage": "复盘"
-  },
-  {
-   "type": "总结",
-   "subcategory": "Business Meetings",
-   "pattern": "All things considered, ...",
-   "meaning": "综合考虑，……",
-   "example": "All things considered, February was a good month.",
-   "exampleZh": "综合来看，二月不错。",
-   "usage": "全面总结"
+   "pattern": "Coming back to ...",
+   "meaning": "回到……",
+   "example": "Coming back to the pricing question, what's our position?",
+   "exampleZh": "回到定价问题，我们的立场是什么？",
+   "usage": "把讨论拉回"
   }
  ]
 }

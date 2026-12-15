@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-08-09",
+ "generatedAt": "2026-12-14T15:57:56.782Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Review the trial balance",
+   "meaning": "审核试算平衡表",
+   "example": "Review the trial balance for unusual items.",
+   "exampleZh": "审核试算平衡表中的异常项目。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Forecast the second quarter",
+   "meaning": "预测第二季度",
+   "example": "We forecast the second quarter by product.",
+   "exampleZh": "我们按产品预测第二季度。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "AI Hardware",
+   "phrase": "Validate the supplier",
+   "meaning": "验证供应商",
+   "example": "We validated the supplier with a factory audit.",
+   "exampleZh": "我们通过工厂审核验证了供应商。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Daily Communication",
+   "phrase": "Look forward to working with you",
+   "meaning": "期待与你合作",
+   "example": "I look forward to working with you on the project.",
+   "exampleZh": "期待与你在项目上合作。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Negotiation",
+   "phrase": "Sign the agreement",
+   "meaning": "签署协议",
+   "example": "We'll sign the agreement on Friday.",
+   "exampleZh": "我们周五签署协议。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "提问",
+   "subcategory": "Job Interviews",
+   "pattern": "Could you provide references?",
+   "meaning": "你能提供推荐人吗？",
+   "example": "Could you provide two references?",
+   "exampleZh": "你能提供两位推荐人吗？",
+   "usage": "招聘终面"
+  },
+  {
+   "type": "回答",
+   "subcategory": "Job Interviews",
+   "pattern": "Of course, I can share them by ...",
+   "meaning": "当然，我……前提供",
+   "example": "Of course, I can share them by Friday.",
+   "exampleZh": "当然，周五前提供。",
+   "usage": "回答"
+  }
+ ]
+}

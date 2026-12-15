@@ -1,0 +1,73 @@
+{
+ "app": "SpeakLab",
+ "date": "2027-06-03",
+ "generatedAt": "2026-12-14T15:57:54.026Z",
+ "generator": "Claude",
+ "items": [
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Budgeting & Forecasting",
+   "phrase": "Agree the assumptions with sales",
+   "meaning": "与销售确认假设",
+   "example": "We agree the assumptions with sales before modeling.",
+   "exampleZh": "建模前和销售确认假设。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Variance Analysis",
+   "phrase": "Show the variance in percentages",
+   "meaning": "用百分比展示差异",
+   "example": "Show the variance in percentages as well as amounts.",
+   "exampleZh": "差异要同时用金额和百分比展示。",
+   "chinglish": ""
+  },
+  {
+   "category": "AI & Consumer Electronics",
+   "subcategory": "Consumer Electronics",
+   "phrase": "Calculate the contribution margin by channel",
+   "meaning": "按渠道计算边际贡献",
+   "example": "When we calculate the contribution margin by channel, Amazon looks much worse after fees and returns.",
+   "exampleZh": "按渠道算边际贡献后，扣掉费用和退货，亚马逊的表现差很多。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Business Meetings",
+   "phrase": "Start on time",
+   "meaning": "准时开始",
+   "example": "Let's start on time out of respect for everyone.",
+   "exampleZh": "为了尊重大家，我们准时开始。",
+   "chinglish": ""
+  },
+  {
+   "category": "Workplace Communication",
+   "subcategory": "Cross-functional Collaboration",
+   "phrase": "Get input from stakeholders",
+   "meaning": "征求相关方意见",
+   "example": "Get input from stakeholders before finalizing.",
+   "exampleZh": "定稿前征求相关方意见。",
+   "chinglish": ""
+  }
+ ],
+ "patterns": [
+  {
+   "type": "总结",
+   "subcategory": "Business Meetings",
+   "pattern": "That's a wrap.",
+   "meaning": "就到这了。",
+   "example": "That's a wrap for this week. Thanks!",
+   "exampleZh": "这周就到这，谢谢！",
+   "usage": "轻松结束"
+  },
+  {
+   "type": "提问",
+   "subcategory": "Cross-functional Collaboration",
+   "pattern": "What's the deadline for ...?",
+   "meaning": "……的截止时间是什么时候？",
+   "example": "What's the deadline for the Q1 accruals?",
+   "exampleZh": "一季度计提的截止时间是？",
+   "usage": "确认截止"
+  }
+ ]
+}

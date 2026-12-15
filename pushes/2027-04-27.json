@@ -1,172 +1,73 @@
 {
  "app": "SpeakLab",
  "date": "2027-04-27",
- "generatedAt": "2026-12-10T21:25:26.768Z",
- "generator": "Claude（提前生成）",
+ "generatedAt": "2026-12-14T15:57:52.598Z",
+ "generator": "Claude",
  "items": [
   {
    "category": "Finance & FP&A",
-   "subcategory": "Financial Reporting",
-   "phrase": "Present the monthly results",
-   "meaning": "汇报月度业绩",
-   "example": "I present the monthly results on day five.",
-   "exampleZh": "我在第五天汇报月度业绩。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Budgeting & Forecasting",
-   "phrase": "Plan the capex",
-   "meaning": "规划资本支出",
-   "example": "We plan the capex for the new line.",
-   "exampleZh": "我们规划新产线的资本支出。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Variance Analysis",
-   "phrase": "Analyze the miss by region",
-   "meaning": "按区域分析未达标",
-   "example": "Analyze the miss by region.",
-   "exampleZh": "按区域分析未达标。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
-   "subcategory": "Cash Flow",
-   "phrase": "Protect liquidity",
-   "meaning": "保护流动性",
-   "example": "We protect liquidity with a revolving credit facility.",
-   "exampleZh": "我们用循环信贷额度保护流动性。",
-   "chinglish": ""
-  },
-  {
-   "category": "Finance & FP&A",
    "subcategory": "Cost Management",
-   "phrase": "Reduce the cost of quality",
-   "meaning": "降低质量成本",
-   "example": "Better testing reduced the cost of quality.",
-   "exampleZh": "更好的测试降低了质量成本。",
+   "phrase": "Shift spend to variable costs",
+   "meaning": "把开支转为变动成本",
+   "example": "Using cloud services shifts spend to variable costs.",
+   "exampleZh": "用云服务把开支变成变动成本。",
+   "chinglish": ""
+  },
+  {
+   "category": "Finance & FP&A",
+   "subcategory": "Financial Reporting",
+   "phrase": "Book a reclassification",
+   "meaning": "做一笔重分类",
+   "example": "We booked a reclassification from marketing to sales expenses.",
+   "exampleZh": "我们把一笔费用从市场重分类到销售。",
    "chinglish": ""
   },
   {
    "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Track device activations",
-   "meaning": "跟踪设备激活量",
-   "example": "Shipments look great, but we should track device activations to see real end-user demand.",
-   "exampleZh": "出货看起来很好，但我们应该跟踪设备激活量来看真实的终端需求。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "AI Hardware",
-   "phrase": "Choose the display technology",
-   "meaning": "选择显示技术",
-   "example": "We're choosing the display technology for 2028.",
-   "exampleZh": "我们在为 2028 年选择显示技术。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "User Growth",
-   "phrase": "Build a referral loop",
-   "meaning": "建立推荐循环",
-   "example": "We built a referral loop into the app.",
-   "exampleZh": "我们在 App 里建立了推荐循环。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Subscription Model",
-   "phrase": "Win back users with offers",
-   "meaning": "用优惠赢回用户",
-   "example": "We win back users with targeted offers.",
-   "exampleZh": "我们用定向优惠赢回用户。",
-   "chinglish": ""
-  },
-  {
-   "category": "AI & Consumer Electronics",
-   "subcategory": "Consumer Electronics",
-   "phrase": "Grow the accessories business",
-   "meaning": "发展配件业务",
-   "example": "We're growing the accessories business.",
-   "exampleZh": "我们在发展配件业务。",
+   "subcategory": "Product Economics",
+   "phrase": "Model the break-even volume",
+   "meaning": "测算盈亏平衡销量",
+   "example": "Let's model the break-even volume at the new price.",
+   "exampleZh": "测算一下新价格下的盈亏平衡销量。",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Business Meetings",
-   "phrase": "Follow the agenda",
-   "meaning": "按议程进行",
-   "example": "Let's follow the agenda strictly today.",
-   "exampleZh": "今天严格按议程进行。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Cross-functional Collaboration",
-   "phrase": "Agree on a process",
-   "meaning": "商定流程",
-   "example": "Let's agree on a process for approvals.",
-   "exampleZh": "商定审批流程。",
+   "phrase": "Speak to a slide",
+   "meaning": "讲解某页幻灯片",
+   "example": "Can you speak to slide five?",
+   "exampleZh": "你能讲一下第五页吗？",
    "chinglish": ""
   },
   {
    "category": "Workplace Communication",
    "subcategory": "Daily Communication",
-   "phrase": "Get a lot done",
-   "meaning": "完成很多工作",
-   "example": "We got a lot done this morning.",
-   "exampleZh": "今早我们完成了很多工作。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Negotiation",
-   "phrase": "Manage the relationship",
-   "meaning": "维护关系",
-   "example": "Manage the relationship after the deal is signed.",
-   "exampleZh": "签约后要维护关系。",
-   "chinglish": ""
-  },
-  {
-   "category": "Workplace Communication",
-   "subcategory": "Problem Solving",
-   "phrase": "Find a pragmatic solution",
-   "meaning": "找到务实的方案",
-   "example": "We found a pragmatic solution for the short term.",
-   "exampleZh": "我们找到了短期务实的方案。",
+   "phrase": "Grab lunch",
+   "meaning": "一起吃午饭",
+   "example": "Want to grab lunch after the meeting?",
+   "exampleZh": "会后一起吃午饭吗？",
    "chinglish": ""
   }
  ],
  "patterns": [
   {
    "type": "提问",
-   "subcategory": "Cross-functional Collaboration",
-   "pattern": "How do we want to handle approvals?",
-   "meaning": "审批我们打算怎么处理？",
-   "example": "How do we want to handle approvals going forward?",
-   "exampleZh": "今后审批打算怎么处理？",
-   "usage": "讨论流程"
+   "subcategory": "Daily Communication",
+   "pattern": "Are you going to ...?",
+   "meaning": "你要去……吗？",
+   "example": "Are you going to MWC this year?",
+   "exampleZh": "你今年去 MWC 吗？",
+   "usage": "询问行程"
   },
   {
    "type": "回答",
-   "subcategory": "Cross-functional Collaboration",
-   "pattern": "I'd propose that ...",
-   "meaning": "我提议……",
-   "example": "I'd propose that anything above 10k goes to the CFO.",
-   "exampleZh": "我提议一万以上交 CFO。",
-   "usage": "提方案"
-  },
-  {
-   "type": "回应",
    "subcategory": "Daily Communication",
-   "pattern": "We got a lot done.",
-   "meaning": "我们完成了很多。",
-   "example": "Good session. We got a lot done.",
-   "exampleZh": "会开得不错，完成很多。",
-   "usage": "肯定成果"
+   "pattern": "Yes, I'll be there from ... to ...",
+   "meaning": "是的，我……到……在那",
+   "example": "Yes, I'll be there from Monday to Wednesday.",
+   "exampleZh": "是的，周一到周三在那。",
+   "usage": "说明行程"
   }
  ]
 }
